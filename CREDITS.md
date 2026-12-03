@@ -73,6 +73,7 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Triumph Bonneville T120 (2026) | `assets/bikes/triumph-bonneville-t120.jpg` | 측면 | AmenMoto | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2017_Bonneville_T120_CSNDCC1.jpg) |
 | Triumph Bonneville T120 (2026) | `assets/bikes/triumph-bonneville-t120-front34.jpg` | 전면 3/4 | Vauxford | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2021_Triumph_Bonneville_T120.jpg) |
 | Triumph Speed Triple 1200 RS (2026) | `assets/bikes/triumph-speed-triple.jpg` | 측면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_1200_RX.jpg) |
+| Triumph Speed Triple 1200 RS (2026) | `assets/bikes/triumph-speed-triple-front34.jpg` | 전면 3/4 | BRNO1991 | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_1200_RX_Brno_2026.jpg) |
 | Yamaha MT-09 SP (2026) | `assets/bikes/yamaha-mt-09.jpg` | 전면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Yamaha_MT-09_Y-AMT.jpg) |
 | Yamaha MT-09 SP (2026) | `assets/bikes/yamaha-mt-09-side.jpg` | 측면 | Nicholas Gemini | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMotodays_2024_12.jpg) |
 | Yamaha XSR900 (2026) | `assets/bikes/yamaha-xsr900.jpg` | 전면 3/4 | AlbertoSossella | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yamaha_XSR_900_2018.jpg) |
