@@ -194,7 +194,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 }
 
 /* ---------- sections ---------- */
-.section { padding: clamp(72px, 10vw, 140px) var(--pad); position: relative; }
+.section { padding: clamp(72px, 10vw, 140px) var(--pad); position: relative; scroll-margin-top: 84px; }
 .section + .section { border-top: 1px solid var(--line); }
 .section-head {
   display: flex;
