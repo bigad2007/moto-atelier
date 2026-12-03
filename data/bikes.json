@@ -35,6 +35,70 @@
       "author": "先従隗始",
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_%2822121615413%29.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/bmw-s1000rr.jpg",
+        "angle": "front34",
+        "author": "先従隗始",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_%2822121615413%29.jpg"
+      },
+      {
+        "src": "assets/bikes/bmw-s1000rr-side.jpg",
+        "angle": "side",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABMW_S_1000_RR_HP4_%283%29.jpg"
+      },
+      {
+        "src": "assets/bikes/bmw-s1000rr-rear34.jpg",
+        "angle": "rear34",
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2024-06_BMW_M_Motorrad_S1000RR.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Super Sport",
+        "summary": "Twenty years of development distilled into balance: BMW Motorrad's first four-cylinder superbike pairs 210 ps with electronic suspension and M brakes that work as precisely on the road as on the circuit.",
+        "highlights": [
+          "999 cc ShiftCam four · 210 ps",
+          "M brakes · Dynamic Damping Control",
+          "Five riding modes · winglets",
+          "From KRW 30,700,000"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC ShiftCam",
+        "power": "210 ps",
+        "topSpeed": "303 km/h"
+      },
+      "ja": {
+        "category": "スーパースポーツ",
+        "summary": "BMWモトラッド初の4気筒スーパーバイクが20年かけて仕上げた均衡。210 psの出力と電子制御サスペンション、Mブレーキがサーキットと公道の双方を精密に扱う。",
+        "highlights": [
+          "999cc ShiftCam 4気筒・210 ps",
+          "Mブレーキ・ダイナミックダンピングコントロール",
+          "5つのライディングモード・ウイングレット",
+          "30,700,000ウォンから"
+        ],
+        "engine": "水冷 直列4気筒 DOHC ShiftCam",
+        "power": "210 ps",
+        "topSpeed": "303 km/h"
+      },
+      "zh": {
+        "category": "运动跑车",
+        "summary": "BMW Motorrad 首款四缸超级跑车用二十年打磨出的平衡。210 ps 的输出、电子悬挂与 M 制动，让赛道与公路同样精准。",
+        "highlights": [
+          "999 cc ShiftCam 四缸 · 210 ps",
+          "M 制动 · 动态阻尼控制",
+          "五种骑行模式 · 定风翼",
+          "3070 万韩元起"
+        ],
+        "engine": "液冷 直列四缸 DOHC ShiftCam",
+        "power": "210 ps",
+        "topSpeed": "303 km/h"
+      }
     }
   },
   {
@@ -73,6 +137,77 @@
       "author": "Cjp24",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2024_BMW_R1300GS_Option_719_Tramuntana_%281%29.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/bmw-r1300gs.jpg",
+        "angle": "front34",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2024_BMW_R1300GS_Option_719_Tramuntana_%281%29.jpg"
+      },
+      {
+        "src": "assets/bikes/bmw-r1300gs-side.jpg",
+        "angle": "side",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABMW_R1300GS_IMG_6328.jpg"
+      },
+      {
+        "src": "assets/bikes/bmw-r1300gs-rear34.jpg",
+        "angle": "rear34",
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABMW_R1300_GS_Triple_Black_2026-08.jpg"
+      },
+      {
+        "src": "assets/bikes/bmw-r1300gs-cockpit.jpg",
+        "angle": "cockpit",
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABMW_R1300_GS_Triple_Black_front-side.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Adventure",
+        "summary": "The GS that rewrote the rules of the large adventure. A 1,300 cc boxer, a 237 kg chassis and radar-assisted riding aids cover long distance and off-road alike.",
+        "highlights": [
+          "1,300 cc boxer · 145 ps / 149 Nm",
+          "19 L tank · 237 kg",
+          "Radar ACC · blind-spot warning",
+          "Electronic Dynamic ESA"
+        ],
+        "engine": "Air/liquid-cooled flat-twin boxer",
+        "power": "145 ps",
+        "topSpeed": "Over 200 km/h"
+      },
+      "ja": {
+        "category": "アドベンチャー",
+        "summary": "大型アドベンチャーの基準を書き換えたGS。1,300ccボクサーと237kgの車体、レーダー支援の走行支援が長距離とオフロードをともにこなす。",
+        "highlights": [
+          "1,300cc ボクサー・145 ps / 149 Nm",
+          "19Lタンク・237kg",
+          "レーダーACC・ブラインドスポット警告",
+          "電子制御ダイナミックサスペンション（ESA）"
+        ],
+        "engine": "空冷・水冷 水平対向2気筒 ボクサー",
+        "power": "145 ps",
+        "topSpeed": "200 km/h 以上"
+      },
+      "zh": {
+        "category": "探险",
+        "summary": "重新定义大型探险车的 GS。1300 cc 拳击手发动机、237 kg 车身与雷达辅助系统，长途与越野一并胜任。",
+        "highlights": [
+          "1300 cc 拳击手 · 145 ps / 149 Nm",
+          "19 L 油箱 · 237 kg",
+          "雷达 ACC · 盲区警示",
+          "电子动态悬挂（ESA）"
+        ],
+        "engine": "风冷/液冷 水平对置双缸 拳击手",
+        "power": "145 ps",
+        "topSpeed": "200 km/h 以上"
+      }
     }
   },
   {
@@ -111,6 +246,70 @@
       "author": "Ermell",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/bmw-r90s.jpg",
+        "angle": "action",
+        "author": "Ermell",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg"
+      },
+      {
+        "src": "assets/bikes/bmw-r90s-front34.jpg",
+        "angle": "front34",
+        "author": "Bob Adams from Amanzimtoti, South Africa",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABMW_R90_%2817485291151%29.jpg"
+      },
+      {
+        "src": "assets/bikes/bmw-r90s-rear34.jpg",
+        "angle": "rear34",
+        "author": "Lothar Spurzem",
+        "license": "CC BY-SA 2.0 de",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Classic",
+        "summary": "The first production boxer past 200 km/h. Not a museum piece but a classic you can ride, the model that wrote the word sport into BMW's name.",
+        "highlights": [
+          "First boxer to pass 200 km/h, 1973",
+          "Handlebar-mounted 'S' fairing",
+          "Dell'Orto carburettors",
+          "Spiritual root of today's R nineT"
+        ],
+        "engine": "Air-cooled flat-twin boxer",
+        "power": "67 ps",
+        "topSpeed": "200 km/h"
+      },
+      "ja": {
+        "category": "クラシック",
+        "summary": "200 km/hを初めて超えた量産ボクサー。飾るためではなく走れるクラシックとして、BMWに「スポーツ」という言葉を刻んだモデル。",
+        "highlights": [
+          "1973年、初の200 km/h超えボクサー",
+          "ハンドルマウントの「S」フェアリング",
+          "デロルトキャブレター",
+          "現代R nineTの精神的源流"
+        ],
+        "engine": "空冷 水平対向2気筒 ボクサー",
+        "power": "67 ps",
+        "topSpeed": "200 km/h"
+      },
+      "zh": {
+        "category": "经典",
+        "summary": "首款突破 200 km/h 的量产拳击手。不是陈列品，而是可以骑行的经典——正是它把“运动”写进了 BMW 的名字。",
+        "highlights": [
+          "1973 年首款突破 200 km/h 的拳击手",
+          "把手式 “S” 整流罩",
+          "Dell'Orto 化油器",
+          "当代 R nineT 的精神源头"
+        ],
+        "engine": "风冷 水平对置双缸 拳击手",
+        "power": "67 ps",
+        "topSpeed": "200 km/h"
+      }
     }
   },
   {
@@ -150,6 +349,70 @@
       "author": "802xr",
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V4_SP.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/ducati-panigale-v4s.jpg",
+        "angle": "front34",
+        "author": "802xr",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V4_SP.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-panigale-v4s-side.jpg",
+        "angle": "side",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_Superleggera_V4_-_container.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-panigale-v4s-front.jpg",
+        "angle": "front",
+        "author": "TaurusEmerald",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_Panigale_V4_S_Corse.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Superbike",
+        "summary": "The Italian superbike that carries MotoGP technology most directly. A Desmosedici V4, aluminium front frame and Öhlins electronic suspension push the limit further at every lap.",
+        "highlights": [
+          "1,103 cc Desmosedici V4 · 216 ps",
+          "Öhlins Smart EC suspension",
+          "Brembo Stylema R · winglets",
+          "175 kg dry"
+        ],
+        "engine": "Liquid-cooled V4 Desmosedici Stradale",
+        "power": "216 ps",
+        "topSpeed": "Over 300 km/h"
+      },
+      "ja": {
+        "category": "スーパーバイク",
+        "summary": "MotoGPの技術を最も直接的に移したイタリアン・スーパーバイク。デスモセディチV4とアルミフロントフレーム、Öhlins電子制御サスペンションがサーキットの限界を押し上げる。",
+        "highlights": [
+          "1,103cc デスモセディチV4・216 ps",
+          "Öhlins Smart EC 電子制御サスペンション",
+          "ブレンボ・スタイルマR・ウイングレット",
+          "乾燥重量175kg"
+        ],
+        "engine": "水冷 V型4気筒 デスモセディチ・ストラダーレ",
+        "power": "216 ps",
+        "topSpeed": "300 km/h 以上"
+      },
+      "zh": {
+        "category": "超级跑车",
+        "summary": "最直接承袭 MotoGP 技术的意大利超级跑车。Desmosedici V4、铝合金前车架与 Öhlins 电子悬挂，把赛道极限一再推高。",
+        "highlights": [
+          "1103 cc Desmosedici V4 · 216 ps",
+          "Öhlins Smart EC 电子悬挂",
+          "Brembo Stylema R · 定风翼",
+          "干重 175 kg"
+        ],
+        "engine": "液冷 V型四缸 Desmosedici Stradale",
+        "power": "216 ps",
+        "topSpeed": "300 km/h 以上"
+      }
     }
   },
   {
@@ -188,6 +451,63 @@
       "author": "AnotherLocalAuthor",
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Monster%2B_937_a.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/ducati-monster.jpg",
+        "angle": "side",
+        "author": "AnotherLocalAuthor",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Monster%2B_937_a.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-monster-rear34.jpg",
+        "angle": "rear34",
+        "author": "AnotherLocalAuthor",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMonster%2B_937_b.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Naked",
+        "summary": "The line that began with the first Monster in 1993 — a Ducati made for the city. An aluminium front frame and the 937 cc Testastretta keep it light, supple and quick on any street.",
+        "highlights": [
+          "937 cc Testastretta 11° · 111 ps",
+          "Aluminium front frame",
+          "Four riding modes · quickshifter",
+          "The centre of Ducati's entry line-up"
+        ],
+        "engine": "Liquid-cooled L-twin Testastretta 11°",
+        "power": "111 ps",
+        "topSpeed": "225 km/h"
+      },
+      "ja": {
+        "category": "ネイキッド",
+        "summary": "1993年の初代モンスターが築いた「街のためのドゥカティ」の系譜。アルミフロントフレームと937ccテスタストレッタが、軽くしなやかな市街走行を生む。",
+        "highlights": [
+          "937cc テスタストレッタ11°・111 ps",
+          "アルミフロントフレーム",
+          "4つのライディングモード・クイックシフター",
+          "ドゥカティ入門ラインの中心"
+        ],
+        "engine": "水冷 L型2気筒 テスタストレッタ 11°",
+        "power": "111 ps",
+        "topSpeed": "225 km/h"
+      },
+      "zh": {
+        "category": "街车",
+        "summary": "延续 1993 年初代 Monster 开创的城市杜卡迪血统。铝合金前车架与 937 cc Testastretta，让市区骑行轻盈而柔顺。",
+        "highlights": [
+          "937 cc Testastretta 11° · 111 ps",
+          "铝合金前车架",
+          "四种骑行模式 · 快排",
+          "杜卡迪入门车系的核心"
+        ],
+        "engine": "液冷 L型双缸 Testastretta 11°",
+        "power": "111 ps",
+        "topSpeed": "225 km/h"
+      }
     }
   },
   {
@@ -226,6 +546,70 @@
       "author": "https://www.flickr.com/photos/klausnahr/",
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/ducati-1199-panigale.jpg",
+        "angle": "front34",
+        "author": "https://www.flickr.com/photos/klausnahr/",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-1199-panigale-side.jpg",
+        "angle": "side",
+        "author": "Decio \"desmodex\"",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_1199_Superleggera_%2810760373606%29.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-1199-panigale-rear34.jpg",
+        "angle": "rear34",
+        "author": "Decio \"desmodex\"",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_1199_Superleggera_%2810760584383%29.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Superbike",
+        "summary": "The model that rebuilt the Ducati superbike around a monocoque and an underslung swingarm. At 195 ps, the 1,198 cc Superquadro was the peak of the production V-twin of its day.",
+        "highlights": [
+          "Monocoque aluminium frame",
+          "1,198 cc Superquadro · 195 ps",
+          "188 kg dry",
+          "The start of Ducati's superbike generational shift"
+        ],
+        "engine": "Liquid-cooled L-twin Superquadro",
+        "power": "195 ps",
+        "topSpeed": "285 km/h"
+      },
+      "ja": {
+        "category": "スーパーバイク",
+        "summary": "モノコックフレームとアンダースラングスイングアームでドゥカティのスーパーバイクを作り直したモデル。1,198ccスーパークアドロの195 psは当時の量産Vツインの頂点だった。",
+        "highlights": [
+          "モノコック・アルミフレーム",
+          "1,198cc スーパークアドロ・195 ps",
+          "乾燥重量188kg",
+          "ドゥカティ スーパーバイク世代交代の始まり"
+        ],
+        "engine": "水冷 L型2気筒 スーパークアドロ",
+        "power": "195 ps",
+        "topSpeed": "285 km/h"
+      },
+      "zh": {
+        "category": "超级跑车",
+        "summary": "以单壳体车架与下置摇臂彻底重写杜卡迪超级跑车的车型。1198 cc Superquadro 的 195 ps，是当时量产 V 型双缸的顶点。",
+        "highlights": [
+          "单壳体铝合金车架",
+          "1198 cc Superquadro · 195 ps",
+          "干重 188 kg",
+          "杜卡迪超级跑车换代的起点"
+        ],
+        "engine": "液冷 L型双缸 Superquadro",
+        "power": "195 ps",
+        "topSpeed": "285 km/h"
+      }
     }
   },
   {
@@ -264,11 +648,75 @@
       "author": "Dan Monsieurle",
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ducati_916.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/ducati-916.jpg",
+        "angle": "front34",
+        "author": "Dan Monsieurle",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ducati_916.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-916-cockpit.jpg",
+        "angle": "cockpit",
+        "author": "ScuderiaAssindia",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati916SPS_Instrumente_ScuderiaAssindia.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-916-detail.jpg",
+        "angle": "detail",
+        "author": "ScuderiaAssindia",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati916SPS_Schalldaempfer_ScuderiaAsndia.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Classic Superbike",
+        "summary": "The summit of Massimo Tamburini's design for Ducati. Launched in 1994, the 916 dominated WSBK and turned Italian red into a global desire.",
+        "highlights": [
+          "Desmoquattro four-valve L-twin",
+          "WSBK champion 1994–98",
+          "Underseat dual exhaust",
+          "The archetype of modern Ducati design"
+        ],
+        "engine": "Liquid-cooled L-twin Desmoquattro",
+        "power": "109 ps",
+        "topSpeed": "260 km/h"
+      },
+      "ja": {
+        "category": "クラシックスーパーバイク",
+        "summary": "マッシモ・タンブリーニが描いたドゥカティデザインの頂点。1994年に登場した916はWSBKを支配し、「イタリアンレッド」を世界の憧れに変えた。",
+        "highlights": [
+          "デスモクアトロ 4バルブ Lツイン",
+          "1994〜98 WSBK王者",
+          "アンダーシート・デュアルエキゾースト",
+          "現代ドゥカティデザインの原型"
+        ],
+        "engine": "水冷 L型2気筒 デスモクアトロ",
+        "power": "109 ps",
+        "topSpeed": "260 km/h"
+      },
+      "zh": {
+        "category": "经典超级跑车",
+        "summary": "Massimo Tamburini 为杜卡迪绘制的设计巅峰。1994 年问世的 916 统治 WSBK，让“意大利红”成为全世界的渴望。",
+        "highlights": [
+          "Desmoquattro 四气门 L 型双缸",
+          "1994–98 WSBK 冠军",
+          "座下双出排气",
+          "现代杜卡迪设计的原型"
+        ],
+        "engine": "液冷 L型双缸 Desmoquattro",
+        "power": "109 ps",
+        "topSpeed": "260 km/h"
+      }
     }
   },
   {
     "id": "honda-fireblade-sp",
-    "hero": true,
+    "hero": false,
     "brand": "honda",
     "model": "CBR1000RR-R Fireblade SP",
     "year": 2026,
@@ -303,6 +751,72 @@
       "author": "Chanokchon",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2024_Honda_CBR1000RR-R_Fireblade_SP.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-fireblade-sp.jpg",
+        "angle": "front34",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2024_Honda_CBR1000RR-R_Fireblade_SP.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-fireblade-sp-front.jpg",
+        "angle": "front",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2023_Honda_CBR1000RR-R_Fireblade_SP_30th_Anniversary_Edition_(20251019).jpg",
+        "title": "File:2023 Honda CBR1000RR-R Fireblade SP 30th Anniversary Edition (20251019).jpg"
+      },
+      {
+        "src": "assets/bikes/honda-fireblade-sp-front34.jpg",
+        "angle": "front34",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2023_Honda_CBR1000RR-R_Fireblade_SP_30th_Anniversary_Edition_(20241102).jpg",
+        "title": "File:2023 Honda CBR1000RR-R Fireblade SP 30th Anniversary Edition (20241102).jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Super Sport",
+        "summary": "Honda's flagship, with its racing technology condensed for the road. Winglets taken from MotoGP and a dual-motor throttle-by-wire give the finest control on track.",
+        "highlights": [
+          "218 ps / 14,000 rpm",
+          "Third-generation Öhlins electronic suspension",
+          "Brembo Stylema R calipers",
+          "Three-level quickshifter as standard"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC",
+        "power": "218 ps",
+        "topSpeed": "299 km/h"
+      },
+      "ja": {
+        "category": "スーパースポーツ",
+        "summary": "ホンダのレース技術を公道用に凝縮したフラッグシップ。MotoGP由来のウイングレットとデュアルモーターのスロットル・バイ・ワイヤがサーキットでの精密なコントロールを生む。",
+        "highlights": [
+          "218 ps / 14,000 rpm",
+          "第3世代 Öhlins 電子制御サスペンション",
+          "ブレンボ・スタイルマR キャリパー",
+          "3段階調整クイックシフター標準"
+        ],
+        "engine": "水冷 直列4気筒 DOHC",
+        "power": "218 ps",
+        "topSpeed": "299 km/h"
+      },
+      "zh": {
+        "category": "运动跑车",
+        "summary": "把本田赛车技术凝练到公路的旗舰。源自 MotoGP 的定风翼与双电机线控油门，带来赛道上最精细的操控。",
+        "highlights": [
+          "218 ps / 14,000 rpm",
+          "第三代 Öhlins 电子悬挂",
+          "Brembo Stylema R 卡钳",
+          "三段可调快排为标准配置"
+        ],
+        "engine": "液冷 直列四缸 DOHC",
+        "power": "218 ps",
+        "topSpeed": "299 km/h"
+      }
     }
   },
   {
@@ -341,6 +855,56 @@
       "author": "Chanokchon",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2025_Honda_CB1000_Hornet_SP.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-cb1000-hornet.jpg",
+        "angle": "front34",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2025_Honda_CB1000_Hornet_SP.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Naked",
+        "summary": "A hyper naked built around the CBR1000RR engine family. The SP adds an Öhlins rear shock, Brembo brakes and a quickshifter, making it exceptional value.",
+        "highlights": [
+          "157 ps litre-class four",
+          "Öhlins rear shock · Brembo Stylema calipers",
+          "5-inch TFT · three riding modes",
+          "An aggressive KRW 17.6 million"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC",
+        "power": "157 ps",
+        "topSpeed": "230 km/h"
+      },
+      "ja": {
+        "category": "ネイキッド",
+        "summary": "CBR1000RR系エンジンをネイキッドに移したハイパーネイキッド。SPはÖhlinsリヤショックとブレンボブレーキ、クイックシフターを追加し、価格以上の装備を持つ。",
+        "highlights": [
+          "157 ps リッター級4気筒",
+          "Öhlinsリヤショック・ブレンボ スタイルマ キャリパー",
+          "5インチTFT・3つの走行モード",
+          "1,760万ウォンという攻めの価格"
+        ],
+        "engine": "水冷 直列4気筒 DOHC",
+        "power": "157 ps",
+        "topSpeed": "230 km/h"
+      },
+      "zh": {
+        "category": "街车",
+        "summary": "以 CBR1000RR 同系发动机打造的高性能街车。SP 版增加 Öhlins 后避震、Brembo 制动与快排，配置对价格格外慷慨。",
+        "highlights": [
+          "157 ps 公升级四缸",
+          "Öhlins 后避震 · Brembo Stylema 卡钳",
+          "5 英寸 TFT · 三种骑行模式",
+          "1760 万韩元的高性价比"
+        ],
+        "engine": "液冷 直列四缸 DOHC",
+        "power": "157 ps",
+        "topSpeed": "230 km/h"
+      }
     }
   },
   {
@@ -379,6 +943,63 @@
       "author": "Saggittarius A",
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Honda_Goldwing_-_EICMA_2024.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-gold-wing.jpg",
+        "angle": "front34",
+        "author": "Saggittarius A",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Honda_Goldwing_-_EICMA_2024.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-gold-wing-side.jpg",
+        "angle": "side",
+        "author": "stevelyon",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABMW_K_1200_LT_-_14898605679.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Tourer",
+        "summary": "For more than fifty years the benchmark of the large tourer. A 1,833 cc flat-six, seven-speed DCT and even an airbag make it the least tiring way to cross a continent.",
+        "highlights": [
+          "1,833 cc flat-six",
+          "7-speed DCT · airbag · Apple CarPlay",
+          "Electronic suspension · hill hold",
+          "50th Anniversary edition also offered"
+        ],
+        "engine": "Liquid-cooled flat-6 SOHC",
+        "power": "126 ps",
+        "topSpeed": "180 km/h"
+      },
+      "ja": {
+        "category": "ツアラー",
+        "summary": "半世紀以上にわたり大型ツアラーの基準であり続けた名前。1,833cc水平対向6気筒と7速DCT、エアバッグまで備え、長距離の疲労を最も少なくする。",
+        "highlights": [
+          "1,833cc 水平対向6気筒",
+          "7速DCT・エアバッグ・Apple CarPlay",
+          "電子制御サスペンション・ヒルホールド",
+          "50周年記念エディションも展開"
+        ],
+        "engine": "水冷 水平対向6気筒 SOHC",
+        "power": "126 ps",
+        "topSpeed": "180 km/h"
+      },
+      "zh": {
+        "category": "旅行车",
+        "summary": "半个多世纪以来大型旅行车的标杆。1833 cc 水平对置六缸、七速 DCT 以至安全气囊，让长途跋涉最不疲惫。",
+        "highlights": [
+          "1833 cc 水平对置六缸",
+          "七速 DCT · 气囊 · Apple CarPlay",
+          "电子悬挂 · 坡道保持",
+          "同步发售五十周年纪念版"
+        ],
+        "engine": "液冷 水平对置六缸 SOHC",
+        "power": "126 ps",
+        "topSpeed": "180 km/h"
+      }
     }
   },
   {
@@ -417,6 +1038,63 @@
       "author": "Chanokchon",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2026_Honda_Monkey_125_ABS.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-monkey.jpg",
+        "angle": "front34",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2026_Honda_Monkey_125_ABS.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-monkey-front.jpg",
+        "angle": "front",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHonda_Monkey_125_2026.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Mini Classic",
+        "summary": "A little classic that keeps the proportions of the 1960s Monkey and fills them with modern safety kit. At 104 kg, with ABS, LED lighting and a smart key, it is a city toy in the best sense.",
+        "highlights": [
+          "124 cc air-cooled single · five speeds",
+          "ABS · LED · smart key",
+          "104 kg chassis",
+          "Endlessly customisable"
+        ],
+        "engine": "Air-cooled single SOHC",
+        "power": "9.4 ps",
+        "topSpeed": "95 km/h"
+      },
+      "ja": {
+        "category": "ミニクラシック",
+        "summary": "1960年代モンキーの比例をそのままに、現代の安全装備を満たしたリトルクラシック。104kgの車体にABSとLED、スマートキーを備え、街の遊び心を体現する。",
+        "highlights": [
+          "124cc 空冷エンジン・5速",
+          "ABS・LED・スマートキー",
+          "104kgの軽量車体",
+          "無限のカスタマイズ性"
+        ],
+        "engine": "空冷 単気筒 SOHC",
+        "power": "9.4 ps",
+        "topSpeed": "95 km/h"
+      },
+      "zh": {
+        "category": "迷你复古",
+        "summary": "完整保留 1960 年代 Monkey 比例的小型经典，并以现代安全配置填满。104 kg 车身配上 ABS、LED 与智能钥匙，是城市里最好的玩物。",
+        "highlights": [
+          "124 cc 风冷单缸 · 五挡",
+          "ABS · LED · 智能钥匙",
+          "104 kg 轻量车身",
+          "无限的改装空间"
+        ],
+        "engine": "风冷 单缸 SOHC",
+        "power": "9.4 ps",
+        "topSpeed": "95 km/h"
+      }
     }
   },
   {
@@ -455,6 +1133,77 @@
       "author": "Ronald Saunders from Warrington, UK",
       "license": "CC BY-SA 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_HONDA_CB750._1969-2003._750cc_FOUR_CYLINDER..jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-cb750-four.jpg",
+        "angle": "front34",
+        "author": "Ronald Saunders from Warrington, UK",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_HONDA_CB750._1969-2003._750cc_FOUR_CYLINDER..jpg"
+      },
+      {
+        "src": "assets/bikes/honda-cb750-four-side.jpg",
+        "angle": "side",
+        "author": "AlfvanBeem",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABlue_Honda_750_Four.JPG"
+      },
+      {
+        "src": "assets/bikes/honda-cb750-four-cockpit.jpg",
+        "angle": "cockpit",
+        "author": "photobeppus",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHonda_CB_750_Four_%2816850424686%29.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-cb750-four-engine.jpg",
+        "angle": "engine",
+        "author": "photobeppus",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHonda_CB_750_Four_%2816256338033%29.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Classic",
+        "summary": "The 1969 CB750 Four that first taught the world the word superbike. The first production four-cylinder with a front disc brake, and the starting point of every four-cylinder roadster since.",
+        "highlights": [
+          "First production four with a front disc brake",
+          "67 ps / 8,000 rpm",
+          "Sold for a decade from 1969",
+          "The origin of the modern classic boom"
+        ],
+        "engine": "Air-cooled inline-4 SOHC",
+        "power": "67 ps",
+        "topSpeed": "200 km/h"
+      },
+      "ja": {
+        "category": "クラシック",
+        "summary": "「スーパーバイク」という言葉を初めて世に刻んだ1969年のCB750 Four。量産4気筒として初のフロントディスクブレーキを備え、今日の4気筒ロードスターの出発点となった。",
+        "highlights": [
+          "世界初の量産4気筒＋フロントディスクブレーキ",
+          "67 ps / 8,000 rpm",
+          "1969年から10年間販売",
+          "モダンクラシックブームの原型"
+        ],
+        "engine": "空冷 直列4気筒 SOHC",
+        "power": "67 ps",
+        "topSpeed": "200 km/h"
+      },
+      "zh": {
+        "category": "经典",
+        "summary": "1969 年的 CB750 Four，第一次让大众记住“超级摩托车”这个词。首款量产四缸配前盘式制动，也是今日所有四缸街车的起点。",
+        "highlights": [
+          "全球首款量产四缸 + 前盘式制动",
+          "67 ps / 8,000 rpm",
+          "1969 年起销售十年",
+          "现代复古浪潮的原型"
+        ],
+        "engine": "风冷 直列四缸 SOHC",
+        "power": "67 ps",
+        "topSpeed": "200 km/h"
+      }
     }
   },
   {
@@ -494,6 +1243,70 @@
       "author": "Daniel Hartwig from San Mateo, CA, USA",
       "license": "CC BY 2.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2R_%2819786257286%29.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-ninja-h2r.jpg",
+        "angle": "side",
+        "author": "Daniel Hartwig from San Mateo, CA, USA",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2R_%2819786257286%29.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-h2r-front34.jpg",
+        "angle": "front34",
+        "author": "Baoothersks",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_H2_2023-12-9.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-h2r-engine.jpg",
+        "angle": "engine",
+        "author": "Rainmaker47",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_Balanced_Supercharged_Engine_Concept.JPG"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Hyper Sport",
+        "summary": "The only production supercharged machine of its kind, built from Kawasaki's aviation and gas-turbine engineering. A track-only hyper sport that is never road legal, allocated to very few owners here.",
+        "highlights": [
+          "998 cc supercharged engine, 326 ps with ram-air",
+          "Brembo Stylema calipers · KYB AOS-II RACING forks",
+          "Öhlins TTX36 rear shock · track slicks",
+          "Limited allocation for Korea"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC supercharged",
+        "power": "310 ps (326 ps with ram-air)",
+        "topSpeed": "Over 400 km/h (circuit)"
+      },
+      "ja": {
+        "category": "ハイパースポーツ",
+        "summary": "カワサキの航空・ガスタービン技術から生まれた、世界で唯一の量産スーパーチャージャー車。公道走行不可のサーキット専用ハイパースポーツで、国内への割当はごくわずか。",
+        "highlights": [
+          "998cc スーパーチャージャー、ラムエア時326 ps",
+          "ブレンボ スタイルマ キャリパー・KYB AOS-II RACINGフォーク",
+          "Öhlins TTX36 リヤショック・サーキット専用スリック",
+          "国内限定割当モデル"
+        ],
+        "engine": "水冷 直列4気筒 DOHC スーパーチャージャー",
+        "power": "310 ps（ラムエア時 326 ps）",
+        "topSpeed": "400 km/h 以上（サーキット）"
+      },
+      "zh": {
+        "category": "超级运动",
+        "summary": "来自川崎航空与燃气轮机技术的唯一量产机械增压车型。不可上路的赛道专属超级运动车，国内配额极少。",
+        "highlights": [
+          "998 cc 机械增压发动机，冲压进气 326 ps",
+          "Brembo Stylema 卡钳 · KYB AOS-II RACING 前叉",
+          "Öhlins TTX36 后避震 · 赛道光头胎",
+          "国内限量配额"
+        ],
+        "engine": "液冷 直列四缸 DOHC 机械增压",
+        "power": "310 ps（冲压进气 326 ps）",
+        "topSpeed": "400 km/h 以上（赛道）"
+      }
     }
   },
   {
@@ -533,6 +1346,70 @@
       "author": "Heselnut",
       "license": "CC0",
       "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-ninja-zx10r.jpg",
+        "angle": "side",
+        "author": "Heselnut",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-zx10r-rear34.jpg",
+        "angle": "rear34",
+        "author": "Heselnut",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-zx10r-detail.jpg",
+        "angle": "detail",
+        "author": "Thesupermat",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AParis_-_Salon_de_la_moto_2011_-_Kawasaki_-_Ninja_ZX-10R_-_003.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Super Sport",
+        "summary": "The race replica that carried Kawasaki to seven WSBK titles. The 2026 model adds larger winglets and a five-inch TFT display, lifting aerodynamics and usability together.",
+        "highlights": [
+          "Larger winglets for high-speed stability",
+          "Showa BFF forks · BFRC lite rear shock",
+          "Brembo M50 monobloc calipers",
+          "5-inch TFT · smartphone connectivity"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC",
+        "power": "196 ps (206 ps with ram-air)",
+        "topSpeed": "299 km/h"
+      },
+      "ja": {
+        "category": "スーパースポーツ",
+        "summary": "WSBK 7回のタイトルをもたらしたレースレプリカ。2026年モデルは大型ウイングレットと5インチTFTを追加し、空力と快適性を同時に高めた。",
+        "highlights": [
+          "大型ウイングレットで高速安定性を強化",
+          "ショーワ BFFフォーク・BFRC lite リヤショック",
+          "ブレンボ M50 モノブロックキャリパー",
+          "5インチTFT・スマートフォン連携"
+        ],
+        "engine": "水冷 直列4気筒 DOHC",
+        "power": "196 ps（ラムエア時 206 ps）",
+        "topSpeed": "299 km/h"
+      },
+      "zh": {
+        "category": "运动跑车",
+        "summary": "为川崎赢得七次 WSBK 冠军的赛车复刻。2026 款加大定风翼并配 5 英寸 TFT，空气动力学与日常便利同步提升。",
+        "highlights": [
+          "加大定风翼强化高速稳定",
+          "Showa BFF 前叉 · BFRC lite 后避震",
+          "Brembo M50 单体卡钳",
+          "5 英寸 TFT · 手机互联"
+        ],
+        "engine": "液冷 直列四缸 DOHC",
+        "power": "196 ps（冲压进气 206 ps）",
+        "topSpeed": "299 km/h"
+      }
     }
   },
   {
@@ -571,6 +1448,70 @@
       "author": "Kidfly182",
       "license": "CC BY 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_500.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-ninja-500.jpg",
+        "angle": "front34",
+        "author": "Kidfly182",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_500.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-500-action.jpg",
+        "angle": "action",
+        "author": "Herbert Krickl, www.foto-herbert.com",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARoland_Resch%2C_Kawasaki_Ninja500%2C_Motorsportarena_Bad_Fischau_2025.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-500-front.jpg",
+        "angle": "front",
+        "author": "AVMOTO",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_500_SE_2025.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Sport",
+        "summary": "The middleweight that lets a new rider learn the super sport posture with the least effort. A smooth 451 cc parallel twin and a 171 kg chassis feel at home in the city and on a winding road.",
+        "highlights": [
+          "451 cc parallel twin · assist & slipper clutch",
+          "Traction control · ABS as standard",
+          "171 kg chassis",
+          "KRW 9.35 million in black / 9.57 million in green"
+        ],
+        "engine": "Liquid-cooled parallel-twin DOHC",
+        "power": "45 ps",
+        "topSpeed": "190 km/h"
+      },
+      "ja": {
+        "category": "スポーツ",
+        "summary": "スーパースポーツの姿勢を最も気軽に学べるミドルクラス。451cc並列2気筒の滑らかな出力と171kgの軽量車体が、市街地でもワインディングでも快適。",
+        "highlights": [
+          "451cc 並列2気筒・アシスト＆スリッパークラッチ",
+          "トラクションコントロール・ABS標準",
+          "171kgの軽量車体",
+          "ブラック935万ウォン／グリーン957万ウォン"
+        ],
+        "engine": "水冷 並列2気筒 DOHC",
+        "power": "45 ps",
+        "topSpeed": "190 km/h"
+      },
+      "zh": {
+        "category": "运动",
+        "summary": "让入门骑手最轻松地掌握超级运动姿态的中量级。451 cc 并列双缸的顺滑输出与 171 kg 车身，市区与山路都从容。",
+        "highlights": [
+          "451 cc 并列双缸 · 辅助滑动离合",
+          "牵引力控制 · ABS 标配",
+          "171 kg 轻量车身",
+          "黑色 935 万 / 绿色 957 万韩元"
+        ],
+        "engine": "液冷 并列双缸 DOHC",
+        "power": "45 ps",
+        "topSpeed": "190 km/h"
+      }
     }
   },
   {
@@ -609,6 +1550,70 @@
       "author": "MotorideSA",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z900RS_2026.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-z900rs.jpg",
+        "angle": "side",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z900RS_2026.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-z900rs-front34.jpg",
+        "angle": "front34",
+        "author": "RuinDig/Yuki Uchida",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AJapan-Mobility-Show-2025-RuinDig_2727.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-z900rs-cockpit.jpg",
+        "angle": "cockpit",
+        "author": "Jeromepithon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATdbz900rs2024.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Retro Sport",
+        "summary": "Retro sport rebuilt from the silhouette of the Z1 with modern engineering. The 2026 model adds an electronic throttle, six-axis IMU and quickshifter, keeping feeling and performance together.",
+        "highlights": [
+          "2026 model: 116 ps with six-axis IMU",
+          "Bi-directional quickshifter · cruise control",
+          "Z1-homage megaphone silencers",
+          "SE adds Öhlins rear shock and Brembo calipers"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC",
+        "power": "116 ps",
+        "topSpeed": "210 km/h"
+      },
+      "ja": {
+        "category": "レトロスポーツ",
+        "summary": "Z1のシルエットを現代技術で立て直したレトロスポーツ。2026年モデルは電子スロットルと6軸IMU、クイックシフターを追加し、感性と性能を両立した。",
+        "highlights": [
+          "2026年モデル 116 ps・6軸IMU搭載",
+          "上下双方向クイックシフター・クルーズコントロール標準",
+          "Z1オマージュのメガホンサイレンサー",
+          "SEはÖhlinsリヤショック・ブレンボキャリパー"
+        ],
+        "engine": "水冷 直列4気筒 DOHC",
+        "power": "116 ps",
+        "topSpeed": "210 km/h"
+      },
+      "zh": {
+        "category": "复古运动",
+        "summary": "以现代技术重塑 Z1 轮廓的复古运动车。2026 款加入电子油门、六轴 IMU 与快排，情怀与性能兼得。",
+        "highlights": [
+          "2026 款 116 ps · 六轴 IMU",
+          "双向快排 · 定速巡航标配",
+          "致敬 Z1 的喇叭口消音器",
+          "SE 版配 Öhlins 后避震与 Brembo 卡钳"
+        ],
+        "engine": "液冷 直列四缸 DOHC",
+        "power": "116 ps",
+        "topSpeed": "210 km/h"
+      }
     }
   },
   {
@@ -647,6 +1652,70 @@
       "author": "Rikita",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-ninja-h2-2015.jpg",
+        "angle": "side",
+        "author": "Rikita",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-h2-2015-front34.jpg",
+        "angle": "front34",
+        "author": "Thesupermat",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_H2_SX_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-ninja-h2-2015-rear34.jpg",
+        "angle": "rear34",
+        "author": "Brianhe",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_H2R_Seattle_motorcycle_show.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Hyper Sport",
+        "summary": "The 2015 moment that turned the idea of a supercharged production bike into reality. Kawasaki's aerospace supercharger and trellis frame set a new benchmark for road-legal hyperbikes.",
+        "highlights": [
+          "World's first production supercharged road bike",
+          "200 ps · 337 km/h",
+          "Trellis frame · single-sided swingarm",
+          "The road-going version of the H2R"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC supercharged",
+        "power": "200 ps",
+        "topSpeed": "337 km/h"
+      },
+      "ja": {
+        "category": "ハイパースポーツ",
+        "summary": "スーパーチャージャーを量産車に載せるという発想を現実にした2015年の事件。カワサキの航空宇宙技術によるスーパーチャージャーとトレリスフレームが、公道用ハイパーバイクの新基準を築いた。",
+        "highlights": [
+          "世界初の量産スーパーチャージャー・ロードバイク",
+          "200 ps・337 km/h",
+          "トレリスフレーム・片持ちスイングアーム",
+          "H2Rの公道版"
+        ],
+        "engine": "水冷 直列4気筒 DOHC スーパーチャージャー",
+        "power": "200 ps",
+        "topSpeed": "337 km/h"
+      },
+      "zh": {
+        "category": "超级运动",
+        "summary": "2015 年，把“量产机械增压”从设想变为现实。川崎航空航天技术打造的增压器与钢管车架，为公路超级摩托立下新标准。",
+        "highlights": [
+          "全球首款量产机械增压公路车",
+          "200 ps · 337 km/h",
+          "钢管车架 · 单摇臂",
+          "H2R 的公路版本"
+        ],
+        "engine": "液冷 直列四缸 DOHC 机械增压",
+        "power": "200 ps",
+        "topSpeed": "337 km/h"
+      }
     }
   },
   {
@@ -685,6 +1754,70 @@
       "author": "Tokumeigakarinoaoshima",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-gpz900r.jpg",
+        "angle": "front34",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-gpz900r-side.jpg",
+        "angle": "side",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick_%282%29.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-gpz900r-rear34.jpg",
+        "angle": "rear34",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Classic Superbike",
+        "summary": "The first production machine past 250 km/h and the beginning of the name Ninja. Made a symbol of an era by Top Gun, it is still a legend collectors seek.",
+        "highlights": [
+          "243 km/h top speed in 1984",
+          "Liquid-cooled four-cylinder, 16 valves",
+          "The original Ninja",
+          "Rediscovered through Top Gun's Maverick edition"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC 16-valve",
+        "power": "115 ps",
+        "topSpeed": "243 km/h"
+      },
+      "ja": {
+        "category": "クラシックスーパーバイク",
+        "summary": "世界初の量産250 km/h超えマシンであり、「Ninja」という名前の始まり。映画『トップガン』で一時代の象徴となり、今もコレクターが求める伝説。",
+        "highlights": [
+          "1984年 最高速度243 km/h",
+          "液冷4気筒16バルブエンジン",
+          "Ninjaネーミングの元祖",
+          "『トップガン』マーヴェリック仕様で再注目"
+        ],
+        "engine": "水冷 直列4気筒 DOHC 16バルブ",
+        "power": "115 ps",
+        "topSpeed": "243 km/h"
+      },
+      "zh": {
+        "category": "经典超级跑车",
+        "summary": "全球首款突破 250 km/h 的量产车，也是“Ninja”之名的起点。因《壮志凌云》成为一个时代的象征，至今仍是藏家追寻的传奇。",
+        "highlights": [
+          "1984 年最高时速 243 km/h",
+          "液冷四缸 16 气门发动机",
+          "Ninja 命名的原点",
+          "因《壮志凌云》特仕版再度受瞩目"
+        ],
+        "engine": "液冷 直列四缸 DOHC 16气门",
+        "power": "115 ps",
+        "topSpeed": "243 km/h"
+      }
     }
   },
   {
@@ -723,6 +1856,63 @@
       "author": "Kiranpawar3210",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/royal-enfield-gt650.jpg",
+        "angle": "front34",
+        "author": "Kiranpawar3210",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650.jpg"
+      },
+      {
+        "src": "assets/bikes/royal-enfield-gt650-front.jpg",
+        "angle": "front",
+        "author": "Raghurouthu1",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARaghu1.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Café Racer",
+        "summary": "A model that carries the café racer culture of the 1950s and 60s almost unchanged. The bright sound of the 648 cc parallel twin and low clip-ons make style at a slower pace.",
+        "highlights": [
+          "648 cc parallel twin · 47 ps",
+          "Clip-on bars · café racer stance",
+          "Five colourways",
+          "From KRW 8,810,000"
+        ],
+        "engine": "Air-cooled parallel-twin SOHC",
+        "power": "47 ps",
+        "topSpeed": "170 km/h"
+      },
+      "ja": {
+        "category": "カフェレーサー",
+        "summary": "1950〜60年代のカフェレーサー文化をそのまま移したモデル。648cc並列2気筒の軽快なサウンドと低いクリップオンハンドルが「ゆっくりな速度のスタイル」を示す。",
+        "highlights": [
+          "648cc 並列2気筒・47 ps",
+          "クリップオンハンドル・カフェレーサーポジション",
+          "5色のカラー",
+          "8,810,000ウォンから"
+        ],
+        "engine": "空冷 並列2気筒 SOHC",
+        "power": "47 ps",
+        "topSpeed": "170 km/h"
+      },
+      "zh": {
+        "category": "咖啡骑士",
+        "summary": "几乎原样移植 1950–60 年代咖啡骑士文化的车型。648 cc 并列双缸的轻快声浪与低伏的分体式把手，演绎“慢速的风格”。",
+        "highlights": [
+          "648 cc 并列双缸 · 47 ps",
+          "分体把手 · 咖啡骑士骑姿",
+          "五种配色",
+          "881 万韩元起"
+        ],
+        "engine": "风冷 并列双缸 SOHC",
+        "power": "47 ps",
+        "topSpeed": "170 km/h"
+      }
     }
   },
   {
@@ -761,6 +1951,63 @@
       "author": "Rouv1505",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Royal-Enfield-Himalayan-450.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/royal-enfield-himalayan.jpg",
+        "angle": "front34",
+        "author": "Rouv1505",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Royal-Enfield-Himalayan-450.jpg"
+      },
+      {
+        "src": "assets/bikes/royal-enfield-himalayan-side.jpg",
+        "angle": "side",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Himalayan_450_Mana_Black.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Adventure",
+        "summary": "An adventure bike that lives up to a name born in the Himalayas. Royal Enfield's first liquid-cooled Sherpa 450 and a 196 kg chassis take it to real off-road.",
+        "highlights": [
+          "Sherpa 450 liquid-cooled engine",
+          "196 kg · 230 mm ground clearance",
+          "Tubeless spoked wheels (Mana Black)",
+          "From KRW 6,690,000"
+        ],
+        "engine": "Liquid-cooled single DOHC Sherpa 450",
+        "power": "40 ps",
+        "topSpeed": "160 km/h"
+      },
+      "ja": {
+        "category": "アドベンチャー",
+        "summary": "ヒマラヤで生まれた名にふさわしいアドベンチャー。ロイヤルエンフィールド初の水冷エンジン、シェルパ450と196kgの車体が本物のオフロードまで連れていく。",
+        "highlights": [
+          "シェルパ450 水冷エンジン",
+          "196kg・最低地上高230mm",
+          "チューブレススポークホイール（マナブラック）",
+          "6,690,000ウォンから"
+        ],
+        "engine": "水冷 単気筒 DOHC シェルパ450",
+        "power": "40 ps",
+        "topSpeed": "160 km/h"
+      },
+      "zh": {
+        "category": "探险",
+        "summary": "名副其实生于喜马拉雅的探险车。皇家恩菲尔德首款液冷 Sherpa 450 与 196 kg 车身，能带你去真正的越野路段。",
+        "highlights": [
+          "Sherpa 450 液冷发动机",
+          "196 kg · 230 mm 离地间隙",
+          "真空辐条轮（Mana 黑）",
+          "669 万韩元起"
+        ],
+        "engine": "液冷 单缸 DOHC Sherpa 450",
+        "power": "40 ps",
+        "topSpeed": "160 km/h"
+      }
     }
   },
   {
@@ -799,6 +2046,70 @@
       "author": "MotorideSA",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1000R_40th.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/suzuki-gsxr1000r.jpg",
+        "angle": "side",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1000R_40th.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-gsxr1000r-front34.jpg",
+        "angle": "front34",
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AParis_Motor_Show_2018%2C_Paris_%281Y7A1508%29.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-gsxr1000r-front.jpg",
+        "angle": "front",
+        "author": "GeneralLinda",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AGSX_R1000R.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Super Sport",
+        "summary": "The litre superbike reborn for the fortieth anniversary of the GSX-R. A Euro5+ engine, carbon winglets and a lithium-ion battery refine performance and weight together.",
+        "highlights": [
+          "GSX-R 40th Anniversary model",
+          "195.2 ps · 203 kg",
+          "Carbon winglets (Suzuka 8 Hours know-how)",
+          "An aggressive KRW 25.99 million"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC",
+        "power": "195.2 ps",
+        "topSpeed": "299 km/h"
+      },
+      "ja": {
+        "category": "スーパースポーツ",
+        "summary": "GSX-R誕生40周年に生まれ変わったリッタースーパーバイク。Euro5+対応エンジンとカーボンウイングレット、リチウムイオンバッテリーで性能と重量を同時に磨いた。",
+        "highlights": [
+          "GSX-R 40周年記念モデル",
+          "195.2 ps・203 kg",
+          "カーボンウイングレット（鈴鹿8時間の技術）",
+          "2,599万ウォンという攻めの価格"
+        ],
+        "engine": "水冷 直列4気筒 DOHC",
+        "power": "195.2 ps",
+        "topSpeed": "299 km/h"
+      },
+      "zh": {
+        "category": "运动跑车",
+        "summary": "为 GSX-R 四十周年重生的公升级超级跑车。Euro5+ 发动机、碳纤维定风翼与锂离子电池，让性能与重量同步精进。",
+        "highlights": [
+          "GSX-R 四十周年纪念版",
+          "195.2 ps · 203 kg",
+          "碳纤维定风翼（铃鹿八耐技术）",
+          "2599 万韩元的高性价比"
+        ],
+        "engine": "液冷 直列四缸 DOHC",
+        "power": "195.2 ps",
+        "topSpeed": "299 km/h"
+      }
     }
   },
   {
@@ -838,6 +2149,70 @@
       "author": "AlbertoSossella",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:HAYABUSA_2021_limited.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/suzuki-hayabusa.jpg",
+        "angle": "side",
+        "author": "AlbertoSossella",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:HAYABUSA_2021_limited.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-hayabusa-front34.jpg",
+        "angle": "front34",
+        "author": "PekePON",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASuzuki_Hayabusa_at_Tokyo_Motor_Show_2013-1.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-hayabusa-rear34.jpg",
+        "angle": "rear34",
+        "author": "Thesupermat",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AParis_-_Salon_de_la_moto_2011_-_Suzuki_-_Hayabusa_-_003.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Sport Tourer",
+        "summary": "Since 1999 the byword for the fastest production motorcycle. The overwhelming torque of a 1,340 cc four and an aerodynamic body turn long high-speed cruising into something exceptional.",
+        "highlights": [
+          "1,340 cc · 190 ps / 150 Nm",
+          "Three riding modes · cruise control",
+          "Aerodynamic body · dual discs",
+          "KRW 25,190,000 (2026)"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC",
+        "power": "190 ps",
+        "topSpeed": "299 km/h (limited)"
+      },
+      "ja": {
+        "category": "スポーツツアラー",
+        "summary": "1999年の登場以来「最速の量産車」の代名詞となった名前。1,340cc 4気筒の圧倒的なトルクと空力ボディが、長距離高速巡航を特別な体験にする。",
+        "highlights": [
+          "1,340cc・190 ps / 150 Nm",
+          "3つの走行モード・クルーズコントロール",
+          "空力ボディ・デュアルディスク",
+          "25,190,000ウォン（26年式）"
+        ],
+        "engine": "水冷 直列4気筒 DOHC",
+        "power": "190 ps",
+        "topSpeed": "299 km/h（リミッター）"
+      },
+      "zh": {
+        "category": "运动旅行",
+        "summary": "自 1999 年问世便成为“最快量产车”的代名词。1340 cc 四缸的磅礴扭矩与空气动力学车身，让长途高速巡航成为特别体验。",
+        "highlights": [
+          "1340 cc · 190 ps / 150 Nm",
+          "三种骑行模式 · 定速巡航",
+          "空气动力学车身 · 双碟",
+          "2519 万韩元（26 年式）"
+        ],
+        "engine": "液冷 直列四缸 DOHC",
+        "power": "190 ps",
+        "topSpeed": "299 km/h（限速）"
+      }
     }
   },
   {
@@ -876,6 +2251,70 @@
       "author": "Rainmaker47",
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-1100S_Katana.JPG"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/suzuki-katana.jpg",
+        "angle": "front34",
+        "author": "Rainmaker47",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-1100S_Katana.JPG"
+      },
+      {
+        "src": "assets/bikes/suzuki-katana-side.jpg",
+        "angle": "side",
+        "author": "https://commons.wikimedia.org/wiki/User:Rainmaker47 / Freisteller von Auge=mit",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASuzuki_GSX-1100S_Katana_noBG.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-katana-detail.jpg",
+        "angle": "detail",
+        "author": "Rainmaker47",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFuel_tank_of_Suzuki_GSX-1100S_Katana_%28cropped%29.JPG"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Classic",
+        "summary": "An angular silhouette worthy of the name 'sword'. Launched in 1981, the GSX1100S Katana turned lines drawn for function into pure form — a textbook of industrial design.",
+        "highlights": [
+          "Designed by Hans Muth",
+          "998 cc air-cooled four · 111 ps",
+          "Angular tank · one-piece seat",
+          "The origin of the 2020s Katana revival"
+        ],
+        "engine": "Air-cooled inline-4 DOHC",
+        "power": "111 ps",
+        "topSpeed": "230 km/h"
+      },
+      "ja": {
+        "category": "クラシック",
+        "summary": "「刀」という名にふさわしい角張ったシルエット。1981年に登場したGSX1100Sカタナは、機能のために引いた線をそのまま造形にした、産業デザインの教科書。",
+        "highlights": [
+          "ハンス・ムートのデザイン",
+          "998cc 空冷4気筒・111 ps",
+          "角張ったタンク・一体型シート",
+          "2020年代カタナ復活の原型"
+        ],
+        "engine": "空冷 直列4気筒 DOHC",
+        "power": "111 ps",
+        "topSpeed": "230 km/h"
+      },
+      "zh": {
+        "category": "经典",
+        "summary": "配得上“刀”之名的棱角轮廓。1981 年问世的 GSX1100S Katana，把为功能而画的线条直接化为造型，是工业设计的教科书。",
+        "highlights": [
+          "Hans Muth 设计",
+          "998 cc 风冷四缸 · 111 ps",
+          "棱角油箱 · 一体式座垫",
+          "2020 年代 Katana 复活的原型"
+        ],
+        "engine": "风冷 直列四缸 DOHC",
+        "power": "111 ps",
+        "topSpeed": "230 km/h"
+      }
     }
   },
   {
@@ -914,6 +2353,56 @@
       "author": "MotorideSA",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_1200_RX.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/triumph-speed-triple.jpg",
+        "angle": "side",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_1200_RX.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Roadster",
+        "summary": "The summit of the British roadster. The 183 ps of a 1,160 cc triple, Öhlins electronic suspension and Brembo brakes make track and winding road equally quick.",
+        "highlights": [
+          "1,160 cc triple · 183 ps",
+          "Öhlins Smart EC suspension",
+          "Brembo Stylema calipers",
+          "5-inch TFT · five riding modes"
+        ],
+        "engine": "Liquid-cooled inline-3 DOHC",
+        "power": "183 ps",
+        "topSpeed": "250 km/h"
+      },
+      "ja": {
+        "category": "ロードスター",
+        "summary": "英国ロードスターの頂点。1,160cc 3気筒が放つ183 psとÖhlins電子制御サスペンション、ブレンボブレーキがサーキットとワインディングをともに速くする。",
+        "highlights": [
+          "1,160cc 3気筒・183 ps",
+          "Öhlins Smart EC サスペンション",
+          "ブレンボ スタイルマ キャリパー",
+          "5インチTFT・5つの走行モード"
+        ],
+        "engine": "水冷 直列3気筒 DOHC",
+        "power": "183 ps",
+        "topSpeed": "250 km/h"
+      },
+      "zh": {
+        "category": "街跑",
+        "summary": "英式街跑的顶点。1160 cc 三缸的 183 ps，配合 Öhlins 电子悬挂与 Brembo 制动，赛道与山路都快得从容。",
+        "highlights": [
+          "1160 cc 三缸 · 183 ps",
+          "Öhlins Smart EC 悬挂",
+          "Brembo Stylema 卡钳",
+          "5 英寸 TFT · 五种骑行模式"
+        ],
+        "engine": "液冷 直列三缸 DOHC",
+        "power": "183 ps",
+        "topSpeed": "250 km/h"
+      }
     }
   },
   {
@@ -952,6 +2441,63 @@
       "author": "AmenMoto",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2017_Bonneville_T120_CSNDCC1.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/triumph-bonneville-t120.jpg",
+        "angle": "side",
+        "author": "AmenMoto",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_Bonneville_T120_CSNDCC1.jpg"
+      },
+      {
+        "src": "assets/bikes/triumph-bonneville-t120-front34.jpg",
+        "angle": "front34",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2021_Triumph_Bonneville_T120.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Modern Classic",
+        "summary": "A modern classic carrying the Bonneville name since 1959. The generous torque of a 1,200 cc twin, cruise control and heated grips make every ordinary ride a little more dignified.",
+        "highlights": [
+          "1,200 cc twin · 105 Nm",
+          "Cruise control · heated grips",
+          "The exhaust note of a 270° crank",
+          "From KRW 21,790,000"
+        ],
+        "engine": "Liquid-cooled parallel-twin SOHC, 270° crank",
+        "power": "80 ps",
+        "topSpeed": "180 km/h"
+      },
+      "ja": {
+        "category": "モダンクラシック",
+        "summary": "1959年から続くボンネビルの名を継ぐモダンクラシック。1,200cc 2気筒のゆとりあるトルクとクルーズコントロール、ヒーテッドグリップが日常の移動を品格あるものにする。",
+        "highlights": [
+          "1,200cc 2気筒・105 Nm",
+          "クルーズコントロール・ヒーテッドグリップ",
+          "270°クランク特有の排気音",
+          "21,790,000ウォンから"
+        ],
+        "engine": "水冷 並列2気筒 SOHC 270°クランク",
+        "power": "80 ps",
+        "topSpeed": "180 km/h"
+      },
+      "zh": {
+        "category": "现代复古",
+        "summary": "延续 1959 年 Bonneville 之名的现代复古。1200 cc 双缸的从容扭矩、定速巡航与加热手把，让每天的通勤也体面起来。",
+        "highlights": [
+          "1200 cc 双缸 · 105 Nm",
+          "定速巡航 · 加热手把",
+          "270° 曲轴特有的排气声浪",
+          "2179 万韩元起"
+        ],
+        "engine": "液冷 并列双缸 SOHC 270°曲轴",
+        "power": "80 ps",
+        "topSpeed": "180 km/h"
+      }
     }
   },
   {
@@ -990,6 +2536,63 @@
       "author": "Chanokchon",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2025_Yamaha_YZF-R9.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/yamaha-yzf-r9.jpg",
+        "angle": "front34",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2025_Yamaha_YZF-R9.jpg"
+      },
+      {
+        "src": "assets/bikes/yamaha-yzf-r9-rear34.jpg",
+        "angle": "rear34",
+        "author": "802xr",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AYamaha_R9_2027.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Super Sport",
+        "summary": "Yamaha's new flagship super sport, inheriting the R1's place. The thick torque of the CP3 triple, a 195 kg chassis, winglets and a six-axis IMU make track and road equally fast.",
+        "highlights": [
+          "890 cc CP3 triple · 117 ps",
+          "Six-axis IMU traction, slide and brake control",
+          "Fully adjustable KYB suspension",
+          "Aerodynamic winglets"
+        ],
+        "engine": "Liquid-cooled inline-3 DOHC CP3",
+        "power": "117 ps",
+        "topSpeed": "240 km/h"
+      },
+      "ja": {
+        "category": "スーパースポーツ",
+        "summary": "R1の位置を引き継ぐヤマハの新しいフラッグシップ・スーパースポーツ。CP3 3気筒の太いトルクと195kgの軽量車体、ウイングレットと6軸IMUがサーキットも公道も速くする。",
+        "highlights": [
+          "890cc CP3 3気筒・117 ps",
+          "6軸IMUによるトラクション・スライド・ブレーキ制御",
+          "フルアジャスタブルKYBサスペンション",
+          "空力ウイングレット"
+        ],
+        "engine": "水冷 直列3気筒 DOHC CP3",
+        "power": "117 ps",
+        "topSpeed": "240 km/h"
+      },
+      "zh": {
+        "category": "运动跑车",
+        "summary": "接替 R1 位置的雅马哈新旗舰运动车。CP3 三缸的厚实扭矩、195 kg 车身、定风翼与六轴 IMU，让赛道与公路都快。",
+        "highlights": [
+          "890 cc CP3 三缸 · 117 ps",
+          "六轴 IMU 牵引力·滑动·刹车控制",
+          "全可调 KYB 悬挂",
+          "空气动力学定风翼"
+        ],
+        "engine": "液冷 直列三缸 DOHC CP3",
+        "power": "117 ps",
+        "topSpeed": "240 km/h"
+      }
     }
   },
   {
@@ -1028,6 +2631,63 @@
       "author": "Chanokchon",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2024_Yamaha_MT-09_Y-AMT.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/yamaha-mt-09.jpg",
+        "angle": "front34",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2024_Yamaha_MT-09_Y-AMT.jpg"
+      },
+      {
+        "src": "assets/bikes/yamaha-mt-09-side.jpg",
+        "angle": "side",
+        "author": "Nicholas Gemini",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMotodays_2024_12.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Hyper Naked",
+        "summary": "The best-known 'master of torque'. The SP trim pairs the immediate pull of the CP3 triple with a 193 kg chassis, an Öhlins rear shock and Brembo brakes.",
+        "highlights": [
+          "890 cc CP3 · 119 ps",
+          "Öhlins rear shock · KYB DLC forks",
+          "Brembo Stylema calipers",
+          "Y-AMT automatic version also offered"
+        ],
+        "engine": "Liquid-cooled inline-3 DOHC CP3",
+        "power": "119 ps",
+        "topSpeed": "230 km/h"
+      },
+      "ja": {
+        "category": "ハイパーネイキッド",
+        "summary": "「マスター・オブ・トルク」の代表格。CP3 3気筒の即効性のあるトルクと193kgの軽快な車体、Öhlinsリヤショックとブレンボブレーキを備えたSP仕様。",
+        "highlights": [
+          "890cc CP3・119 ps",
+          "Öhlinsリヤショック・KYB DLCフォーク",
+          "ブレンボ スタイルマ キャリパー",
+          "Y-AMT自動変速モデルも別途展開"
+        ],
+        "engine": "水冷 直列3気筒 DOHC CP3",
+        "power": "119 ps",
+        "topSpeed": "230 km/h"
+      },
+      "zh": {
+        "category": "超级街车",
+        "summary": "“扭矩大师”的代表。SP 版把 CP3 三缸的即时扭矩、193 kg 敏捷车身与 Öhlins 后避震、Brembo 制动合为一体。",
+        "highlights": [
+          "890 cc CP3 · 119 ps",
+          "Öhlins 后避震 · KYB DLC 前叉",
+          "Brembo Stylema 卡钳",
+          "另有 Y-AMT 自动换挡版本"
+        ],
+        "engine": "液冷 直列三缸 DOHC CP3",
+        "power": "119 ps",
+        "topSpeed": "230 km/h"
+      }
     }
   },
   {
@@ -1066,7 +2726,172 @@
       "author": "AlbertoSossella",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XSR_900_2018.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/yamaha-xsr900.jpg",
+        "angle": "front34",
+        "author": "AlbertoSossella",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XSR_900_2018.jpg"
+      },
+      {
+        "src": "assets/bikes/yamaha-xsr900-front.jpg",
+        "angle": "front",
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2022_Yamaha_XSR900.png"
+      },
+      {
+        "src": "assets/bikes/yamaha-xsr900-rear34.jpg",
+        "angle": "rear34",
+        "author": "O1dm0n",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2016_Yamaha_XSR900.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Sport Heritage",
+        "summary": "Sport heritage that reinterprets the racing DNA of the 1980s YZR500. It carries the heart of the MT-09 while showing a classic silhouette and the refinement of an aluminium frame.",
+        "highlights": [
+          "890 cc CP3 · 119 ps",
+          "Cruise control · quickshifter",
+          "A homage to 1980s GP machinery",
+          "XSR900 GP offered as a separate trim"
+        ],
+        "engine": "Liquid-cooled inline-3 DOHC CP3",
+        "power": "119 ps",
+        "topSpeed": "230 km/h"
+      },
+      "ja": {
+        "category": "スポーツヘリテージ",
+        "summary": "1980年代YZR500のレースDNAを現代的に解釈したスポーツヘリテージ。MT-09の心臓を宿しながら、クラシックなシルエットとアルミフレームの上質さを併せ持つ。",
+        "highlights": [
+          "890cc CP3・119 ps",
+          "クルーズコントロール・クイックシフター",
+          "1980年代GPマシンへのオマージュ",
+          "XSR900 GPは別トリムで展開"
+        ],
+        "engine": "水冷 直列3気筒 DOHC CP3",
+        "power": "119 ps",
+        "topSpeed": "230 km/h"
+      },
+      "zh": {
+        "category": "运动传承",
+        "summary": "把 1980 年代 YZR500 的赛道基因重新诠释的运动传承车型。搭载 MT-09 的心脏，同时呈现经典轮廓与铝合金车架的质感。",
+        "highlights": [
+          "890 cc CP3 · 119 ps",
+          "定速巡航 · 快排",
+          "致敬 1980 年代 GP 赛车",
+          "另有 XSR900 GP 版本"
+        ],
+        "engine": "液冷 直列三缸 DOHC CP3",
+        "power": "119 ps",
+        "topSpeed": "230 km/h"
+      }
     }
+  },
+  {
+    "id": "yamaha-yzf-r6",
+    "brand": "yamaha",
+    "brandName": "Yamaha",
+    "brandKo": "야마하",
+    "model": "YZF-R6",
+    "year": 2020,
+    "category": "슈퍼스포츠",
+    "displacement": 599,
+    "power": "118 ps",
+    "torque": "61.7 Nm",
+    "topSpeed": "262 km/h",
+    "weight": 190,
+    "engine": "수랭 직렬 4기통 DOHC",
+    "price": null,
+    "summary": "600cc 슈퍼스포츠의 기준을 만든 이름. 2017년형에서 R1의 공기역학과 전자장비를 물려받아, 마지막까지 미들급 레이스 레플리카의 교과서로 남았다.",
+    "highlights": [
+      "599cc 4기통 · 118 ps",
+      "13,500 rpm까지 뻗는 엔진",
+      "6단 변속 · 슬리퍼 클러치",
+      "2020년을 끝으로 생산 종료"
+    ],
+    "officialUrl": "https://www.ysk.co.kr/",
+    "officialLabel": "야마하 공식 사이트",
+    "imageCaption": "YZF-R6 (2018년형)",
+    "addedAt": "2026-12-03",
+    "keywords": "와이제트알 식스 미들급 육백 R6",
+    "priceCurrency": "KRW",
+    "era": "modern",
+    "image": "assets/bikes/yamaha-yzf-r6-side.jpg",
+    "gallery": [
+      {
+        "src": "assets/bikes/yamaha-yzf-r6-side.jpg",
+        "angle": "side",
+        "author": "Kuro202",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2018_Yamaha_YZF-R6-0.jpg",
+        "title": "File:2018 Yamaha YZF-R6-0.jpg"
+      },
+      {
+        "src": "assets/bikes/yamaha-yzf-r6-front34.jpg",
+        "angle": "front34",
+        "author": "Kuro202",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2018_Yamaha_R6_white_ver2.jpg",
+        "title": "File:2018 Yamaha R6 white ver2.jpg"
+      },
+      {
+        "src": "assets/bikes/yamaha-yzf-r6-rear34.jpg",
+        "angle": "rear34",
+        "author": "Kuro202",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2018_YZF-R6_white.jpg",
+        "title": "File:2018 YZF-R6 white.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Super Sport",
+        "summary": "The name that set the standard for 600 cc super sport. Inheriting the R1's aerodynamics and electronics in 2017, it remained the textbook middleweight race replica to the very end.",
+        "highlights": [
+          "599 cc four · 118 ps",
+          "An engine that keeps pulling to 13,500 rpm",
+          "Six speeds · slipper clutch",
+          "Production ended in 2020"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC",
+        "power": "118 ps",
+        "topSpeed": "262 km/h"
+      },
+      "ja": {
+        "category": "スーパースポーツ",
+        "summary": "600ccスーパースポーツの基準を作った名前。2017年型でR1の空力と電子装備を受け継ぎ、最後までミドル級レースレプリカの教科書であり続けた。",
+        "highlights": [
+          "599cc 4気筒・118 ps",
+          "13,500 rpmまで伸びるエンジン",
+          "6速・スリッパークラッチ",
+          "2020年をもって生産終了"
+        ],
+        "engine": "水冷 直列4気筒 DOHC",
+        "power": "118 ps",
+        "topSpeed": "262 km/h"
+      },
+      "zh": {
+        "category": "运动跑车",
+        "summary": "为 600 cc 运动车立下标准的名字。2017 款承袭 R1 的空气动力学与电子装备，直到最后仍是中量级赛车复刻的教科书。",
+        "highlights": [
+          "599 cc 四缸 · 118 ps",
+          "一路延伸至 13,500 rpm 的发动机",
+          "六挡 · 滑动离合",
+          "2020 年停产"
+        ],
+        "engine": "液冷 直列四缸 DOHC",
+        "power": "118 ps",
+        "topSpeed": "262 km/h"
+      }
+    },
+    "imageW": 1280,
+    "imageH": 894,
+    "hero": true
   },
   {
     "id": "yamaha-yzf-r1-2015",
@@ -1104,6 +2929,70 @@
       "author": "Rainmaker47",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_crop.JPG"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/yamaha-yzf-r1-2015.jpg",
+        "angle": "front34",
+        "author": "Rainmaker47",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_crop.JPG"
+      },
+      {
+        "src": "assets/bikes/yamaha-yzf-r1-2015-rear34.jpg",
+        "angle": "rear34",
+        "author": "Matt Harasymczuk",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASuperbike_Motorcycle_%2833322143593%29.jpg"
+      },
+      {
+        "src": "assets/bikes/yamaha-yzf-r1-2015-front.jpg",
+        "angle": "front",
+        "author": "Matt Harasymczuk",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASuperbike_Motorcycle_%2833322144843%29.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Super Sport",
+        "summary": "The 2015 R1 redefined itself with a crossplane crank and MotoGP-derived electronics. At 200 ps and 199 kg it moved the superbike benchmark up a step.",
+        "highlights": [
+          "Crossplane four · 200 ps",
+          "Six-axis IMU electronics",
+          "Design derived from the MotoGP M1",
+          "199 kg chassis"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC crossplane",
+        "power": "200 ps",
+        "topSpeed": "285 km/h"
+      },
+      "ja": {
+        "category": "スーパースポーツ",
+        "summary": "クロスプレーンクランクとMotoGP由来の電子制御でR1を再定義した2015年モデル。200 psの出力と199kgの車体がスーパーバイクの基準を一段引き上げた。",
+        "highlights": [
+          "クロスプレーン4気筒・200 ps",
+          "6軸IMUによる電子制御",
+          "MotoGP M1由来のデザイン",
+          "199kgの軽量車体"
+        ],
+        "engine": "水冷 直列4気筒 DOHC クロスプレーン",
+        "power": "200 ps",
+        "topSpeed": "285 km/h"
+      },
+      "zh": {
+        "category": "运动跑车",
+        "summary": "以十字曲轴与源自 MotoGP 的电子系统重新定义自我的 2015 款 R1。200 ps 与 199 kg，把超级跑车的标准又推高一级。",
+        "highlights": [
+          "十字曲轴四缸 · 200 ps",
+          "六轴 IMU 电子控制",
+          "源自 MotoGP M1 的设计",
+          "199 kg 车身"
+        ],
+        "engine": "液冷 直列四缸 DOHC 十字曲轴",
+        "power": "200 ps",
+        "topSpeed": "285 km/h"
+      }
     }
   },
   {
@@ -1142,6 +3031,63 @@
       "author": "Okonomiyaki-kimichan",
       "license": "CC BY-SA 3.0",
       "page": "https://commons.wikimedia.org/wiki/File:YAMAHA_VMax.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/yamaha-vmax.jpg",
+        "angle": "front34",
+        "author": "Okonomiyaki-kimichan",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:YAMAHA_VMax.jpg"
+      },
+      {
+        "src": "assets/bikes/yamaha-vmax-front.jpg",
+        "angle": "front",
+        "author": "loic33000",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AYamaha_Vmax_1200_2.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Muscle Cruiser",
+        "summary": "A legend that created the muscle bike genre the moment it appeared in 1985. The surge when V-Boost wakes the second bank of cylinders at 5,000 rpm is still remembered as a shock.",
+        "highlights": [
+          "V-Boost variable intake",
+          "145 ps / 9,000 rpm",
+          "The quickest production acceleration of its day",
+          "The textbook of the four-cylinder cruiser"
+        ],
+        "engine": "Liquid-cooled V4 DOHC",
+        "power": "145 ps",
+        "topSpeed": "240 km/h"
+      },
+      "ja": {
+        "category": "マッスルクルーザー",
+        "summary": "1985年の登場と同時に「マッスルバイク」というジャンルを生んだ伝説。V-Boostが5,000rpmで2つ目の気筒群を目覚めさせる加速は、今も衝撃として語られる。",
+        "highlights": [
+          "V-Boost 可変吸気システム",
+          "145 ps / 9,000 rpm",
+          "当時の量産車最高水準の加速",
+          "4気筒クルーザーの教科書"
+        ],
+        "engine": "水冷 V型4気筒 DOHC",
+        "power": "145 ps",
+        "topSpeed": "240 km/h"
+      },
+      "zh": {
+        "category": "肌肉巡航",
+        "summary": "1985 年一问世便开创“肌肉车”类别的传说。V-Boost 在 5000 rpm 唤醒第二组气缸时的推背感，至今仍被记作震撼。",
+        "highlights": [
+          "V-Boost 可变进气系统",
+          "145 ps / 9,000 rpm",
+          "当时量产车最高水准的加速",
+          "四缸巡航车的教科书"
+        ],
+        "engine": "液冷 V型四缸 DOHC",
+        "power": "145 ps",
+        "topSpeed": "240 km/h"
+      }
     }
   }
 ]

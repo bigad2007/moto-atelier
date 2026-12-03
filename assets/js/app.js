@@ -2,49 +2,157 @@
 (() => {
   "use strict";
 
-  const state = { brand: "all", era: "all", query: "", sort: "year-desc" };
+  const I18N = window.MOTO_I18N || {};
+  const LANGS = ["ko", "en", "ja", "zh"];
+  const LANG_LABEL = { ko: "KO", en: "EN", ja: "JA", zh: "ZH" };
+  const GEO_MAP = { KR: "ko", JP: "ja", CN: "zh", TW: "zh", HK: "zh", MO: "zh", SG: "zh" };
+
+  const state = { lang: "ko", brand: "all", era: "all", query: "", sort: "year-desc" };
   let BIKES = [];
   let BRANDS = [];
+  let manualLang = false;
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const escapeHtml = (s = "") =>
+    String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  const ERA_LABEL = { classic: "클래식 · 레전드", modern: "모던", latest: "최신" };
+  /* ---------- i18n ---------- */
+  function t(key, vars) {
+    const dict = I18N[state.lang] || I18N.ko || {};
+    let s = dict[key];
+    if (s == null) s = (I18N.ko || {})[key];
+    if (s == null) return key;
+    if (vars) Object.keys(vars).forEach((k) => { s = s.replace(new RegExp("\\{" + k + "\\}", "g"), vars[k]); });
+    return s;
+  }
 
-  /* ---------- helpers ---------- */
-  const won = (n) => new Intl.NumberFormat("ko-KR").format(n) + "원";
+  function applyStatic() {
+    const dict = I18N[state.lang] || {};
+    document.documentElement.lang = dict["html.lang"] || state.lang;
+    document.title = t("meta.title");
+    const desc = $("#metaDesc");
+    if (desc) desc.setAttribute("content", t("meta.desc"));
+    const ogt = $("#ogTitle"), ogd = $("#ogDesc");
+    if (ogt) ogt.setAttribute("content", t("meta.title"));
+    if (ogd) ogd.setAttribute("content", t("meta.desc"));
+
+    $$("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+    $$("[data-i18n-html]").forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
+    $$("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+
+    const search = $("#searchInput");
+    if (search) { search.placeholder = t("search.placeholder"); search.setAttribute("aria-label", t("search.aria")); }
+    const clear = $("#searchClear");
+    if (clear) clear.setAttribute("aria-label", t("search.clear"));
+    const eraTabs = $("#eraTabs");
+    if (eraTabs) eraTabs.setAttribute("aria-label", t("era.aria"));
+    const sort = $("#sortSelect");
+    if (sort) sort.setAttribute("aria-label", t("sort.aria"));
+    const navToggle = $("#navToggle");
+    if (navToggle) navToggle.setAttribute("aria-label", t("nav.open"));
+    const nav = $(".nav");
+    if (nav) nav.setAttribute("aria-label", t("nav.aria"));
+    $("#langCode").textContent = LANG_LABEL[state.lang] || "EN";
+    $$("#langMenu li").forEach((li) => li.setAttribute("aria-selected", String(li.dataset.lang === state.lang)));
+    $("#langBtn").setAttribute("aria-label", t("lang.label"));
+    const closeBtn = $(".modal-close");
+    if (closeBtn) closeBtn.setAttribute("aria-label", t("modal.close"));
+    $("#galleryPrev").setAttribute("aria-label", t("modal.prev"));
+    $("#galleryNext").setAttribute("aria-label", t("modal.next"));
+  }
+
+  function setLang(lang, { manual = false } = {}) {
+    if (!LANGS.includes(lang)) lang = "en";
+    if (manual) {
+      manualLang = true;
+      try { localStorage.setItem("motoAtelier.lang", lang); } catch (e) {}
+    }
+    if (lang === state.lang) return;
+    state.lang = lang;
+    applyStatic();
+    refreshAll();
+  }
+
+  function navLang() {
+    const list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "ko"];
+    for (const raw of list) {
+      const l = String(raw).toLowerCase();
+      if (l.startsWith("ko")) return "ko";
+      if (l.startsWith("ja")) return "ja";
+      if (l.startsWith("zh")) return "zh";
+      if (l.startsWith("en")) return "en";
+    }
+    return "en";
+  }
+
+  function withTimeout(url, ms) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), ms);
+    return fetch(url, { signal: ctrl.signal, cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .finally(() => clearTimeout(timer));
+  }
+
+  async function detectCountry() {
+    try {
+      const d = await withTimeout("https://ipapi.co/json/", 2600);
+      if (d && d.country_code) return String(d.country_code).toUpperCase();
+    } catch (e) {}
+    try {
+      const d = await withTimeout("https://ipwho.is/", 2600);
+      if (d && d.success && d.country_code) return String(d.country_code).toUpperCase();
+    } catch (e) {}
+    return null;
+  }
+
+  function savedLang() {
+    try { const v = localStorage.getItem("motoAtelier.lang"); return LANGS.includes(v) ? v : null; } catch (e) { return null; }
+  }
+
+  /* ---------- formatting ---------- */
+  const num = (n) => new Intl.NumberFormat(state.lang === "ko" ? "ko-KR" : state.lang === "ja" ? "ja-JP" : state.lang === "zh" ? "zh-CN" : "en-US").format(n);
 
   function compactPrice(n) {
-    if (n == null) return null;
-    if (n >= 100000000) {
-      const eok = Math.floor(n / 100000000);
-      const man = Math.round((n % 100000000) / 10000);
-      return man ? `${eok}억 ${man.toLocaleString("ko-KR")}만 원` : `${eok}억 원`;
+    if (n == null) return t("card.discontinued");
+    if (state.lang === "ko") {
+      if (n >= 100000000) {
+        const eok = Math.floor(n / 100000000);
+        const man = Math.round((n % 100000000) / 10000);
+        return man ? `${eok}억 ${man.toLocaleString("ko-KR")}만 원` : `${eok}억 원`;
+      }
+      return `${Math.round(n / 10000).toLocaleString("ko-KR")}만 원`;
     }
-    const man = Math.round(n / 10000);
-    return `${man.toLocaleString("ko-KR")}만 원`;
+    return "₩" + num(n);
   }
 
-  const escapeHtml = (s = "") =>
-    s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-
-  function specRows(b) {
-    return [
-      ["배기량", `${b.displacement.toLocaleString("ko-KR")} cc`],
-      ["최고출력", b.power],
-      ["최대토크", b.torque],
-      ["최고속도", b.topSpeed],
-      ["공차중량", `${b.weight} kg`],
-      ["엔진 형식", b.engine],
-      ["연식", `${b.year}년형`],
-      ["카테고리", b.category],
-    ];
+  function fullPrice(n) {
+    if (n == null) return t("modal.classicPrice");
+    if (state.lang === "ko") return `${num(n)}원`;
+    return "₩" + num(n);
   }
+
+  function yearLabel(y) {
+    if (state.lang === "ko") return `${y}년형`;
+    if (state.lang === "ja") return `${y}年式`;
+    if (state.lang === "zh") return `${y} 年款`;
+    return String(y);
+  }
+
+  const content = (b, key) => {
+    const i = b.i18n && b.i18n[state.lang];
+    if (i && i[key] != null) return i[key];
+    return b[key];
+  };
 
   /* ---------- rendering ---------- */
   function renderHero() {
     const curated = BIKES.filter((b) => b.hero);
-    const featured = (curated.length ? curated : BIKES.filter((b) => b.year >= 2026 && b.imageW / b.imageH >= 1.15))
+    const landscape = (b) => (b.imageW || 1) / (b.imageH || 1) >= 1.25;
+    let pool = curated.filter(landscape);
+    if (pool.length < 3) pool = curated.length ? curated : BIKES.filter((b) => b.year >= 2024 && landscape(b));
+    const featured = pool
+      .slice()
       .sort((a, b) => b.year - a.year || (b.addedAt || "").localeCompare(a.addedAt || "") || a.id.localeCompare(b.id))
       .slice(0, 5);
     if (!featured.length) return;
@@ -58,11 +166,11 @@
       img.src = b.image;
       img.alt = `${b.brandName} ${b.model}`;
       img.style.animation = "kenburns 26s cubic-bezier(0.22,0.61,0.36,1) both";
-      cap.textContent = `${b.model} · ${b.brandName}`;
+      cap.textContent = `${b.brandName} · ${b.model}`;
       i += 1;
     };
     show();
-    setInterval(show, 8000);
+    if (featured.length > 1) setInterval(show, 9000);
   }
 
   function renderLatest() {
@@ -74,13 +182,13 @@
       .map(
         (b) => `
       <article class="spot" role="listitem" tabindex="0" data-id="${b.id}" aria-label="${escapeHtml(b.brandName)} ${escapeHtml(b.model)}">
-        <img src="${b.image}" alt="${escapeHtml(b.brandName)} ${escapeHtml(b.model)}" loading="lazy">
+        <img src="${b.image}" alt="${escapeHtml(b.brandName)} ${escapeHtml(b.model)}" loading="lazy" decoding="async">
         <div class="spot-veil"></div>
-        <span class="spot-flag">New ${b.year}</span>
+        <span class="spot-flag">${b.year}</span>
         <div class="spot-body">
           <p class="spot-brand">${escapeHtml(b.brandName)}</p>
           <h3 class="spot-name">${escapeHtml(b.model)}</h3>
-          <p class="spot-meta">${b.displacement.toLocaleString("ko-KR")} cc · ${escapeHtml(b.power)}</p>
+          <p class="spot-meta">${num(b.displacement)} cc · ${escapeHtml(content(b, "power"))}</p>
         </div>
       </article>`
       )
@@ -89,10 +197,7 @@
       const open = () => openModal(el.dataset.id);
       el.addEventListener("click", open);
       el.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          open();
-        }
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
       });
     });
   }
@@ -104,7 +209,7 @@
       (br) => `
       <button class="brand-tile${state.brand === br.slug ? " is-active" : ""}" data-brand="${br.slug}" aria-pressed="${state.brand === br.slug}">
         <span class="brand-name">${escapeHtml(br.name)}</span>
-        <span class="brand-count">${counts[br.slug] || 0} Machines</span>
+        <span class="brand-count">${t("brands.count", { n: counts[br.slug] || 0 })}</span>
         <span class="arrow" aria-hidden="true">→</span>
       </button>`
     ).join("");
@@ -113,9 +218,21 @@
         state.brand = state.brand === el.dataset.brand ? "all" : el.dataset.brand;
         renderBrands();
         applyFilters();
-        document.getElementById("collection").scrollIntoView({ behavior: "smooth", block: "start" });
+        const target = document.getElementById("collection");
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
       })
     );
+  }
+
+  function haystack(b) {
+    const langs = ["ko", "en", "ja", "zh"];
+    const bits = [b.model, b.brandName, b.brandKo, b.keywords, b.year];
+    langs.forEach((l) => {
+      const i = b.i18n && b.i18n[l];
+      if (i) bits.push(i.category, i.summary, (i.highlights || []).join(" "));
+    });
+    bits.push(b.category, b.engine);
+    return bits.filter(Boolean).join(" ").toLowerCase();
   }
 
   function filtered() {
@@ -123,28 +240,15 @@
     let list = BIKES.filter((b) => {
       if (state.brand !== "all" && b.brand !== state.brand) return false;
       if (state.era !== "all" && b.era !== state.era) return false;
-      if (q) {
-        const hay = `${b.brandName} ${b.brandKo || ""} ${b.model} ${b.category} ${b.year} ${b.engine} ${b.keywords || ""}`.toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
+      if (q && !haystack(b).includes(q)) return false;
       return true;
     });
-    const byPriceDesc = (a, b) => (b.price ?? -1) - (a.price ?? -1);
     switch (state.sort) {
-      case "year-asc":
-        list.sort((a, b) => a.year - b.year || a.model.localeCompare(b.model));
-        break;
-      case "price-desc":
-        list.sort(byPriceDesc);
-        break;
-      case "price-asc":
-        list.sort((a, b) => (a.price ?? Number.MAX_SAFE_INTEGER) - (b.price ?? Number.MAX_SAFE_INTEGER));
-        break;
-      case "brand":
-        list.sort((a, b) => a.brandName.localeCompare(b.brandName) || b.year - a.year);
-        break;
-      default:
-        list.sort((a, b) => b.year - a.year || a.brandName.localeCompare(b.brandName));
+      case "year-asc": list.sort((a, b) => a.year - b.year || a.model.localeCompare(b.model)); break;
+      case "price-desc": list.sort((a, b) => (b.price ?? -1) - (a.price ?? -1)); break;
+      case "price-asc": list.sort((a, b) => (a.price ?? Number.MAX_SAFE_INTEGER) - (b.price ?? Number.MAX_SAFE_INTEGER)); break;
+      case "brand": list.sort((a, b) => a.brandName.localeCompare(b.brandName) || b.year - a.year); break;
+      default: list.sort((a, b) => b.year - a.year || a.brandName.localeCompare(b.brandName));
     }
     return list;
   }
@@ -152,44 +256,41 @@
   function renderCards() {
     const list = filtered();
     const grid = $("#cardGrid");
-    const count = $("#resultCount");
-    count.textContent = `${list.length}대의 머신`;
+    $("#resultCount").textContent = t("collection.count", { n: list.length });
     $("#emptyState").hidden = list.length > 0;
-
-    grid.innerHTML = list
-      .map(
-        (b) => `
-      <article class="card" tabindex="0" data-id="${b.id}" aria-label="${escapeHtml(b.brandName)} ${escapeHtml(b.model)} 상세 보기">
+    if (!list.length) { grid.innerHTML = ""; }
+    else {
+      grid.innerHTML = list
+        .map(
+          (b) => `
+      <article class="card" tabindex="0" data-id="${b.id}" aria-label="${escapeHtml(b.brandName)} ${escapeHtml(b.model)} — ${escapeHtml(t("card.open"))}">
         <div class="card-media">
-          <img src="${b.image}" alt="${escapeHtml(b.brandName)} ${escapeHtml(b.model)}" loading="lazy">
+          <img src="${b.image}" alt="${escapeHtml(b.brandName)} ${escapeHtml(b.model)}" loading="lazy" decoding="async">
           <span class="card-year">${b.year}</span>
+          ${b.gallery && b.gallery.length > 1 ? `<span class="card-shots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="14" height="12" rx="1"></rect><path d="M7 3h12a2 2 0 0 1 2 2v10"></path></svg>${b.gallery.length}</span>` : ""}
         </div>
         <div class="card-body">
           <p class="card-brand">${escapeHtml(b.brandName)}</p>
           <h3 class="card-name">${escapeHtml(b.model)}</h3>
-          <p class="card-specs"><span>${b.displacement.toLocaleString("ko-KR")} cc</span><span>${escapeHtml(b.power)}</span></p>
+          <p class="card-specs"><span>${num(b.displacement)} cc</span><span>${escapeHtml(content(b, "power"))}</span><span>${escapeHtml(content(b, "category"))}</span></p>
           <div class="card-foot">
-            <span class="card-price${b.price == null ? " is-classic" : ""}">${
-          b.price == null ? "Classic · 단종" : compactPrice(b.price)
-        }</span>
-            <span class="card-open">View</span>
+            <span class="card-price${b.price == null ? " is-classic" : ""}">${compactPrice(b.price)}</span>
+            <span class="card-open">${t("card.view")}</span>
           </div>
         </div>
       </article>`
-      )
-      .join("");
+        )
+        .join("");
+    }
 
     $$(".card", grid).forEach((el, idx) => {
-      const delay = Math.min(idx * 35, 320);
+      const delay = Math.min(idx * 30, 280);
       el.style.transitionDelay = `${delay}ms`;
-      setTimeout(() => { el.style.transitionDelay = "0ms"; }, delay + 1100);
+      setTimeout(() => { el.style.transitionDelay = "0ms"; }, delay + 1000);
       const open = () => openModal(el.dataset.id);
       el.addEventListener("click", open);
       el.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          open();
-        }
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
       });
       requestAnimationFrame(() => el.classList.add("is-in"));
     });
@@ -199,82 +300,174 @@
     if (active) {
       chip.hidden = false;
       chip.textContent = active.name;
-      $("#activeFilters").hidden = false;
     } else {
       chip.hidden = true;
-      $("#activeFilters").hidden = !(state.era !== "all" || state.query);
     }
+    $("#activeFilters").hidden = !(active || state.era !== "all" || state.query);
   }
 
   function applyFilters() {
     renderCards();
-    $$(".era-tab").forEach((t) => {
-      const on = t.dataset.era === state.era;
-      t.classList.toggle("is-active", on);
-      t.setAttribute("aria-selected", String(on));
+    $$(".era-tab").forEach((tab) => {
+      const on = tab.dataset.era === state.era;
+      tab.classList.toggle("is-active", on);
+      tab.setAttribute("aria-selected", String(on));
     });
-    const active = BRANDS.find((b) => b.slug === state.brand);
-    if (active) {
-      const chip = $("#activeBrandChip");
-      chip.hidden = false;
-      chip.textContent = active.name;
-      $("#activeFilters").hidden = false;
-    }
-    if (state.brand !== "all" || state.era !== "all" || state.query) $("#activeFilters").hidden = false;
-    else $("#activeFilters").hidden = true;
   }
 
-  /* ---------- modal ---------- */
+  function refreshAll() {
+    if (!BIKES.length) return;
+    renderLatest();
+    renderBrands();
+    applyFilters();
+    const open = $("#bikeModal");
+    if (open && !open.hidden && currentBike) paintModal(currentBike);
+  }
+
+  /* ---------- modal + gallery ---------- */
   let lastFocus = null;
+  let currentBike = null;
+  let gIndex = 0;
+
+  function angleLabel(a) { return t("angle." + a); }
+
+  function fitStage() {
+    const stage = $("#galleryStage");
+    if (!stage) return;
+    if (window.innerWidth <= 960) { stage.style.height = ""; return; }
+    const slides = stage.querySelectorAll(".gallery-slide img");
+    const img = slides[gIndex];
+    if (!img) return;
+    const apply = () => {
+      const w = stage.clientWidth;
+      const ratio = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 1.5;
+      const maxH = Math.min(window.innerHeight * 0.66, 660);
+      stage.style.height = Math.round(Math.max(340, Math.min(maxH, w / ratio))) + "px";
+    };
+    if (img.complete && img.naturalWidth) apply();
+    else img.addEventListener("load", apply, { once: true });
+  }
+
+  function paintGallery() {
+    const track = $("#galleryTrack");
+    track.style.transform = `translate3d(${-gIndex * 100}%,0,0)`;
+    $$(".gallery-thumb").forEach((th, i) => {
+      const on = i === gIndex;
+      th.classList.toggle("is-active", on);
+      th.setAttribute("aria-selected", String(on));
+    });
+    const g = currentBike.gallery || [];
+    const cur = g[gIndex] || {};
+    $("#galleryAngle").textContent = angleLabel(cur.angle || "front34");
+    $("#modalCredit").innerHTML = cur.page
+      ? `${t("modal.photo")}: ${escapeHtml(cur.author || "Wikimedia Commons")} · ${escapeHtml(cur.license || "")} · ${t("modal.via")} <a href="${cur.page}" target="_blank" rel="noopener">Wikimedia Commons</a>`
+      : "";
+    $("#galleryCount").textContent = `${gIndex + 1} / ${g.length}`;
+    $("#galleryPrev").disabled = g.length < 2;
+    $("#galleryNext").disabled = g.length < 2;
+    fitStage();
+  }
+
+  function goGallery(delta) {
+    const g = currentBike.gallery || [];
+    if (!g.length) return;
+    gIndex = (gIndex + delta + g.length) % g.length;
+    paintGallery();
+  }
+
+  function paintModal(b) {
+    const g = b.gallery || [{ src: b.image, angle: "front34" }];
+    $("#galleryTrack").innerHTML = g
+      .map(
+        (im, i) => `<div class="gallery-slide" data-i="${i}">
+          <img src="${im.src}" alt="${escapeHtml(b.brandName)} ${escapeHtml(b.model)} — ${escapeHtml(angleLabel(im.angle || "front34"))}" ${i === 0 ? "" : 'loading="lazy"'} decoding="async">
+        </div>`
+      )
+      .join("");
+    $("#galleryThumbs").innerHTML = g
+      .map(
+        (im, i) => `<button class="gallery-thumb" role="tab" data-i="${i}" aria-selected="false" aria-label="${escapeHtml(angleLabel(im.angle || "front34"))}">
+          <img src="${im.src}" alt="" loading="lazy" decoding="async">
+        </button>`
+      )
+      .join("");
+    $$(".gallery-thumb").forEach((th) =>
+      th.addEventListener("click", () => { gIndex = Number(th.dataset.i); paintGallery(); })
+    );
+
+    $("#modalEra").textContent = t("era." + b.era);
+    $("#modalBrand").textContent = b.brandName;
+    $("#modalTitle").textContent = b.model;
+    $("#modalSummary").textContent = content(b, "summary");
+
+    const rows = [
+      ["spec.displacement", `${num(b.displacement)} cc`],
+      ["spec.power", content(b, "power")],
+      ["spec.torque", b.torque],
+      ["spec.topSpeed", content(b, "topSpeed")],
+      ["spec.weight", `${num(b.weight)} kg`],
+      ["spec.engine", content(b, "engine")],
+      ["spec.year", yearLabel(b.year)],
+      ["spec.category", content(b, "category")],
+    ];
+    $("#specGrid").innerHTML = rows
+      .map(([k, v]) => `<div class="spec"><dt>${t(k)}</dt><dd>${escapeHtml(String(v))}</dd></div>`)
+      .join("");
+
+    $("#priceLabel").textContent = t("modal.priceLabel");
+    $("#modalPrice").textContent = fullPrice(b.price);
+    $("#modalPriceNote").textContent = b.price == null ? t("modal.classicNote") : t("modal.priceNote");
+    $("#modalHighlights").innerHTML = (content(b, "highlights") || []).map((h) => `<li>${escapeHtml(h)}</li>`).join("");
+
+    const link = $("#modalLink");
+    link.href = b.officialUrl;
+    link.textContent = `${t("modal.official")} →`;
+
+    paintGallery();
+  }
+
   function openModal(id) {
     const b = BIKES.find((x) => x.id === id);
     if (!b) return;
     lastFocus = document.activeElement;
-    $("#modalImage").src = b.image;
-    $("#modalImage").alt = `${b.brandName} ${b.model}`;
-    $("#modalEra").textContent = ERA_LABEL[b.era] || b.era;
-    $("#modalBrand").textContent = b.brandName;
-    $("#modalTitle").textContent = b.model;
-    $("#modalSummary").textContent = b.summary;
-
-    $("#specGrid").innerHTML = specRows(b)
-      .map(
-        ([k, v]) => `<div class="spec"><dt>${k}</dt><dd>${escapeHtml(String(v))}</dd></div>`
-      )
-      .join("");
-
-    $("#modalPrice").textContent = b.price == null ? "클래식 · 단종 모델" : won(b.price);
-    $("#modalPriceNote").textContent =
-      b.price == null
-        ? "현재는 공식 판매되지 않으며, 컬렉터 마켓에서 거래됩니다."
-        : "부가세 포함 · 국내 공식 권장소비자가격 기준";
-
-    $("#modalHighlights").innerHTML = b.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("");
-
-    const link = $("#modalLink");
-    link.href = b.officialUrl;
-    link.textContent = `${b.officialLabel} →`;
-
-    const c = b.imageCredit || {};
-    $("#modalCredit").innerHTML = c.page
-      ? `Photo: ${escapeHtml(c.author || "Wikimedia Commons")} · ${escapeHtml(c.license || "")} · via <a href="${c.page}" target="_blank" rel="noopener">Wikimedia Commons</a><br>${escapeHtml(b.imageCaption || "")}`
-      : "";
-
+    currentBike = b;
+    gIndex = 0;
+    paintModal(b);
     const modal = $("#bikeModal");
     modal.hidden = false;
     document.body.classList.add("no-scroll");
-    $(".modal-body", modal).scrollTop = 0;
-    $(".modal-close", modal).focus();
-    history.replaceState(null, "", `#bike=${b.id}`);
+    $("#modalBody").scrollTop = 0;
+    $(".modal-close", modal).focus({ preventScroll: true });
+    try { history.replaceState(null, "", `#bike=${b.id}`); } catch (e) {}
   }
 
   function closeModal() {
     const modal = $("#bikeModal");
-    if (modal.hidden) return;
+    if (!modal || modal.hidden) return;
     modal.hidden = true;
+    currentBike = null;
     document.body.classList.remove("no-scroll");
-    history.replaceState(null, "", location.pathname + location.search);
-    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus({ preventScroll: true });
+  }
+
+  function bindGallery() {
+    $("#galleryPrev").addEventListener("click", (e) => { e.stopPropagation(); goGallery(-1); });
+    $("#galleryNext").addEventListener("click", (e) => { e.stopPropagation(); goGallery(1); });
+
+    const stage = $("#galleryStage");
+    let sx = 0, sy = 0, dragging = false;
+    stage.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      dragging = true; sx = e.clientX; sy = e.clientY;
+    });
+    stage.addEventListener("pointerup", (e) => {
+      if (!dragging) return;
+      dragging = false;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy)) goGallery(dx < 0 ? 1 : -1);
+    });
+    stage.addEventListener("pointercancel", () => { dragging = false; });
   }
 
   /* ---------- shell ---------- */
@@ -293,8 +486,30 @@
       a.addEventListener("click", () => {
         document.body.classList.remove("nav-open");
         $(".nav").classList.remove("is-open");
+        $("#navToggle").setAttribute("aria-expanded", "false");
       })
     );
+
+    // language switcher
+    const langBtn = $("#langBtn");
+    const langMenu = $("#langMenu");
+    langBtn.addEventListener("click", () => {
+      const open = langMenu.classList.toggle("is-open");
+      langBtn.setAttribute("aria-expanded", String(open));
+    });
+    $$("#langMenu li").forEach((li) =>
+      li.addEventListener("click", () => {
+        setLang(li.dataset.lang, { manual: true });
+        langMenu.classList.remove("is-open");
+        langBtn.setAttribute("aria-expanded", "false");
+      })
+    );
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest("#lang")) {
+        langMenu.classList.remove("is-open");
+        langBtn.setAttribute("aria-expanded", "false");
+      }
+    });
 
     // search
     const input = $("#searchInput");
@@ -303,10 +518,7 @@
     input.addEventListener("input", () => {
       clear.hidden = !input.value;
       clearTimeout(timer);
-      timer = setTimeout(() => {
-        state.query = input.value;
-        renderCards();
-      }, 160);
+      timer = setTimeout(() => { state.query = input.value; renderCards(); }, 150);
     });
     clear.addEventListener("click", () => {
       input.value = "";
@@ -316,21 +528,15 @@
       input.focus();
     });
 
-    // era tabs
-    $$(".era-tab").forEach((t) =>
-      t.addEventListener("click", () => {
-        state.era = t.dataset.era;
-        applyFilters();
-      })
+    $$(".era-tab").forEach((tab) =>
+      tab.addEventListener("click", () => { state.era = tab.dataset.era; applyFilters(); })
     );
 
-    // sort
     $("#sortSelect").addEventListener("change", (e) => {
       state.sort = e.target.value;
       renderCards();
     });
 
-    // reset
     $("#activeBrandChip").addEventListener("click", () => {
       state.brand = "all";
       renderBrands();
@@ -346,23 +552,30 @@
       applyFilters();
     });
 
-    // modal close
     $$("[data-close]").forEach((el) => el.addEventListener("click", closeModal));
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeModal();
+      const modal = $("#bikeModal");
+      const open = modal && !modal.hidden;
+      if (e.key === "Escape" && open) closeModal();
+      if (!open) return;
+      if (e.key === "ArrowRight") goGallery(1);
+      if (e.key === "ArrowLeft") goGallery(-1);
     });
 
-    // reveal
+    bindGallery();
+    let rt;
+    window.addEventListener("resize", () => {
+      clearTimeout(rt);
+      rt = setTimeout(() => { if (currentBike) fitStage(); }, 120);
+    });
+
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((en) => {
-          if (en.isIntersecting) {
-            en.target.classList.add("is-in");
-            io.unobserve(en.target);
-          }
+          if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.1 }
     );
     $$(".section-head, .brand-grid, .toolbar, .about-inner").forEach((el) => {
       el.classList.add("reveal");
@@ -372,22 +585,25 @@
 
   /* ---------- boot ---------- */
   async function boot() {
+    const saved = savedLang();
+    state.lang = saved || navLang();
+    applyStatic();
     bindShell();
+
     try {
       const res = await fetch("data/bikes.json", { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       BIKES = await res.json();
     } catch (err) {
-      console.error("데이터를 불러오지 못했습니다.", err);
+      console.error("Could not load the collection.", err);
       $("#emptyState").hidden = false;
-      $("#emptyState").textContent = "컬렉션 데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
+      $("#emptyState").textContent = t("empty");
       return;
     }
 
-    BRANDS = [...new Map(BIKES.map((b) => [b.brand, { slug: b.brand, name: b.brandName }])).values()].sort(
-      (a, b) => a.name.localeCompare(b.name)
+    BRANDS = [...new Map(BIKES.map((b) => [b.brand, { slug: b.brand, name: b.brandName }])).values()].sort((a, b) =>
+      a.name.localeCompare(b.name)
     );
-
     $("#statModels").textContent = BIKES.length;
     $("#statBrands").textContent = BRANDS.length;
 
@@ -397,7 +613,20 @@
     renderCards();
 
     const hash = location.hash.match(/bike=([\w-]+)/);
-    if (hash) setTimeout(() => openModal(hash[1]), 300);
+    if (hash) setTimeout(() => openModal(hash[1]), 250);
+    window.addEventListener("hashchange", () => {
+      const m = location.hash.match(/bike=([\w-]+)/);
+      if (m) openModal(m[1]);
+      else closeModal();
+    });
+
+    if (!saved) {
+      detectCountry().then((cc) => {
+        if (manualLang) return;
+        const lang = cc && GEO_MAP[cc];
+        if (lang && lang !== state.lang) setLang(lang);
+      });
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
