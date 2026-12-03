@@ -179,7 +179,9 @@
       .join("");
 
     $$(".card", grid).forEach((el, idx) => {
-      el.style.transitionDelay = `${Math.min(idx * 35, 320)}ms`;
+      const delay = Math.min(idx * 35, 320);
+      el.style.transitionDelay = `${delay}ms`;
+      setTimeout(() => { el.style.transitionDelay = "0ms"; }, delay + 1100);
       const open = () => openModal(el.dataset.id);
       el.addEventListener("click", open);
       el.addEventListener("keydown", (e) => {
