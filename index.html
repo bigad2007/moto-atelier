@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOTO ATELIER — 럭셔리 모터사이클 아카이브</title>
+<meta name="description" content="1973년의 클래식부터 2027년의 최신 머신까지. 8개 브랜드, 30대의 모터사이클을 한 곳에서 만나는 럭셔리 아카이브.">
+<meta property="og:title" content="MOTO ATELIER — 럭셔리 모터사이클 아카이브">
+<meta property="og:description" content="클래식 레전드부터 최신 머신까지, 두 바퀴의 예술을 한 곳에.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2309090B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23D4AF37' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <a class="mark" href="#top" aria-label="MOTO ATELIER 홈">
+    <span class="mark-main">MOTO ATELIER</span>
+    <span class="mark-sub">Seoul · Archive of Machines</span>
+  </a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#latest">Latest</a>
+    <a href="#brands">Brands</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="인트로">
+    <div class="hero-media">
+      <img id="heroImage" src="assets/bikes/ducati-panigale-v4s.jpg" alt="두카티 파니갈레 V4" fetchpriority="high">
+      <div class="hero-veil"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="eyebrow">Est. 2026 · Curated in Seoul</p>
+      <h1 class="hero-title">두 바퀴의<br><em>예술</em>을 한 곳에</h1>
+      <p class="hero-copy">1973년의 클래식 레전드부터 2027년의 최신 머신까지.<br>8개 브랜드, 30대의 모터사이클을 큐레이션했습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#collection">컬렉션 둘러보기</a>
+        <a class="btn btn-ghost" href="#brands">브랜드별 탐색</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong id="statModels">30</strong><span>Machines</span></li>
+        <li><strong id="statBrands">8</strong><span>Marques</span></li>
+        <li><strong>1973–27</strong><span>Era</span></li>
+      </ul>
+    </div>
+    <div class="hero-caption" id="heroCaption">Panigale V4 S · Ducati</div>
+  </section>
+
+  <section class="section latest" id="latest">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Spotlight</p>
+        <h2 class="section-title">Latest Arrivals</h2>
+      </div>
+      <p class="section-note">가장 최신 연식의 모델이 자동으로 갱신됩니다.</p>
+    </div>
+    <div class="latest-rail" id="latestRail" role="list"></div>
+  </section>
+
+  <section class="section brands" id="brands">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Marques</p>
+        <h2 class="section-title">브랜드별 탐색</h2>
+      </div>
+      <p class="section-note">이름을 누르면 해당 브랜드의 컬렉션이 열립니다.</p>
+    </div>
+    <div class="brand-grid" id="brandGrid"></div>
+  </section>
+
+  <section class="section collection" id="collection">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">The Collection</p>
+        <h2 class="section-title">전체 컬렉션</h2>
+      </div>
+      <p class="section-note" id="resultCount">30대의 머신</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>
+        <input id="searchInput" type="search" placeholder="모델명으로 검색 — 예: Ninja, 파니갈레" aria-label="모델 검색" autocomplete="off">
+        <button id="searchClear" class="search-clear" aria-label="검색어 지우기" hidden>&times;</button>
+      </div>
+      <div class="flex-row">
+        <div class="era-tabs" id="eraTabs" role="tablist" aria-label="시대 필터">
+          <button class="era-tab is-active" data-era="all" role="tab" aria-selected="true">전체</button>
+          <button class="era-tab" data-era="classic" role="tab" aria-selected="false">클래식 <span>~1999</span></button>
+          <button class="era-tab" data-era="modern" role="tab" aria-selected="false">모던 <span>2000–2020</span></button>
+          <button class="era-tab" data-era="latest" role="tab" aria-selected="false">최신 <span>2021+</span></button>
+        </div>
+        <label class="sort">
+          <span>정렬</span>
+          <select id="sortSelect" aria-label="정렬 기준">
+            <option value="year-desc">연식 최신순</option>
+            <option value="year-asc">연식 오래된순</option>
+            <option value="price-desc">가격 높은순</option>
+            <option value="price-asc">가격 낮은순</option>
+            <option value="brand">브랜드순</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div class="active-filters" id="activeFilters" hidden>
+      <button class="chip chip-active" id="activeBrandChip" hidden></button>
+      <button class="chip-reset" id="resetFilters">필터 초기화</button>
+    </div>
+
+    <div class="card-grid" id="cardGrid"></div>
+    <p class="empty" id="emptyState" hidden>조건에 맞는 머신이 없습니다. 검색어나 필터를 바꿔 보세요.</p>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="about-inner">
+      <div>
+        <p class="eyebrow">About the Archive</p>
+        <h2 class="section-title">기계를 감상하는 방식</h2>
+      </div>
+      <div class="about-copy">
+        <p>MOTO ATELIER는 카와사키 닌자를 좋아하는 한 라이더의 쇼룸입니다. 클래식 레전드와 현재의 플래그십을 같은 조명 아래 놓고, 제원과 가격, 공식 안내 링크를 한 화면에 정리했습니다.</p>
+        <p>모든 데이터는 <code>data/bikes.json</code> 한 파일에 구조화되어 있어, 새 모델을 한 줄 추가하면 스포트라이트와 컬렉션에 자동으로 반영됩니다.</p>
+        <p class="muted-small">사진은 Wikimedia Commons의 공개 라이선스 이미지를 사용했습니다. 각 이미지의 촬영자와 라이선스는 상세 화면 하단에서 확인할 수 있습니다. 가격은 국내 공식 판매가(VAT 포함) 기준이며, 프로모션·환율·재고에 따라 달라질 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <span class="mark-main">MOTO ATELIER</span>
+    <nav aria-label="푸터 메뉴">
+      <a href="#latest">Latest</a>
+      <a href="#brands">Brands</a>
+      <a href="#collection">Collection</a>
+      <a href="https://github.com/bigad2007/moto-atelier" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 MOTO ATELIER · Seoul</span>
+    <span>Images via Wikimedia Commons (CC) · Specs &amp; prices from official manufacturer sources</span>
+  </div>
+</footer>
+
+<div class="modal" id="bikeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="document">
+    <button class="modal-close" data-close aria-label="닫기">×</button>
+    <div class="modal-media">
+      <img id="modalImage" alt="">
+      <span class="modal-era" id="modalEra"></span>
+    </div>
+    <div class="modal-body">
+      <p class="eyebrow" id="modalBrand"></p>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="spec-grid" id="specGrid"></div>
+
+      <div class="modal-price">
+        <span class="price-label">공식 판매가</span>
+        <strong id="modalPrice"></strong>
+        <small id="modalPriceNote"></small>
+      </div>
+
+      <ul class="highlight-list" id="modalHighlights"></ul>
+
+      <a class="btn btn-gold btn-block" id="modalLink" href="#" target="_blank" rel="noopener">공식 구매·상세 안내 →</a>
+      <p class="credit" id="modalCredit"></p>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
