@@ -360,7 +360,7 @@
       },
       {
         "src": "assets/bikes/ducati-panigale-v4s-side.jpg",
-        "angle": "side",
+        "angle": "front34",
         "author": "Cjp24",
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File%3ADucati_Superleggera_V4_-_container.jpg"
@@ -551,7 +551,7 @@
       {
         "src": "assets/bikes/ducati-1199-panigale.jpg",
         "angle": "front34",
-        "author": "https://www.flickr.com/photos/klausnahr/",
+        "author": "Klaus Nahr",
         "license": "CC BY-SA 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg"
       },
@@ -1356,13 +1356,6 @@
         "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg"
       },
       {
-        "src": "assets/bikes/kawasaki-ninja-zx10r-rear34.jpg",
-        "angle": "rear34",
-        "author": "Heselnut",
-        "license": "CC0",
-        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg"
-      },
-      {
         "src": "assets/bikes/kawasaki-ninja-zx10r-detail.jpg",
         "angle": "detail",
         "author": "Thesupermat",
@@ -1860,17 +1853,18 @@
     "gallery": [
       {
         "src": "assets/bikes/royal-enfield-gt650.jpg",
-        "angle": "front34",
+        "angle": "side",
         "author": "Kiranpawar3210",
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650.jpg"
       },
       {
-        "src": "assets/bikes/royal-enfield-gt650-front.jpg",
-        "angle": "front",
-        "author": "Raghurouthu1",
+        "src": "assets/bikes/royal-enfield-gt650-rear34.jpg",
+        "angle": "rear34",
+        "author": "Cjp24",
         "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File%3ARaghu1.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Continental_GT_650_%281%29.jpg",
+        "title": "File:Royal Enfield Continental GT 650 (1).jpg"
       }
     ],
     "i18n": {
@@ -2263,7 +2257,7 @@
       {
         "src": "assets/bikes/suzuki-katana-side.jpg",
         "angle": "side",
-        "author": "https://commons.wikimedia.org/wiki/User:Rainmaker47 / Freisteller von Auge=mit",
+        "author": "Rainmaker47",
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File%3ASuzuki_GSX-1100S_Katana_noBG.jpg"
       },
