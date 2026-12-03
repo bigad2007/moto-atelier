@@ -153,7 +153,7 @@
     if (pool.length < 3) pool = curated.length ? curated : BIKES.filter((b) => b.year >= 2024 && landscape(b));
     const featured = pool
       .slice()
-      .sort((a, b) => b.year - a.year || (b.addedAt || "").localeCompare(a.addedAt || "") || a.id.localeCompare(b.id))
+      .sort((a, b) => (a.heroOrder || 99) - (b.heroOrder || 99) || b.year - a.year || a.id.localeCompare(b.id))
       .slice(0, 5);
     if (!featured.length) return;
     const img = $("#heroImage");
