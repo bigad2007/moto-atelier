@@ -272,7 +272,7 @@
     if (modal.hidden) return;
     modal.hidden = true;
     document.body.classList.remove("no-scroll");
-    history.replaceState(null, "", history.pathname + history.search);
+    history.replaceState(null, "", location.pathname + location.search);
     if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
   }
 
