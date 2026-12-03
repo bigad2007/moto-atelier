@@ -124,7 +124,7 @@
       if (state.brand !== "all" && b.brand !== state.brand) return false;
       if (state.era !== "all" && b.era !== state.era) return false;
       if (q) {
-        const hay = `${b.brandName} ${b.model} ${b.category} ${b.year} ${b.engine}`.toLowerCase();
+        const hay = `${b.brandName} ${b.brandKo || ""} ${b.model} ${b.category} ${b.year} ${b.engine} ${b.keywords || ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
