@@ -43,7 +43,8 @@
 
   /* ---------- rendering ---------- */
   function renderHero() {
-    const featured = BIKES.filter((b) => b.year >= 2026 && b.imageW / b.imageH >= 1.15)
+    const curated = BIKES.filter((b) => b.hero);
+    const featured = (curated.length ? curated : BIKES.filter((b) => b.year >= 2026 && b.imageW / b.imageH >= 1.15))
       .sort((a, b) => b.year - a.year || (b.addedAt || "").localeCompare(a.addedAt || "") || a.id.localeCompare(b.id))
       .slice(0, 5);
     if (!featured.length) return;
