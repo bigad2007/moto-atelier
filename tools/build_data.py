@@ -247,6 +247,9 @@ for b in B:
     b = dict(b)
     b["brandName"] = BRANDS[b["brand"]]
     b["image"] = "assets/bikes/%s.jpg" % b["id"]
+    from PIL import Image
+    with Image.open(b["image"]) as im:
+        b["imageW"], b["imageH"] = im.size
     b["priceCurrency"] = "KRW"
     era = "classic" if b["year"] <= 1999 else ("modern" if b["year"] <= 2020 else "latest")
     b["era"] = era

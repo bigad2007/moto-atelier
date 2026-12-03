@@ -25,12 +25,14 @@
     "addedAt": "2026-12-03",
     "brandName": "BMW Motorrad",
     "image": "assets/bikes/bmw-s1000rr.jpg",
+    "imageW": 1500,
+    "imageH": 1000,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
-      "author": "Ohgud.kibn7ewyu2",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:BMW_MOTORRAD_S1000RR_at_50th_Tokyo_Motorcycle_Show_%282023%29.jpg"
+      "author": "先従隗始",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_%2822121615413%29.jpg"
     }
   },
   {
@@ -59,6 +61,8 @@
     "addedAt": "2026-12-03",
     "brandName": "BMW Motorrad",
     "image": "assets/bikes/bmw-r1300gs.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -93,6 +97,8 @@
     "addedAt": "2026-11-20",
     "brandName": "BMW Motorrad",
     "image": "assets/bikes/bmw-r90s.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "classic",
     "imageCredit": {
@@ -127,6 +133,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Ducati",
     "image": "assets/bikes/ducati-panigale-v4s.jpg",
+    "imageW": 1281,
+    "imageH": 1117,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -161,6 +169,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Ducati",
     "image": "assets/bikes/ducati-monster.jpg",
+    "imageW": 1490,
+    "imageH": 1118,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -195,6 +205,8 @@
     "addedAt": "2026-11-25",
     "brandName": "Ducati",
     "image": "assets/bikes/ducati-1199-panigale.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "modern",
     "imageCredit": {
@@ -229,6 +241,8 @@
     "addedAt": "2026-11-20",
     "brandName": "Ducati",
     "image": "assets/bikes/ducati-916.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "classic",
     "imageCredit": {
@@ -263,6 +277,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Honda",
     "image": "assets/bikes/honda-fireblade-sp.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -297,6 +313,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Honda",
     "image": "assets/bikes/honda-cb1000-hornet.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -331,6 +349,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Honda",
     "image": "assets/bikes/honda-gold-wing.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -365,6 +385,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Honda",
     "image": "assets/bikes/honda-monkey.jpg",
+    "imageW": 1500,
+    "imageH": 1500,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -399,6 +421,8 @@
     "addedAt": "2026-11-20",
     "brandName": "Honda",
     "image": "assets/bikes/honda-cb750-four.jpg",
+    "imageW": 1500,
+    "imageH": 997,
     "priceCurrency": "KRW",
     "era": "classic",
     "imageCredit": {
@@ -433,6 +457,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Kawasaki",
     "image": "assets/bikes/kawasaki-ninja-h2r.jpg",
+    "imageW": 1500,
+    "imageH": 1000,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -467,6 +493,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Kawasaki",
     "image": "assets/bikes/kawasaki-ninja-zx10r.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -501,6 +529,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Kawasaki",
     "image": "assets/bikes/kawasaki-ninja-500.jpg",
+    "imageW": 1500,
+    "imageH": 674,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -535,6 +565,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Kawasaki",
     "image": "assets/bikes/kawasaki-z900rs.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -569,6 +601,8 @@
     "addedAt": "2026-11-25",
     "brandName": "Kawasaki",
     "image": "assets/bikes/kawasaki-ninja-h2-2015.jpg",
+    "imageW": 1500,
+    "imageH": 1001,
     "priceCurrency": "KRW",
     "era": "modern",
     "imageCredit": {
@@ -603,6 +637,8 @@
     "addedAt": "2026-11-20",
     "brandName": "Kawasaki",
     "image": "assets/bikes/kawasaki-gpz900r.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "classic",
     "imageCredit": {
@@ -637,6 +673,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Royal Enfield",
     "image": "assets/bikes/royal-enfield-gt650.jpg",
+    "imageW": 1500,
+    "imageH": 1129,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -671,6 +709,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Royal Enfield",
     "image": "assets/bikes/royal-enfield-himalayan.jpg",
+    "imageW": 1500,
+    "imageH": 1075,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -705,6 +745,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Suzuki",
     "image": "assets/bikes/suzuki-gsxr1000r.jpg",
+    "imageW": 1440,
+    "imageH": 1440,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -739,6 +781,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Suzuki",
     "image": "assets/bikes/suzuki-hayabusa.jpg",
+    "imageW": 1500,
+    "imageH": 843,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -773,6 +817,8 @@
     "addedAt": "2026-11-20",
     "brandName": "Suzuki",
     "image": "assets/bikes/suzuki-katana.jpg",
+    "imageW": 1500,
+    "imageH": 1003,
     "priceCurrency": "KRW",
     "era": "classic",
     "imageCredit": {
@@ -807,6 +853,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Triumph",
     "image": "assets/bikes/triumph-speed-triple.jpg",
+    "imageW": 1500,
+    "imageH": 1106,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -841,6 +889,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Triumph",
     "image": "assets/bikes/triumph-bonneville-t120.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -875,6 +925,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Yamaha",
     "image": "assets/bikes/yamaha-yzf-r9.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -909,6 +961,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Yamaha",
     "image": "assets/bikes/yamaha-mt-09.jpg",
+    "imageW": 1500,
+    "imageH": 1120,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -943,6 +997,8 @@
     "addedAt": "2026-12-03",
     "brandName": "Yamaha",
     "image": "assets/bikes/yamaha-xsr900.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
@@ -977,6 +1033,8 @@
     "addedAt": "2026-11-25",
     "brandName": "Yamaha",
     "image": "assets/bikes/yamaha-yzf-r1-2015.jpg",
+    "imageW": 1500,
+    "imageH": 1231,
     "priceCurrency": "KRW",
     "era": "modern",
     "imageCredit": {
@@ -1011,6 +1069,8 @@
     "addedAt": "2026-11-20",
     "brandName": "Yamaha",
     "image": "assets/bikes/yamaha-vmax.jpg",
+    "imageW": 1500,
+    "imageH": 1125,
     "priceCurrency": "KRW",
     "era": "classic",
     "imageCredit": {

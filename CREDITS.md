@@ -6,7 +6,7 @@ CC BY / CC BY-SA 이미지는 아래와 같이 저작자를 표시합니다. 사
 | 모델 | 파일 | 촬영자 | 라이선스 | 원본 |
 | --- | --- | --- | --- | --- |
 | BMW R 90 S (1973) | `assets/bikes/bmw-r90s.jpg` | Ermell | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg) |
-| BMW S 1000 RR (2026) | `assets/bikes/bmw-s1000rr.jpg` | Ohgud.kibn7ewyu2 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_MOTORRAD_S1000RR_at_50th_Tokyo_Motorcycle_Show_%282023%29.jpg) |
+| BMW S 1000 RR (2026) | `assets/bikes/bmw-s1000rr.jpg` | 先従隗始 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_S_1000_RR_-_BMW_M_1000_RR_50_Years_M_%2822121615413%29.jpg) |
 | BMW R 1300 GS (2026) | `assets/bikes/bmw-r1300gs.jpg` | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_BMW_R1300GS_Option_719_Tramuntana_%281%29.jpg) |
 | Ducati 916 (1994) | `assets/bikes/ducati-916.jpg` | Dan Monsieurle | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_916.jpg) |
 | Ducati 1199 Panigale S (2012) | `assets/bikes/ducati-1199-panigale.jpg` | Klaus Nahr (Flickr) | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg) |

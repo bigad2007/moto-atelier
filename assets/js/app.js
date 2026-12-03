@@ -43,9 +43,9 @@
 
   /* ---------- rendering ---------- */
   function renderHero() {
-    const featured = BIKES.filter((b) => b.year >= 2026)
-      .sort((a, b) => b.year - a.year || a.id.localeCompare(b.id))
-      .slice(0, 4);
+    const featured = BIKES.filter((b) => b.year >= 2026 && b.imageW / b.imageH >= 1.15)
+      .sort((a, b) => b.year - a.year || (b.addedAt || "").localeCompare(a.addedAt || "") || a.id.localeCompare(b.id))
+      .slice(0, 5);
     if (!featured.length) return;
     const img = $("#heroImage");
     const cap = $("#heroCaption");
