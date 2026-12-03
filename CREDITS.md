@@ -5,11 +5,11 @@ CC BY / CC BY-SA 이미지는 아래와 같이 저작자를 표시합니다. 사
 
 | 모델 | 파일 | 촬영자 | 라이선스 | 원본 |
 | --- | --- | --- | --- | --- |
-| BMW Motorrad R 90 S (1973) | `assets/bikes/bmw-r90s.jpg` | Ermell | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg) |
-| BMW Motorrad S 1000 RR (2026) | `assets/bikes/bmw-s1000rr.jpg` | Ohgud.kibn7ewyu2 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_MOTORRAD_S1000RR_at_50th_Tokyo_Motorcycle_Show_%282023%29.jpg) |
-| BMW Motorrad R 1300 GS (2026) | `assets/bikes/bmw-r1300gs.jpg` | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_BMW_R1300GS_Option_719_Tramuntana_%281%29.jpg) |
+| BMW R 90 S (1973) | `assets/bikes/bmw-r90s.jpg` | Ermell | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_R_90-S_1973_W%C3%BCrgau-20190922-RM-110754.jpg) |
+| BMW S 1000 RR (2026) | `assets/bikes/bmw-s1000rr.jpg` | Ohgud.kibn7ewyu2 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_MOTORRAD_S1000RR_at_50th_Tokyo_Motorcycle_Show_%282023%29.jpg) |
+| BMW R 1300 GS (2026) | `assets/bikes/bmw-r1300gs.jpg` | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_BMW_R1300GS_Option_719_Tramuntana_%281%29.jpg) |
 | Ducati 916 (1994) | `assets/bikes/ducati-916.jpg` | Dan Monsieurle | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_916.jpg) |
-| Ducati 1199 Panigale S (2012) | `assets/bikes/ducati-1199-panigale.jpg` | https://www.flickr.com/photos/klausnahr/ | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg) |
+| Ducati 1199 Panigale S (2012) | `assets/bikes/ducati-1199-panigale.jpg` | Klaus Nahr (Flickr) | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg) |
 | Ducati Panigale V4 S (2026) | `assets/bikes/ducati-panigale-v4s.jpg` | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V4_SP.jpg) |
 | Ducati Monster (2026) | `assets/bikes/ducati-monster.jpg` | AnotherLocalAuthor | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Monster%2B_937_a.jpg) |
 | Honda CB750 Four (1969) | `assets/bikes/honda-cb750-four.jpg` | Ronald Saunders from Warrington, UK | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_HONDA_CB750._1969-2003._750cc_FOUR_CYLINDER..jpg) |

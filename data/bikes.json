@@ -476,6 +476,40 @@
     }
   },
   {
+    "id": "kawasaki-ninja-500",
+    "brand": "kawasaki",
+    "model": "Ninja 500",
+    "year": 2026,
+    "category": "스포츠",
+    "displacement": 451,
+    "power": "45 ps",
+    "torque": "42.6 Nm",
+    "topSpeed": "190 km/h",
+    "weight": 171,
+    "engine": "수랭 병렬 2기통 DOHC",
+    "price": 9350000,
+    "summary": "입문자가 가장 부담 없이 슈퍼스포츠의 자세를 익힐 수 있는 미들급. 451cc 병렬 2기통의 부드러운 출력과 171kg의 가벼운 차체가 도심과 와인딩 모두에서 편안하다.",
+    "highlights": [
+      "451cc 병렬 2기통 · 어시스트 슬리퍼 클러치",
+      "트랙션 컨트롤 · ABS 기본",
+      "171kg 경량 차체",
+      "블랙 935만 원 / 그린 957만 원"
+    ],
+    "officialUrl": "https://kawasakikorea.com/ninja500/",
+    "officialLabel": "가와사키코리아 공식 모델 페이지",
+    "imageCaption": "Ninja 500",
+    "addedAt": "2026-12-03",
+    "brandName": "Kawasaki",
+    "image": "assets/bikes/kawasaki-ninja-500.jpg",
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "imageCredit": {
+      "author": "Kidfly182",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_500.jpg"
+    }
+  },
+  {
     "id": "kawasaki-z900rs",
     "brand": "kawasaki",
     "model": "Z900RS",
@@ -507,40 +541,6 @@
       "author": "MotorideSA",
       "license": "CC BY-SA 4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z900RS_2026.jpg"
-    }
-  },
-  {
-    "id": "kawasaki-ninja-500",
-    "brand": "kawasaki",
-    "model": "Ninja 500",
-    "year": 2025,
-    "category": "스포츠",
-    "displacement": 451,
-    "power": "45 ps",
-    "torque": "42.6 Nm",
-    "topSpeed": "180 km/h",
-    "weight": 171,
-    "engine": "수랭 병렬 2기통 DOHC",
-    "price": 9350000,
-    "summary": "입문자가 가장 부담 없이 슈퍼스포츠의 자세를 익힐 수 있는 미들급. 451cc 병렬 2기통의 부드러운 출력과 171kg의 가벼운 차체가 도심과 와인딩 모두에서 편안하다.",
-    "highlights": [
-      "451cc 병렬 2기통 · 어시스트 슬리퍼 클러치",
-      "트랙션 컨트롤 · ABS 기본",
-      "171kg 경량 차체",
-      "블랙 935만 원 / 그린 957만 원"
-    ],
-    "officialUrl": "https://kawasakikorea.com/ninja500/",
-    "officialLabel": "가와사키코리아 공식 모델 페이지",
-    "imageCaption": "Ninja 500",
-    "addedAt": "2026-12-03",
-    "brandName": "Kawasaki",
-    "image": "assets/bikes/kawasaki-ninja-500.jpg",
-    "priceCurrency": "KRW",
-    "era": "latest",
-    "imageCredit": {
-      "author": "Kidfly182",
-      "license": "CC BY 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_500.jpg"
     }
   },
   {
@@ -687,7 +687,7 @@
     "category": "슈퍼스포츠",
     "displacement": 999.8,
     "power": "195.2 ps",
-    "torque": "117.6 Nm",
+    "torque": "117 Nm",
     "topSpeed": "299 km/h",
     "weight": 203,
     "engine": "수랭 직렬 4기통 DOHC",
