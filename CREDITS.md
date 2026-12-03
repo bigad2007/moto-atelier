@@ -19,9 +19,9 @@ CC BY / CC BY-SA 이미지는 아래와 같이 저작자를 표시합니다. 사
 | Honda Monkey 125 (2026) | `assets/bikes/honda-monkey.jpg` | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2026_Honda_Monkey_125_ABS.jpg) |
 | Kawasaki GPZ900R Ninja (1984) | `assets/bikes/kawasaki-gpz900r.jpg` | Tokumeigakarinoaoshima | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg) |
 | Kawasaki Ninja H2 (2015) | `assets/bikes/kawasaki-ninja-h2-2015.jpg` | Rikita | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2.jpg) |
-| Kawasaki Ninja 500 (2025) | `assets/bikes/kawasaki-ninja-500.jpg` | Kidfly182 | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_500.jpg) |
-| Kawasaki Ninja H2 R (2026) | `assets/bikes/kawasaki-ninja-h2r.jpg` | Brianhe | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2R_Seattle_motorcycle_show.jpg) |
+| Kawasaki Ninja H2 R (2026) | `assets/bikes/kawasaki-ninja-h2r.jpg` | Daniel Hartwig from San Mateo, CA, USA | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2R_%2819786257286%29.jpg) |
 | Kawasaki Ninja ZX-10R (2026) | `assets/bikes/kawasaki-ninja-zx10r.jpg` | Heselnut | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg) |
+| Kawasaki Ninja 500 (2026) | `assets/bikes/kawasaki-ninja-500.jpg` | Kidfly182 | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_500.jpg) |
 | Kawasaki Z900RS (2026) | `assets/bikes/kawasaki-z900rs.jpg` | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Z900RS_2026.jpg) |
 | Royal Enfield Continental GT 650 (2026) | `assets/bikes/royal-enfield-gt650.jpg` | Kiranpawar3210 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650.jpg) |
 | Royal Enfield Himalayan 450 (2026) | `assets/bikes/royal-enfield-himalayan.jpg` | Rouv1505 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Royal-Enfield-Himalayan-450.jpg) |

@@ -429,16 +429,16 @@
     ],
     "officialUrl": "https://kawasakikorea.com/ninjah2r",
     "officialLabel": "가와사키코리아 공식 안내",
-    "imageCaption": "Ninja H2R — 서울 모터사이클쇼",
+    "imageCaption": "Ninja H2R",
     "addedAt": "2026-12-03",
     "brandName": "Kawasaki",
     "image": "assets/bikes/kawasaki-ninja-h2r.jpg",
     "priceCurrency": "KRW",
     "era": "latest",
     "imageCredit": {
-      "author": "Brianhe",
-      "license": "CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2R_Seattle_motorcycle_show.jpg"
+      "author": "Daniel Hartwig from San Mateo, CA, USA",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2R_%2819786257286%29.jpg"
     }
   },
   {

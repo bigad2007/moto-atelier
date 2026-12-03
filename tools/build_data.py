@@ -24,7 +24,7 @@ B = [
          summary="가와사키 그룹의 항공·가스터빈 기술이 만든 세계 유일의 양산형 슈퍼차저 머신. 공도 주행은 허용되지 않는 트랙 전용 하이퍼스포츠로, 국내에는 극소수만 배정된다.",
          highlights=["998cc 슈퍼차저 엔진, 램에어 작동 시 326 ps", "브렘보 스틸레마 캘리퍼 · KYB AOS-II RACING 포크", "올린스 TTX36 리어 쇽 · 트랙 전용 슬릭 타이어", "국내 한정 배정 모델"],
          officialUrl="https://kawasakikorea.com/ninjah2r", officialLabel="가와사키코리아 공식 안내",
-         imageCaption="Ninja H2R — 서울 모터사이클쇼", addedAt="2026-12-03"),
+         imageCaption="Ninja H2R", addedAt="2026-12-03"),
     dict(id="kawasaki-ninja-zx10r", brand="kawasaki", model="Ninja ZX-10R", year=2026, category="슈퍼스포츠",
          displacement=998, power="196 ps (램에어 206 ps)", torque="110.0 Nm", topSpeed="299 km/h",
          weight=209, engine="수랭 직렬 4기통 DOHC", price=32890000,
