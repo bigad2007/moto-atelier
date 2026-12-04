@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#09090b">
 <title>MOTO ATELIER — 럭셔리 모터사이클 아카이브</title>
-<meta id="metaDesc" name="description" content="1973년의 클래식부터 2027년의 머신까지. 여덟 메종, 서른한 대의 모터사이클을 한 지붕 아래 모은 아카이브.">
+<meta id="metaDesc" name="description" content="1972년의 클래식부터 2027년의 머신까지. 아홉 메종, 서른여섯 대의 모터사이클을 한 지붕 아래 모은 아카이브.">
 <meta property="og:title" id="ogTitle" content="MOTO ATELIER — 럭셔리 모터사이클 아카이브">
 <meta property="og:description" id="ogDesc" content="클래식 레전드부터 최신 머신까지, 두 바퀴의 예술을 한 곳에.">
 <meta property="og:type" content="website">
@@ -60,15 +60,15 @@
     <div class="hero-inner">
       <p class="eyebrow" data-i18n="hero.eyebrow">Est. 2026 · Seoul</p>
       <h1 class="hero-title" data-i18n-html="hero.title">두 바퀴의<br><em>예술</em>을 한 곳에</h1>
-      <p class="hero-copy" data-i18n-html="hero.copy">1973년의 클래식 레전드부터 2027년의 머신까지.<br>여덟 메종, 서른한 대를 같은 조명 아래 모았습니다.</p>
+      <p class="hero-copy" data-i18n-html="hero.copy">1972년의 클래식 레전드부터 2027년의 머신까지.<br>아홉 메종, 서른여섯 대를 같은 조명 아래 모았습니다.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="#collection" data-i18n="hero.cta1">컬렉션 둘러보기</a>
         <a class="btn btn-ghost" href="#brands" data-i18n="hero.cta2">메종별 탐색</a>
       </div>
       <ul class="hero-stats">
-        <li><strong id="statModels">31</strong><span data-i18n="hero.stat1">Machines</span></li>
-        <li><strong id="statBrands">8</strong><span data-i18n="hero.stat2">Maisons</span></li>
-        <li><strong>1973–27</strong><span data-i18n="hero.stat3">Era</span></li>
+        <li><strong id="statModels">36</strong><span data-i18n="hero.stat1">Machines</span></li>
+        <li><strong id="statBrands">9</strong><span data-i18n="hero.stat2">Maisons</span></li>
+        <li><strong>1972–27</strong><span data-i18n="hero.stat3">Era</span></li>
       </ul>
     </div>
     <div class="hero-caption" id="heroCaption"></div>
@@ -212,8 +212,40 @@
 
       <ul class="highlight-list" id="modalHighlights"></ul>
 
+      <button class="btn btn-ghost btn-block compare-add" id="modalCompare" aria-pressed="false" data-i18n="compare.add">비교</button>
       <a class="btn btn-gold btn-block" id="modalLink" href="#" target="_blank" rel="noopener"></a>
       <p class="credit" id="modalCredit"></p>
+    </div>
+  </div>
+</div>
+
+<div class="compare-tray" id="compareTray" hidden>
+  <div class="compare-tray-inner">
+    <div class="compare-tray-main">
+      <p class="compare-count" id="compareCount"></p>
+      <div class="compare-slots" id="compareSlots"></div>
+    </div>
+    <div class="compare-actions">
+      <button class="compare-clear" id="compareClear" data-i18n="compare.clear">비우기</button>
+      <button class="btn btn-gold compare-open" id="compareOpen" disabled data-i18n="compare.open">비교하기</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle" hidden>
+  <div class="modal-backdrop" data-compare-close></div>
+  <div class="compare-panel" role="document">
+    <div class="compare-head">
+      <div>
+        <p class="eyebrow" data-i18n="compare.eyebrow">Compare</p>
+        <h2 class="compare-title" id="compareTitle" data-i18n="compare.title">스펙 비교</h2>
+      </div>
+      <button class="compare-close" data-compare-close aria-label="닫기" data-i18n-aria="modal.close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div class="compare-scroll">
+      <table class="compare-table" id="compareTable"></table>
     </div>
   </div>
 </div>

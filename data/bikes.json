@@ -360,7 +360,7 @@
       },
       {
         "src": "assets/bikes/ducati-panigale-v4s-side.jpg",
-        "angle": "front34",
+        "angle": "side",
         "author": "Cjp24",
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File%3ADucati_Superleggera_V4_-_container.jpg"
@@ -512,6 +512,103 @@
     }
   },
   {
+    "id": "ducati-diavel-v4",
+    "brand": "ducati",
+    "brandName": "Ducati",
+    "brandKo": "두카티",
+    "model": "Diavel V4",
+    "year": 2026,
+    "category": "머슬 크루저",
+    "displacement": 1158,
+    "power": "168 ps",
+    "torque": "126 Nm",
+    "topSpeed": null,
+    "weight": 223,
+    "engine": "수랭 V형 4기통 V4 그란투리스모",
+    "price": 48200000,
+    "summary": "크루저의 체형에 두카티의 V4를 얹은 머슬 로드스터. 1,158cc 그란투리스모에서 168마력을 끌어내면서도 신호 대기 중에는 뒤쪽 두 기통을 쉬게 해 조용히 서 있는, 빠르지만 예의 바른 기계다.",
+    "highlights": [
+      "1,158cc V4 그란투리스모 · 168 ps",
+      "실린더 휴지 기능 · 6단 두카티 퀵시프트",
+      "4출구 머플러 · 240mm 리어 타이어",
+      "48,200,000원부터"
+    ],
+    "officialUrl": "https://www.ducati.com/ww/en/bikes/diavel/diavel-v4",
+    "officialLabel": "두카티 공식 다이아벨 V4 페이지",
+    "imageCaption": "Diavel V4",
+    "addedAt": "2026-12-04",
+    "keywords": "디아벨 브이포 두카티 크루저 머슬 로드스터",
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "gallery": [
+      {
+        "src": "assets/bikes/ducati-diavel-v4-rear34.jpg",
+        "angle": "rear34",
+        "author": "XDVRACE",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_Diavel_V4.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-diavel-v4-side.jpg",
+        "angle": "side",
+        "author": "802xr",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_Diavel_V4_EICMA_2026.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-diavel-v4-front34.jpg",
+        "angle": "front34",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_Diavel_V4_2026.jpg"
+      }
+    ],
+    "image": "assets/bikes/ducati-diavel-v4-rear34.jpg",
+    "imageW": 1280,
+    "imageH": 960,
+    "i18n": {
+      "en": {
+        "category": "Muscle Cruiser",
+        "summary": "A muscle roadster that pours Ducati's V4 into a cruiser's body. The 1,158 cc Granturismo makes 168 hp, yet at a red light it shuts the rear bank down and stands quietly — fast, but well mannered.",
+        "highlights": [
+          "1,158 cc V4 Granturismo · 168 hp",
+          "Cylinder deactivation · 6-speed Ducati Quick Shift",
+          "Four-exit muffler · 240 mm rear tyre",
+          "From KRW 48,200,000"
+        ],
+        "engine": "Liquid-cooled V4 Granturismo",
+        "power": "168 ps",
+        "topSpeed": null
+      },
+      "ja": {
+        "category": "マッスルクルーザー",
+        "summary": "クルーザーの体躯にドゥカティのV4を載せたマッスルロードスター。1,158ccグラントゥーリズモから168馬力を引き出しながら、信号待ちでは後ろ2気筒を休ませて静かに佇む、速くて礼儀正しい一台。",
+        "highlights": [
+          "1,158cc V4グラントゥーリズモ・168 ps",
+          "シリンダー休止機能・6速ドゥカティ・クイックシフト",
+          "4出口マフラー・240mmリヤタイヤ",
+          "48,200,000ウォンから"
+        ],
+        "engine": "水冷 V型4気筒 V4グラントゥーリズモ",
+        "power": "168 ps",
+        "topSpeed": null
+      },
+      "zh": {
+        "category": "肌肉巡航",
+        "summary": "把杜卡迪的 V4 装进巡航车躯干的力量型街跑。1,158 cc Granturismo 输出 168 马力，红灯前却让后两缸休息、安静站立——快，但很有教养。",
+        "highlights": [
+          "1,158 cc V4 Granturismo · 168 ps",
+          "闭缸功能 · 6 挡杜卡迪快排",
+          "四出排气 · 240 mm 后胎",
+          "48,200,000 韩元起"
+        ],
+        "engine": "液冷 V型四缸 V4 Granturismo",
+        "power": "168 ps",
+        "topSpeed": null
+      }
+    }
+  },
+  {
     "id": "ducati-1199-panigale",
     "brand": "ducati",
     "model": "1199 Panigale S",
@@ -552,7 +649,7 @@
       {
         "src": "assets/bikes/ducati-1199-panigale.jpg",
         "angle": "front34",
-        "author": "Klaus Nahr",
+        "author": "https://www.flickr.com/photos/klausnahr/",
         "license": "CC BY-SA 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg"
       },
@@ -712,6 +809,96 @@
         "engine": "液冷 L型双缸 Desmoquattro",
         "power": "109 ps",
         "topSpeed": "260 km/h"
+      }
+    }
+  },
+  {
+    "id": "harley-sportster-s",
+    "brand": "harley-davidson",
+    "brandName": "Harley-Davidson",
+    "brandKo": "할리데이비슨",
+    "model": "Sportster S",
+    "year": 2026,
+    "category": "스포츠 크루저",
+    "displacement": 1252,
+    "power": "121 hp",
+    "torque": "125 Nm",
+    "topSpeed": null,
+    "weight": 228,
+    "engine": "수랭 V형 2기통 레볼루션 맥스 1250T",
+    "price": 26900000,
+    "summary": "스포스터라는 이름은 남기고 공랭의 시대는 접었다. 레볼루션 맥스 1250T 수랭 엔진과 160mm 광폭 앞 타이어, 하이마운트 2-1-2 배기로 다시 태어난 현대의 스포스터는 765mm의 낮은 시트에 121마력을 숨겨 둔다.",
+    "highlights": [
+      "1,252cc Revolution Max 1250T · 121 hp",
+      "시트고 765mm · 작동 중량 228kg",
+      "코너링 ABS · 트랙션 컨트롤 · 3가지 라이딩 모드",
+      "26,900,000원부터"
+    ],
+    "officialUrl": "https://www.harley-davidson.com/kr/ko/motorcycles/2026/sportster-s.html",
+    "officialLabel": "할리데이비슨 코리아 2026 Sportster S",
+    "imageCaption": "Sportster S",
+    "addedAt": "2026-12-04",
+    "keywords": "스포스터 스포츠스터 할리 할리데이비슨 크루저 레볼루션",
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "gallery": [
+      {
+        "src": "assets/bikes/harley-sportster-s-side.jpg",
+        "angle": "side",
+        "author": "Bengt Nyman from Vaxholm, Sweden",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ANZ7_0026_%2852366690383%29.jpg"
+      },
+      {
+        "src": "assets/bikes/harley-sportster-s-detail.jpg",
+        "angle": "detail",
+        "author": "Tris T7",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHarley-Davidson_in_The_43rd_Bangkok_International_Motor_Show_by_TrisT_34.jpg"
+      }
+    ],
+    "image": "assets/bikes/harley-sportster-s-side.jpg",
+    "imageW": 1280,
+    "imageH": 799,
+    "i18n": {
+      "en": {
+        "category": "Sport Cruiser",
+        "summary": "The Sportster name stays; the air-cooled era does not. Rebuilt around the liquid-cooled Revolution Max 1250T, a 160 mm front tyre and a high-mounted 2-1-2 exhaust, it hides 121 hp behind a 765 mm seat height.",
+        "highlights": [
+          "1,252 cc Revolution Max 1250T · 121 hp",
+          "765 mm seat height · 228 kg running weight",
+          "Cornering ABS · traction control · three ride modes",
+          "From KRW 26,900,000"
+        ],
+        "engine": "Liquid-cooled V-twin Revolution Max 1250T",
+        "power": "121 hp",
+        "topSpeed": null
+      },
+      "ja": {
+        "category": "スポーツクルーザー",
+        "summary": "スポースターの名は残し、空冷の時代は畳んだ。水冷レボリューション・マックス1250Tと160mmのワイドなフロントタイヤ、ハイマウント2-1-2エキゾーストで生まれ変わった現代のスポースターは、765mmの低いシートに121馬力を隠す。",
+        "highlights": [
+          "1,252cc レボリューション・マックス1250T・121 hp",
+          "シート高765mm・装備重量228kg",
+          "コーナリングABS・トラクションコントロール・3つのライディングモード",
+          "26,900,000ウォンから"
+        ],
+        "engine": "水冷 V型2気筒 レボリューション・マックス1250T",
+        "power": "121 hp",
+        "topSpeed": null
+      },
+      "zh": {
+        "category": "运动巡航",
+        "summary": "留下 Sportster 之名，告别风冷时代。以水冷 Revolution Max 1250T、160 mm 前胎与高位 2-1-2 排气重生的现代 Sportster，在 765 mm 的低座下藏着 121 马力。",
+        "highlights": [
+          "1,252 cc Revolution Max 1250T · 121 hp",
+          "座高 765 mm · 整备质量 228 kg",
+          "弯道 ABS · 牵引力控制 · 3 种骑行模式",
+          "26,900,000 韩元起"
+        ],
+        "engine": "液冷 V型双缸 Revolution Max 1250T",
+        "power": "121 hp",
+        "topSpeed": null
       }
     }
   },
@@ -1095,6 +1282,103 @@
         "engine": "风冷 单缸 SOHC",
         "power": "9.4 ps",
         "topSpeed": "95 km/h"
+      }
+    }
+  },
+  {
+    "id": "honda-cbx-1000",
+    "brand": "honda",
+    "brandName": "Honda",
+    "brandKo": "혼다",
+    "model": "CBX 1000",
+    "year": 1978,
+    "category": "클래식",
+    "displacement": 1047,
+    "power": "105 ps",
+    "torque": "83.4 Nm",
+    "topSpeed": "225 km/h",
+    "weight": 272,
+    "engine": "공랭 직렬 6기통 DOHC 24밸브",
+    "price": null,
+    "summary": "양산차 역사상 가장 넓은 어깨를 가진 직렬 6기통. 1,047cc에서 105마력을 뽑아 1978년 당시 세계에서 가장 빠른 양산차로 등판했고, 여섯 개의 배기관이 모여 내는 소리는 지금도 이 기계를 설명하는 가장 짧은 문장이다.",
+    "highlights": [
+      "1,047cc 직렬 6기통 · 105 ps",
+      "카뷰레터 6기 · 6-into-2 듀얼 머플러",
+      "당시 최고속도 225 km/h",
+      "1978–1982년 생산"
+    ],
+    "officialUrl": "https://www.hondakorea.co.kr/motorcycle/main/main.do",
+    "officialLabel": "혼다코리아 공식 사이트",
+    "imageCaption": "CBX 1000 (1978)",
+    "addedAt": "2026-12-04",
+    "keywords": "씨비엑스 육기통 식스 시리즈 혼다 클래식",
+    "priceCurrency": "KRW",
+    "era": "classic",
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-cbx-1000-side.jpg",
+        "angle": "side",
+        "author": "Rene Kientopp",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHonda_CBX_%28CB1%29.jpeg"
+      },
+      {
+        "src": "assets/bikes/honda-cbx-1000-front34.jpg",
+        "angle": "front34",
+        "author": "Stahlkocher",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHonda_CBX.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-cbx-1000-engine.jpg",
+        "angle": "engine",
+        "author": "Thomas Vogt from Paderborn, Deutschland",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AHonda_CBX_6_Cylinder_Engine_%2840451939045%29.jpg"
+      }
+    ],
+    "image": "assets/bikes/honda-cbx-1000-side.jpg",
+    "imageW": 1280,
+    "imageH": 956,
+    "i18n": {
+      "en": {
+        "category": "Classic",
+        "summary": "The widest shoulders ever fitted to a production motorcycle. In 1978 the 1,047 cc six made 105 hp and arrived as the fastest production machine in the world; the sound of its six headers is still the shortest sentence that describes it.",
+        "highlights": [
+          "1,047 cc inline-six · 105 ps",
+          "Six carburettors · 6-into-2 dual mufflers",
+          "225 km/h top speed at the time",
+          "Built 1978–1982"
+        ],
+        "engine": "Air-cooled inline-six DOHC 24-valve",
+        "power": "105 ps",
+        "topSpeed": "225 km/h"
+      },
+      "ja": {
+        "category": "クラシック",
+        "summary": "量産車史上もっとも肩幅の広い直列6気筒。1978年、1,047ccから105馬力を絞り出し世界最速の量産車として登場した。6本のエキゾーストが奏でる音は、今もこの機械を説明する最短の一文だ。",
+        "highlights": [
+          "1,047cc 直列6気筒・105 ps",
+          "キャブレター6基・6into2デュアルマフラー",
+          "当時の最高速度225 km/h",
+          "1978–1982年生産"
+        ],
+        "engine": "空冷 直列6気筒 DOHC 24バルブ",
+        "power": "105 ps",
+        "topSpeed": "225 km/h"
+      },
+      "zh": {
+        "category": "经典",
+        "summary": "量产车史上肩最宽的直列六缸。1978 年，1,047 cc 压出 105 马力，以世界最快量产车登场；六根排气管汇成的声浪，至今仍是描述这台车最短的一句话。",
+        "highlights": [
+          "1,047 cc 直列六缸 · 105 ps",
+          "六化油器 · 6-into-2 双消声器",
+          "当时极速 225 km/h",
+          "1978–1982 年生产"
+        ],
+        "engine": "风冷 直列六缸 DOHC 24气门",
+        "power": "105 ps",
+        "topSpeed": "225 km/h"
       }
     }
   },
@@ -1817,6 +2101,96 @@
     }
   },
   {
+    "id": "kawasaki-z1-900",
+    "brand": "kawasaki",
+    "brandName": "Kawasaki",
+    "brandKo": "카와사키 가와사키",
+    "model": "Z1 900",
+    "year": 1972,
+    "category": "클래식 슈퍼바이크",
+    "displacement": 903,
+    "power": "82 ps",
+    "torque": "73.5 Nm",
+    "topSpeed": "210 km/h",
+    "weight": 246,
+    "engine": "공랭 직렬 4기통 DOHC",
+    "price": null,
+    "summary": "1972년, 가와사키가 '세계에서 가장 빠른 양산차'라는 한 문장으로 시장에 던진 903cc 직렬 4기통. Z1은 슈퍼바이크라는 단어가 쓰이기 전에 이미 그 자리를 만들어 둔 기계다.",
+    "highlights": [
+      "903cc 직렬 4기통 · 82 ps",
+      "당시 최고속도 210 km/h",
+      "5단 변속 · 체인 드라이브",
+      "1972–1975년 생산"
+    ],
+    "officialUrl": "https://www.kawasaki-motors.com/",
+    "officialLabel": "가와사키 모터스 공식 사이트",
+    "imageCaption": "Z1 900 (1972)",
+    "addedAt": "2026-12-04",
+    "keywords": "제트원 지 원 지원 900 슈퍼포 가와사키 클래식",
+    "priceCurrency": "KRW",
+    "era": "classic",
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-z1-900-side.jpg",
+        "angle": "side",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_900_Super_Four_mid-year_1972.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-z1-900-front34.jpg",
+        "angle": "front34",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKawasaki_900_Z1%2C_pic3.jpg"
+      }
+    ],
+    "image": "assets/bikes/kawasaki-z1-900-side.jpg",
+    "imageW": 1280,
+    "imageH": 960,
+    "i18n": {
+      "en": {
+        "category": "Classic Superbike",
+        "summary": "In 1972 Kawasaki threw a 903 cc inline-four at the market with one line — the fastest production motorcycle in the world. The Z1 had already made the place that the word superbike would later fill.",
+        "highlights": [
+          "903 cc inline-four · 82 ps",
+          "210 km/h top speed at the time",
+          "Five speeds · chain drive",
+          "Built 1972–1975"
+        ],
+        "engine": "Air-cooled inline-4 DOHC",
+        "power": "82 ps",
+        "topSpeed": "210 km/h"
+      },
+      "ja": {
+        "category": "クラシックスーパーバイク",
+        "summary": "1972年、カワサキが「世界最速の量産車」という一行とともに市場へ投げ込んだ903cc直列4気筒。Z1はスーパーバイクという言葉が使われる前に、その座を用意していた機械だ。",
+        "highlights": [
+          "903cc 直列4気筒・82 ps",
+          "当時の最高速度210 km/h",
+          "5速・チェーンドライブ",
+          "1972–1975年生産"
+        ],
+        "engine": "空冷 直列4気筒 DOHC",
+        "power": "82 ps",
+        "topSpeed": "210 km/h"
+      },
+      "zh": {
+        "category": "经典超级跑车",
+        "summary": "1972 年，川崎用一句“世界最快量产车”把 903 cc 直列四缸扔进市场。Z1 在“超级摩托”这个词出现之前，就已经把那个位置准备好了。",
+        "highlights": [
+          "903 cc 直列四缸 · 82 ps",
+          "当时极速 210 km/h",
+          "5 挡 · 链条传动",
+          "1972–1975 年生产"
+        ],
+        "engine": "风冷 直列四缸 DOHC",
+        "power": "82 ps",
+        "topSpeed": "210 km/h"
+      }
+    }
+  },
+  {
     "id": "royal-enfield-gt650",
     "brand": "royal-enfield",
     "model": "Continental GT 650",
@@ -1856,18 +2230,10 @@
     "gallery": [
       {
         "src": "assets/bikes/royal-enfield-gt650.jpg",
-        "angle": "side",
+        "angle": "front34",
         "author": "Kiranpawar3210",
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650.jpg"
-      },
-      {
-        "src": "assets/bikes/royal-enfield-gt650-rear34.jpg",
-        "angle": "rear34",
-        "author": "Cjp24",
-        "license": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Continental_GT_650_%281%29.jpg",
-        "title": "File:Royal Enfield Continental GT 650 (1).jpg"
       }
     ],
     "i18n": {
@@ -2004,6 +2370,96 @@
         "engine": "液冷 单缸 DOHC Sherpa 450",
         "power": "40 ps",
         "topSpeed": "160 km/h"
+      }
+    }
+  },
+  {
+    "id": "royal-enfield-bear-650",
+    "brand": "royal-enfield",
+    "brandName": "Royal Enfield",
+    "brandKo": "로얄엔필드",
+    "model": "Bear 650",
+    "year": 2026,
+    "category": "스크램블러",
+    "displacement": 648,
+    "power": "47.4 ps",
+    "torque": "56.5 Nm",
+    "topSpeed": null,
+    "weight": 214,
+    "engine": "공랭 병렬 2기통 SOHC",
+    "price": 8750000,
+    "summary": "1960년 캘리포니아 사막의 빅 베어 런에서 249번 번호판을 달고 결승선을 끊은 이야기에서 출발한 로드 스크램블러. 19인치 앞바퀴와 도립식 포크, 토크를 8% 끌어올린 투인원 배기가 사막의 감각을 지금의 도로로 옮긴다.",
+    "highlights": [
+      "648cc 병렬 트윈 · 47.4 ps",
+      "19인치 앞 · 17인치 뒤 듀얼 퍼포즈 타이어",
+      "구글 맵 내비게이션 트리퍼 대시",
+      "8,750,000원부터"
+    ],
+    "officialUrl": "https://www.royalenfield.com/kr/kr/motorcycles/bear-650/",
+    "officialLabel": "로얄엔필드 코리아 베어 650",
+    "imageCaption": "Bear 650",
+    "addedAt": "2026-12-04",
+    "keywords": "베어 육오공 스크램블러 로얄엔필드 빅베어",
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "gallery": [
+      {
+        "src": "assets/bikes/royal-enfield-bear-650-front34.jpg",
+        "angle": "front34",
+        "author": "XDVRACE",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Bear_650_2026.jpg"
+      },
+      {
+        "src": "assets/bikes/royal-enfield-bear-650-side.jpg",
+        "angle": "side",
+        "author": "MotorideSA",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Bear_650.jpg"
+      }
+    ],
+    "image": "assets/bikes/royal-enfield-bear-650-front34.jpg",
+    "imageW": 1280,
+    "imageH": 761,
+    "i18n": {
+      "en": {
+        "category": "Scrambler",
+        "summary": "A road scrambler born from the 1960 Big Bear Run, where number 249 crossed the line first in the California desert. A 19-inch front wheel, upside-down forks and a 2-into-1 exhaust that adds eight per cent more torque carry that feeling onto today's roads.",
+        "highlights": [
+          "648 cc parallel twin · 47.4 ps",
+          "19-inch front, 17-inch rear dual-purpose tyres",
+          "Tripper Dash with Google Maps navigation",
+          "From KRW 8,750,000"
+        ],
+        "engine": "Air-cooled parallel-twin SOHC",
+        "power": "47.4 ps",
+        "topSpeed": null
+      },
+      "ja": {
+        "category": "スクランブラー",
+        "summary": "1960年カリフォルニア砂漠のビッグ・ベア・ランで249番が先にゴールした物語から生まれたロードスクランブラー。19インチのフロントホイール、倒立フォーク、トルクを8%高めた2in1エキゾーストが砂漠の感覚を今の道へ運ぶ。",
+        "highlights": [
+          "648cc 並列2気筒・47.4 ps",
+          "前19インチ・後17インチのデュアルパーパスタイヤ",
+          "Googleマップ対応トリッパーダッシュ",
+          "8,750,000ウォンから"
+        ],
+        "engine": "空冷 並列2気筒 SOHC",
+        "power": "47.4 ps",
+        "topSpeed": null
+      },
+      "zh": {
+        "category": "攀爬车",
+        "summary": "源自 1960 年加州沙漠 Big Bear Run——249 号车率先冲线——的公路攀爬车。19 英寸前轮、倒立式前叉，以及把扭矩提高 8% 的 2-into-1 排气，把沙漠的感觉带到今天的路上。",
+        "highlights": [
+          "648 cc 并列双缸 · 47.4 ps",
+          "前 19 英寸 / 后 17 英寸全地形胎",
+          "支持谷歌地图的 Tripper 仪表",
+          "8,750,000 韩元起"
+        ],
+        "engine": "风冷 并列双缸 SOHC",
+        "power": "47.4 ps",
+        "topSpeed": null
       }
     }
   },
@@ -2261,7 +2717,7 @@
       {
         "src": "assets/bikes/suzuki-katana-side.jpg",
         "angle": "side",
-        "author": "Rainmaker47",
+        "author": "https://commons.wikimedia.org/wiki/User:Rainmaker47 / Freisteller von Auge=mit",
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File%3ASuzuki_GSX-1100S_Katana_noBG.jpg"
       },
@@ -2359,14 +2815,6 @@
         "author": "MotorideSA",
         "license": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_1200_RX.jpg"
-      },
-      {
-        "src": "assets/bikes/triumph-speed-triple-front34.jpg",
-        "angle": "front34",
-        "author": "BRNO1991",
-        "license": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_1200_RX_Brno_2026.jpg",
-        "title": "File:Triumph Speed Triple 1200 RX Brno 2026.jpg"
       }
     ],
     "i18n": {
@@ -2896,7 +3344,7 @@
       }
     },
     "imageW": 1280,
-    "imageH": 894,
+    "imageH": 844,
     "hero": false
   },
   {

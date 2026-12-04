@@ -7,7 +7,8 @@
   const LANG_LABEL = { ko: "KO", en: "EN", ja: "JA", zh: "ZH" };
   const GEO_MAP = { KR: "ko", JP: "ja", CN: "zh", TW: "zh", HK: "zh", MO: "zh", SG: "zh" };
 
-  const state = { lang: "ko", brand: "all", era: "all", query: "", sort: "year-desc" };
+  const state = { lang: "ko", brand: "all", era: "all", query: "", sort: "year-desc", compare: [] };
+  const COMPARE_MAX = 3;
   let BIKES = [];
   let BRANDS = [];
   let manualLang = false;
@@ -267,6 +268,9 @@
         <div class="card-media">
           <img src="${b.image}" alt="${escapeHtml(b.brandName)} ${escapeHtml(b.model)}" loading="lazy" decoding="async">
           <span class="card-year">${b.year}</span>
+          <button class="card-compare" type="button" data-compare="${b.id}" aria-pressed="false" aria-label="${escapeHtml(t("compare.add"))}">
+            <span class="card-compare-mark" aria-hidden="true">+</span><span class="card-compare-label">${escapeHtml(t("compare.add"))}</span>
+          </button>
           ${b.gallery && b.gallery.length > 1 ? `<span class="card-shots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="14" height="12" rx="1"></rect><path d="M7 3h12a2 2 0 0 1 2 2v10"></path></svg>${b.gallery.length}</span>` : ""}
         </div>
         <div class="card-body">
@@ -292,6 +296,12 @@
       el.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
       });
+      const cmp = el.querySelector(".card-compare");
+      if (cmp) {
+        cmp.addEventListener("click", (e) => { e.stopPropagation(); toggleCompare(cmp.dataset.compare); });
+        cmp.addEventListener("keydown", (e) => e.stopPropagation());
+        cmp.addEventListener("pointerdown", (e) => e.stopPropagation());
+      }
       requestAnimationFrame(() => el.classList.add("is-in"));
     });
 
@@ -304,6 +314,7 @@
       chip.hidden = true;
     }
     $("#activeFilters").hidden = !(active || state.era !== "all" || state.query);
+    compareSync();
   }
 
   function applyFilters() {
@@ -322,6 +333,126 @@
     applyFilters();
     const open = $("#bikeModal");
     if (open && !open.hidden && currentBike) paintModal(currentBike);
+  }
+
+  /* ---------- compare ---------- */
+  function savedCompare() {
+    try {
+      const v = JSON.parse(localStorage.getItem("motoAtelier.compare") || "[]");
+      return Array.isArray(v) ? v.filter((id) => BIKES.some((b) => b.id === id)).slice(0, COMPARE_MAX) : [];
+    } catch (e) { return []; }
+  }
+
+  function toggleCompare(id) {
+    if (!BIKES.some((b) => b.id === id)) return;
+    const i = state.compare.indexOf(id);
+    if (i >= 0) state.compare.splice(i, 1);
+    else if (state.compare.length < COMPARE_MAX) state.compare.push(id);
+    try { localStorage.setItem("motoAtelier.compare", JSON.stringify(state.compare)); } catch (e) {}
+    compareSync();
+  }
+
+  function compareSync() {
+    $$(".card").forEach((card) => {
+      const btn = card.querySelector(".card-compare");
+      if (!btn) return;
+      const on = state.compare.includes(card.dataset.id);
+      btn.classList.toggle("is-on", on);
+      btn.setAttribute("aria-pressed", String(on));
+      btn.setAttribute("aria-label", on ? t("compare.remove") : t("compare.add"));
+      const mark = btn.querySelector(".card-compare-mark");
+      const label = btn.querySelector(".card-compare-label");
+      if (mark) mark.textContent = on ? "✓" : "+";
+      if (label) label.textContent = on ? t("compare.added") : t("compare.add");
+    });
+    const modalBtn = $("#modalCompare");
+    if (modalBtn && currentBike) {
+      const on = state.compare.includes(currentBike.id);
+      modalBtn.classList.toggle("is-on", on);
+      modalBtn.setAttribute("aria-pressed", String(on));
+      modalBtn.textContent = on ? t("compare.added") : t("compare.add");
+    }
+    renderTray();
+    const cmpModal = $("#compareModal");
+    if (cmpModal && !cmpModal.hidden) paintCompare();
+  }
+
+  function renderTray() {
+    const tray = $("#compareTray");
+    if (!tray) return;
+    const bikes = state.compare.map((id) => BIKES.find((b) => b.id === id)).filter(Boolean);
+    tray.hidden = bikes.length === 0;
+    document.body.classList.toggle("has-compare", bikes.length > 0);
+    const count = $("#compareCount");
+    if (count) count.textContent = t("compare.tray", { n: bikes.length });
+    const open = $("#compareOpen");
+    if (open) { open.disabled = bikes.length < 2; open.textContent = t("compare.open"); }
+    const clear = $("#compareClear");
+    if (clear) clear.textContent = t("compare.clear");
+    const slots = $("#compareSlots");
+    if (!slots) return;
+    slots.innerHTML = bikes
+      .map(
+        (b) => `
+      <button class="compare-slot" type="button" data-remove="${b.id}" aria-label="${escapeHtml(t("compare.remove"))}">
+        <img src="${b.image}" alt="" loading="lazy" decoding="async"><span>${escapeHtml(b.model)}</span><i aria-hidden="true">×</i>
+      </button>`
+      )
+      .join("");
+    $$("[data-remove]", slots).forEach((el) => el.addEventListener("click", () => toggleCompare(el.dataset.remove)));
+  }
+
+  const COMPARE_ROWS = [
+    ["spec.displacement", (b) => `${num(b.displacement)} cc`],
+    ["spec.power", (b) => content(b, "power")],
+    ["spec.torque", (b) => b.torque],
+    ["spec.topSpeed", (b) => content(b, "topSpeed") || t("spec.notPublished")],
+    ["spec.weight", (b) => `${num(b.weight)} kg`],
+    ["spec.year", (b) => yearLabel(b.year)],
+    ["spec.category", (b) => content(b, "category")],
+    ["modal.priceLabel", (b) => compactPrice(b.price)],
+  ];
+
+  function paintCompare() {
+    const table = $("#compareTable");
+    if (!table) return;
+    const bikes = state.compare.map((id) => BIKES.find((b) => b.id === id)).filter(Boolean);
+    if (bikes.length < 2) return;
+    const head = `<thead><tr><th class="row-label" scope="col" aria-hidden="true"></th>${bikes
+      .map(
+        (b) => `<th scope="col"><figure class="compare-bike">
+          <img src="${b.image}" alt="${escapeHtml(b.brandName)} ${escapeHtml(b.model)}">
+          <figcaption><span class="compare-brand">${escapeHtml(b.brandName)}</span>
+          <span class="compare-model">${escapeHtml(b.model)}</span>
+          <span class="compare-era">${escapeHtml(t("era." + b.era))} · ${b.year}</span></figcaption>
+        </figure></th>`
+      )
+      .join("")}</tr></thead>`;
+    const body = COMPARE_ROWS.map(
+      ([key, fn]) => `<tr><th class="row-label" scope="row">${escapeHtml(t(key))}</th>${bikes
+        .map((b) => `<td>${escapeHtml(String(fn(b) ?? "—"))}</td>`)
+        .join("")}</tr>`
+    ).join("");
+    table.innerHTML = head + `<tbody>${body}</tbody>`;
+  }
+
+  function openCompare() {
+    if (state.compare.length < 2) return;
+    paintCompare();
+    const modal = $("#compareModal");
+    if (!modal || modal.hidden === false) return;
+    modal.hidden = false;
+    document.body.classList.add("no-scroll");
+    const close = $(".compare-close", modal);
+    if (close) close.focus({ preventScroll: true });
+  }
+
+  function closeCompare() {
+    const modal = $("#compareModal");
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    const bikeModal = $("#bikeModal");
+    if (!bikeModal || bikeModal.hidden) document.body.classList.remove("no-scroll");
   }
 
   /* ---------- modal + gallery ---------- */
@@ -404,7 +535,7 @@
       ["spec.displacement", `${num(b.displacement)} cc`],
       ["spec.power", content(b, "power")],
       ["spec.torque", b.torque],
-      ["spec.topSpeed", content(b, "topSpeed")],
+      ["spec.topSpeed", content(b, "topSpeed") || t("spec.notPublished")],
       ["spec.weight", `${num(b.weight)} kg`],
       ["spec.engine", content(b, "engine")],
       ["spec.year", yearLabel(b.year)],
@@ -438,6 +569,7 @@
     document.body.classList.add("no-scroll");
     $("#modalBody").scrollTop = 0;
     $(".modal-close", modal).focus({ preventScroll: true });
+    compareSync();
     try { history.replaceState(null, "", `#bike=${b.id}`); } catch (e) {}
   }
 
@@ -553,7 +685,20 @@
     });
 
     $$("[data-close]").forEach((el) => el.addEventListener("click", closeModal));
+
+    $("#compareOpen").addEventListener("click", openCompare);
+    $("#compareClear").addEventListener("click", () => {
+      state.compare = [];
+      try { localStorage.removeItem("motoAtelier.compare"); } catch (e) {}
+      compareSync();
+    });
+    $$("[data-compare-close]").forEach((el) => el.addEventListener("click", closeCompare));
+    const modalCompareBtn = $("#modalCompare");
+    if (modalCompareBtn) modalCompareBtn.addEventListener("click", () => { if (currentBike) toggleCompare(currentBike.id); });
+
     document.addEventListener("keydown", (e) => {
+      const cmp = $("#compareModal");
+      if (e.key === "Escape" && cmp && !cmp.hidden) { closeCompare(); return; }
       const modal = $("#bikeModal");
       const open = modal && !modal.hidden;
       if (e.key === "Escape" && open) closeModal();
@@ -604,6 +749,7 @@
     BRANDS = [...new Map(BIKES.map((b) => [b.brand, { slug: b.brand, name: b.brandName }])).values()].sort((a, b) =>
       a.name.localeCompare(b.name)
     );
+    state.compare = savedCompare();
     $("#statModels").textContent = BIKES.length;
     $("#statBrands").textContent = BRANDS.length;
 

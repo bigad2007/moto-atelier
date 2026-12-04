@@ -21,6 +21,8 @@ CAT = {
     "어드벤처":          ("Adventure", "アドベンチャー", "探险"),
     "스포츠 헤리티지":     ("Sport Heritage", "スポーツヘリテージ", "运动传承"),
     "머슬 크루저":        ("Muscle Cruiser", "マッスルクルーザー", "肌肉巡航"),
+    "스포츠 크루저":      ("Sport Cruiser", "スポーツクルーザー", "运动巡航"),
+    "스크램블러":        ("Scrambler", "スクランブラー", "攀爬车"),
 }
 
 # 엔진 형식 / engine
@@ -47,6 +49,9 @@ ENG = {
     "수랭 직렬 3기통 DOHC CP3":                 ("Liquid-cooled inline-3 DOHC CP3", "水冷 直列3気筒 DOHC CP3", "液冷 直列三缸 DOHC CP3"),
     "수랭 직렬 4기통 DOHC 크로스플레인":          ("Liquid-cooled inline-4 DOHC crossplane", "水冷 直列4気筒 DOHC クロスプレーン", "液冷 直列四缸 DOHC 十字曲轴"),
     "수랭 V형 4기통 DOHC":                      ("Liquid-cooled V4 DOHC", "水冷 V型4気筒 DOHC", "液冷 V型四缸 DOHC"),
+    "수랭 V형 4기통 V4 그란투리스모":            ("Liquid-cooled V4 Granturismo", "水冷 V型4気筒 V4グラントゥーリズモ", "液冷 V型四缸 V4 Granturismo"),
+    "수랭 V형 2기통 레볼루션 맥스 1250T":        ("Liquid-cooled V-twin Revolution Max 1250T", "水冷 V型2気筒 レボリューション・マックス1250T", "液冷 V型双缸 Revolution Max 1250T"),
+    "공랭 직렬 6기통 DOHC 24밸브":              ("Air-cooled inline-six DOHC 24-valve", "空冷 直列6気筒 DOHC 24バルブ", "风冷 直列六缸 DOHC 24气门"),
 }
 
 # 성능 표기 / spec strings that carry Korean text
@@ -308,5 +313,46 @@ C = {
                ["599cc 4気筒・118 ps", "13,500 rpmまで伸びるエンジン", "6速・スリッパークラッチ", "2020年をもって生産終了"]),
         "zh": ("为 600 cc 运动车立下标准的名字。2017 款承袭 R1 的空气动力学与电子装备，直到最后仍是中量级赛车复刻的教科书。",
                ["599 cc 四缸 · 118 ps", "一路延伸至 13,500 rpm 的发动机", "六挡 · 滑动离合", "2020 年停产"]),
+    },
+
+    "ducati-diavel-v4": {
+        "en": ("A muscle roadster that pours Ducati's V4 into a cruiser's body. The 1,158 cc Granturismo makes 168 hp, yet at a red light it shuts the rear bank down and stands quietly — fast, but well mannered.",
+               ["1,158 cc V4 Granturismo · 168 hp", "Cylinder deactivation · 6-speed Ducati Quick Shift", "Four-exit muffler · 240 mm rear tyre", "From KRW 48,200,000"]),
+        "ja": ("クルーザーの体躯にドゥカティのV4を載せたマッスルロードスター。1,158ccグラントゥーリズモから168馬力を引き出しながら、信号待ちでは後ろ2気筒を休ませて静かに佇む、速くて礼儀正しい一台。",
+               ["1,158cc V4グラントゥーリズモ・168 ps", "シリンダー休止機能・6速ドゥカティ・クイックシフト", "4出口マフラー・240mmリヤタイヤ", "48,200,000ウォンから"]),
+        "zh": ("把杜卡迪的 V4 装进巡航车躯干的力量型街跑。1,158 cc Granturismo 输出 168 马力，红灯前却让后两缸休息、安静站立——快，但很有教养。",
+               ["1,158 cc V4 Granturismo · 168 ps", "闭缸功能 · 6 挡杜卡迪快排", "四出排气 · 240 mm 后胎", "48,200,000 韩元起"]),
+    },
+    "harley-sportster-s": {
+        "en": ("The Sportster name stays; the air-cooled era does not. Rebuilt around the liquid-cooled Revolution Max 1250T, a 160 mm front tyre and a high-mounted 2-1-2 exhaust, it hides 121 hp behind a 765 mm seat height.",
+               ["1,252 cc Revolution Max 1250T · 121 hp", "765 mm seat height · 228 kg running weight", "Cornering ABS · traction control · three ride modes", "From KRW 26,900,000"]),
+        "ja": ("スポースターの名は残し、空冷の時代は畳んだ。水冷レボリューション・マックス1250Tと160mmのワイドなフロントタイヤ、ハイマウント2-1-2エキゾーストで生まれ変わった現代のスポースターは、765mmの低いシートに121馬力を隠す。",
+               ["1,252cc レボリューション・マックス1250T・121 hp", "シート高765mm・装備重量228kg", "コーナリングABS・トラクションコントロール・3つのライディングモード", "26,900,000ウォンから"]),
+        "zh": ("留下 Sportster 之名，告别风冷时代。以水冷 Revolution Max 1250T、160 mm 前胎与高位 2-1-2 排气重生的现代 Sportster，在 765 mm 的低座下藏着 121 马力。",
+               ["1,252 cc Revolution Max 1250T · 121 hp", "座高 765 mm · 整备质量 228 kg", "弯道 ABS · 牵引力控制 · 3 种骑行模式", "26,900,000 韩元起"]),
+    },
+    "royal-enfield-bear-650": {
+        "en": ("A road scrambler born from the 1960 Big Bear Run, where number 249 crossed the line first in the California desert. A 19-inch front wheel, upside-down forks and a 2-into-1 exhaust that adds eight per cent more torque carry that feeling onto today's roads.",
+               ["648 cc parallel twin · 47.4 ps", "19-inch front, 17-inch rear dual-purpose tyres", "Tripper Dash with Google Maps navigation", "From KRW 8,750,000"]),
+        "ja": ("1960年カリフォルニア砂漠のビッグ・ベア・ランで249番が先にゴールした物語から生まれたロードスクランブラー。19インチのフロントホイール、倒立フォーク、トルクを8%高めた2in1エキゾーストが砂漠の感覚を今の道へ運ぶ。",
+               ["648cc 並列2気筒・47.4 ps", "前19インチ・後17インチのデュアルパーパスタイヤ", "Googleマップ対応トリッパーダッシュ", "8,750,000ウォンから"]),
+        "zh": ("源自 1960 年加州沙漠 Big Bear Run——249 号车率先冲线——的公路攀爬车。19 英寸前轮、倒立式前叉，以及把扭矩提高 8% 的 2-into-1 排气，把沙漠的感觉带到今天的路上。",
+               ["648 cc 并列双缸 · 47.4 ps", "前 19 英寸 / 后 17 英寸全地形胎", "支持谷歌地图的 Tripper 仪表", "8,750,000 韩元起"]),
+    },
+    "honda-cbx-1000": {
+        "en": ("The widest shoulders ever fitted to a production motorcycle. In 1978 the 1,047 cc six made 105 hp and arrived as the fastest production machine in the world; the sound of its six headers is still the shortest sentence that describes it.",
+               ["1,047 cc inline-six · 105 ps", "Six carburettors · 6-into-2 dual mufflers", "225 km/h top speed at the time", "Built 1978–1982"]),
+        "ja": ("量産車史上もっとも肩幅の広い直列6気筒。1978年、1,047ccから105馬力を絞り出し世界最速の量産車として登場した。6本のエキゾーストが奏でる音は、今もこの機械を説明する最短の一文だ。",
+               ["1,047cc 直列6気筒・105 ps", "キャブレター6基・6into2デュアルマフラー", "当時の最高速度225 km/h", "1978–1982年生産"]),
+        "zh": ("量产车史上肩最宽的直列六缸。1978 年，1,047 cc 压出 105 马力，以世界最快量产车登场；六根排气管汇成的声浪，至今仍是描述这台车最短的一句话。",
+               ["1,047 cc 直列六缸 · 105 ps", "六化油器 · 6-into-2 双消声器", "当时极速 225 km/h", "1978–1982 年生产"]),
+    },
+    "kawasaki-z1-900": {
+        "en": ("In 1972 Kawasaki threw a 903 cc inline-four at the market with one line — the fastest production motorcycle in the world. The Z1 had already made the place that the word superbike would later fill.",
+               ["903 cc inline-four · 82 ps", "210 km/h top speed at the time", "Five speeds · chain drive", "Built 1972–1975"]),
+        "ja": ("1972年、カワサキが「世界最速の量産車」という一行とともに市場へ投げ込んだ903cc直列4気筒。Z1はスーパーバイクという言葉が使われる前に、その座を用意していた機械だ。",
+               ["903cc 直列4気筒・82 ps", "当時の最高速度210 km/h", "5速・チェーンドライブ", "1972–1975年生産"]),
+        "zh": ("1972 年，川崎用一句“世界最快量产车”把 903 cc 直列四缸扔进市场。Z1 在“超级摩托”这个词出现之前，就已经把那个位置准备好了。",
+               ["903 cc 直列四缸 · 82 ps", "当时极速 210 km/h", "5 挡 · 链条传动", "1972–1975 年生产"]),
     },
 }

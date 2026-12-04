@@ -2,7 +2,7 @@
 
 **English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [中文](README.zh.md)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=Luxury%20motorcycle%20archive%20%C2%B7%208%20maisons%20%C2%B7%2031%20machines&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=Luxury%20motorcycle%20archive%20%C2%B7%209%20maisons%20%C2%B7%2036%20machines&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
 
 # MOTO ATELIER
 
@@ -19,7 +19,7 @@
 
 ---
 
-A static archive of **8 maisons and 31 motorcycles**, from the 1973 BMW R 90 S to the 2027 Suzuki GSX-R1000R, arranged like a dark luxury showroom. There is no build step: HTML, CSS, JavaScript and one JSON file, served directly from GitHub Pages.
+A static archive of **9 maisons and 36 motorcycles**, from the 1972 Kawasaki Z1 to the 2027 Suzuki GSX-R1000R, arranged like a dark luxury showroom. There is no build step: HTML, CSS, JavaScript and one JSON file, served directly from GitHub Pages.
 
 **Live site — <https://bigad2007.github.io/moto-atelier/>**
 
@@ -27,10 +27,10 @@ A static archive of **8 maisons and 31 motorcycles**, from the 1973 BMW R 90 S t
 
 | | |
 | --- | --- |
-| Maisons (8) | Kawasaki · Honda · Yamaha · Ducati · BMW Motorrad · Suzuki · Triumph · Royal Enfield |
-| Machines | 31 (including the 2020 Yamaha YZF-R6) |
-| Eras | Classic ≤1999 (6) · Modern 2000–2020 (4) · Latest 2021+ (21) |
-| Photographs | 82 CC / public-domain images from Wikimedia Commons (`assets/bikes/`) |
+| Maisons (9) | Kawasaki · Honda · Yamaha · Ducati · BMW Motorrad · Suzuki · Triumph · Royal Enfield · Harley-Davidson |
+| Machines | 36 (including the 2020 Yamaha YZF-R6) |
+| Eras | Classic ≤1999 (8) · Modern 2000–2020 (4) · Latest 2021+ (24) |
+| Photographs | 92 openly licensed images from Wikimedia Commons (`assets/bikes/`) |
 | Languages | 한국어 · English · 日本語 · 中文 — interface, model summaries, highlights and spec labels |
 | Details | Displacement, power, torque, top speed, dry weight, engine type, year, category, official price, four highlights |
 
@@ -51,8 +51,9 @@ The whole collection is in `data/bikes.json`; the photos and their credits are i
 - **Automatic language selection** — a saved choice (`localStorage`) wins. Otherwise the visitor's country (`ipapi.co`, falling back to `ipwho.is`, 2.6 s timeout) selects a language, and if neither answers, the browser's own language is used. The header selector overrides it at any time, and the choice is remembered.
 - **Multi-angle galleries** — each model gathers the angles that actually exist for it: side, front, front 3/4, rear 3/4, cockpit, engine, detail, action. The detail view moves through them with arrows, thumbnails, swipe or the keyboard, and names the current angle.
 - **LATEST ARRIVALS spotlight** — the newest model years sit on a rail at the top.
-- **Browse by maison** — eight house tiles filter the collection to that maison.
+- **Browse by maison** — nine house tiles filter the collection to that maison.
 - **Era filter, sorting and search** — classic / modern / latest tabs; sort by year, price or maison; one search field across model names, categories and summaries in all four languages.
+- **Specification comparison** — up to three machines are picked from the cards or the detail sheet, then read side by side in one table (displacement, power, torque, top speed, weight, year, category, price). The selection survives a reload and follows the language switch.
 - **Detail modal** — gallery, full specifications, domestic official price, a link to the maker's page, and the photographer and licence for every photo.
 - **Deep links** — `#bike=kawasaki-ninja-h2r` opens that machine's detail view directly.
 - **Responsive and accessible** — layouts for 375–430 px phones (including iOS Safari safe areas), tablets and desktop. On mobile the detail view opens as a full-screen sheet with photo and text kept apart. Keyboard control (Enter/Space to open, Esc to close, ←/→ to change photo) and `prefers-reduced-motion` are handled.
@@ -66,8 +67,8 @@ flowchart TD
         CSS["assets/css/style.css<br/>dark theme: black #09090B · gold #D4AF37"]
         APP["assets/js/app.js<br/>boot · language · rendering · filters · gallery"]
         DICT["assets/js/i18n.js<br/>interface dictionary: ko · en · ja · zh"]
-        JSON["data/bikes.json<br/>31 machines · specs · gallery · translations"]
-        IMG["assets/bikes/*.jpg<br/>82 photographs"]
+        JSON["data/bikes.json<br/>36 machines · specs · gallery · translations"]
+        IMG["assets/bikes/*.jpg<br/>92 photographs"]
     end
 
     HTML --> CSS
@@ -120,12 +121,12 @@ Adding a machine means adding one object. That object alone produces its card, i
 ```text
 moto-atelier/
 ├── index.html              # single page (hero · spotlight · maisons · collection · detail modal)
-├── CREDITS.md              # photographer · licence · source link for all 82 photos
+├── CREDITS.md              # photographer · licence · source link for all 92 photos
 ├── assets/
 │   ├── css/style.css       # dark luxury theme (black #09090B · gold #D4AF37)
 │   ├── js/i18n.js          # interface dictionary for the four languages
 │   ├── js/app.js           # language detection · rendering · filters · search · gallery · modal
-│   └── bikes/*.jpg         # 82 motorcycle photos (Wikimedia Commons, CC)
+│   └── bikes/*.jpg         # 92 motorcycle photos (Wikimedia Commons, CC)
 ├── data/bikes.json         # every model — editing this file alone updates the site
 └── tools/                  # build-time helper scripts (not loaded by the site)
 ```

@@ -2,7 +2,7 @@
 
 [English](README.md) · [한국어](README.ko.md) · **日本語** · [中文](README.zh.md)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%83%BB%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%20%C2%B7%208%E3%83%A1%E3%82%BE%E3%83%B3%20%C2%B7%2031%E5%8F%B0&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%83%BB%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%20%C2%B7%209%E3%83%A1%E3%82%BE%E3%83%B3%20%C2%B7%2036%E5%8F%B0&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
 
 # MOTO ATELIER
 
@@ -19,7 +19,7 @@
 
 ---
 
-1973年の BMW R 90 S から 2027年の Suzuki GSX-R1000R まで、**8メゾン・31台**のモーターサイクルをダークでラグジュアリーなショールームの照明の下に並べた静的アーカイブです。ビルドツールは使いません。HTML/CSS/JavaScript と JSON ひとつで動き、GitHub Pages からそのまま配信されます。
+1972年の Kawasaki Z1 から 2027年の Suzuki GSX-R1000R まで、**9メゾン・36台**のモーターサイクルをダークでラグジュアリーなショールームの照明の下に並べた静的アーカイブです。ビルドツールは使いません。HTML/CSS/JavaScript と JSON ひとつで動き、GitHub Pages からそのまま配信されます。
 
 **公開サイト — <https://bigad2007.github.io/moto-atelier/>**
 
@@ -27,10 +27,10 @@
 
 | | |
 | --- | --- |
-| メゾン (8) | Kawasaki · Honda · Yamaha · Ducati · BMW Motorrad · Suzuki · Triumph · Royal Enfield |
-| 収録台数 | 31台 (2020 Yamaha YZF-R6 を含む) |
+| メゾン (9) | Kawasaki · Honda · Yamaha · Ducati · BMW Motorrad · Suzuki · Triumph · Royal Enfield · Harley-Davidson |
+| 収録台数 | 36台 (2020 Yamaha YZF-R6 を含む) |
 | 時代区分 | クラシック ~1999 (6) · モダン 2000–2020 (4) · 最新 2021+ (21) |
-| 写真 | Wikimedia Commons の CC / パブリックドメイン画像 **82枚** (`assets/bikes/`) |
+| 写真 | Wikimedia Commons の CC / パブリックドメイン画像 **92枚** (`assets/bikes/`) |
 | 言語 | 한국어 · English · 日本語 · 中文 — UI、モデル紹介、ハイライト、スペック名 |
 | 詳細 | 排気量、最高出力、最大トルク、最高速度、乾燥重量、エンジン形式、年式、カテゴリー、公式価格、ハイライト4点 |
 
@@ -51,8 +51,9 @@
 - **言語の自動判定** — 保存された選択 (`localStorage`) があればそれを使用。なければ接続 IP の国 (`ipapi.co`、失敗時は `ipwho.is`、2.6秒タイムアウト) で言語を決め、どちらも応答しなければ `navigator.language` に従います。ヘッダーの選択器でいつでも変更でき、選んだ内容は保存されます。
 - **マルチアングルギャラリー** — モデルごとに実際に揃っているアングル (サイド・フロント・フロント3/4・リア3/4・コックピット・エンジン・ディテール・走行) を集めています。詳細画面では左右ボタン、サムネイル、スワイプ、キーボードの矢印で切り替えられ、現在のアングル名も表示されます。
 - **LATEST ARRIVALS スポットライト** — 年式が最も新しいモデルを上部のレールに表示します。
-- **メゾンから探す** — 8つのメゾンタイルを押すと、そのメゾンのコレクションに絞り込まれます。
+- **メゾンから探す** — 9つのメゾンタイルを押すと、そのメゾンのコレクションに絞り込まれます。
 - **時代フィルター・並べ替え・検索** — クラシック/モダン/最新タブ、年式・価格・メゾンでの並べ替え、4言語のモデル名・カテゴリー・紹介文をまとめて検索。
+- **スペック比較** — カードまたは詳細画面から最大3台を選び、排気量・最高出力・トルク・最高速度・重量・年式・カテゴリー・価格をひとつの表で並べて見られます。選択は再読み込み後も残り、言語を変えると表記も切り替わります。
 - **詳細モーダル** — ギャラリー、全スペック、国内公式価格、メーカー公式ページへのリンク、写真ごとの撮影者・ライセンス表記。
 - **ディープリンク** — `#bike=kawasaki-ninja-h2r` の形式で特定モデルの詳細を直接開けます。
 - **レスポンシブ・アクセシビリティ** — 375–430px のモバイル (iOS Safari のセーフエリア対応)、タブレット、デスクトップのレイアウト。モバイルでは詳細画面が全画面シートで開き、写真と本文が重なりません。キーボード操作 (Enter/Space で開く、Esc で閉じる、←/→ で写真移動) と `prefers-reduced-motion` に対応しています。
@@ -66,8 +67,8 @@ flowchart TD
         CSS["assets/css/style.css<br/>ダークテーマ: ブラック #09090B · ゴールド #D4AF37"]
         APP["assets/js/app.js<br/>起動 · 言語 · レンダリング · フィルター · ギャラリー"]
         DICT["assets/js/i18n.js<br/>UI 辞書: ko · en · ja · zh"]
-        JSON["data/bikes.json<br/>31台 · スペック · ギャラリー · 翻訳"]
-        IMG["assets/bikes/*.jpg<br/>写真82枚"]
+        JSON["data/bikes.json<br/>36台 · スペック · ギャラリー · 翻訳"]
+        IMG["assets/bikes/*.jpg<br/>写真92枚"]
     end
 
     HTML --> CSS
@@ -120,12 +121,12 @@ flowchart LR
 ```text
 moto-atelier/
 ├── index.html              # 単一ページ (ヒーロー · スポットライト · メゾン · コレクション · 詳細モーダル)
-├── CREDITS.md              # 写真82枚の撮影者 · ライセンス · 原典リンク
+├── CREDITS.md              # 写真92枚の撮影者 · ライセンス · 原典リンク
 ├── assets/
 │   ├── css/style.css       # ダークでラグジュアリーなテーマ (ブラック #09090B · ゴールド #D4AF37)
 │   ├── js/i18n.js          # 4言語の UI 辞書
 │   ├── js/app.js           # 言語判定 · レンダリング · フィルター · 検索 · ギャラリー · モーダル
-│   └── bikes/*.jpg         # モーターサイクル写真82枚 (Wikimedia Commons, CC)
+│   └── bikes/*.jpg         # モーターサイクル写真92枚 (Wikimedia Commons, CC)
 ├── data/bikes.json         # 全モデルのデータ (このファイルひとつを直せばサイトが更新されます)
 └── tools/                  # 制作時のスクリプト (サイトの動作には影響しません)
 ```
