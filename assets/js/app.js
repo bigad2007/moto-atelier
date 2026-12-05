@@ -477,7 +477,10 @@
     try {
       const v = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]");
       return Array.isArray(v) ? v.filter((id) => BIKES.some((b) => b.id === id)) : [];
-    } catch (e) { return []; }
+    } catch (e) {
+      // A blocked or corrupt storage entry simply means nothing is saved yet.
+      return [];
+    }
   }
 
   function toggleSaved(id) {
