@@ -19,7 +19,7 @@
 
 ---
 
-A static archive of **9 maisons and 39 motorcycles**, from the 1972 Kawasaki Z1 to the 2027 Suzuki GSX-R1000R, arranged like a dark luxury showroom. There is no build step: HTML, CSS, JavaScript and one JSON file, served directly from GitHub Pages.
+A static archive of **9 maisons and 39 motorcycles**, from the 1969 Honda CB750 Four to the 2027 Suzuki GSX-R1000R, arranged like a dark luxury showroom. There is no build step: HTML, CSS, JavaScript and one JSON file, served directly from GitHub Pages.
 
 **Live site — <https://bigad2007.github.io/moto-atelier/>**
 

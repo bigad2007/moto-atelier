@@ -19,7 +19,7 @@
 
 ---
 
-1972年の Kawasaki Z1 から 2027年の Suzuki GSX-R1000R まで、**9メゾン・39台**のモーターサイクルをダークでラグジュアリーなショールームの照明の下に並べた静的アーカイブです。ビルドツールは使いません。HTML/CSS/JavaScript と JSON ひとつで動き、GitHub Pages からそのまま配信されます。
+1969年の Honda CB750 Four から 2027年の Suzuki GSX-R1000R まで、**9メゾン・39台**のモーターサイクルをダークでラグジュアリーなショールームの照明の下に並べた静的アーカイブです。ビルドツールは使いません。HTML/CSS/JavaScript と JSON ひとつで動き、GitHub Pages からそのまま配信されます。
 
 **公開サイト — <https://bigad2007.github.io/moto-atelier/>**
 

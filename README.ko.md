@@ -19,7 +19,7 @@
 
 ---
 
-1972년 Kawasaki Z1부터 2027년 Suzuki GSX-R1000R까지, **9개 메종 · 39대**의 모터사이클을 다크 럭셔리 쇼룸의 조명 아래 정리한 정적 아카이브입니다. 빌드 도구는 쓰지 않습니다. HTML/CSS/JavaScript와 JSON 하나로 동작하며 GitHub Pages에서 그대로 서빙됩니다.
+1969년 Honda CB750 Four부터 2027년 Suzuki GSX-R1000R까지, **9개 메종 · 39대**의 모터사이클을 다크 럭셔리 쇼룸의 조명 아래 정리한 정적 아카이브입니다. 빌드 도구는 쓰지 않습니다. HTML/CSS/JavaScript와 JSON 하나로 동작하며 GitHub Pages에서 그대로 서빙됩니다.
 
 **공개 사이트 — <https://bigad2007.github.io/moto-atelier/>**
 

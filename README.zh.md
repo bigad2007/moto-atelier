@@ -19,7 +19,7 @@
 
 ---
 
-这是一个静态档案：在暗色奢华展厅的灯光下陈列 **9 个品牌、39 台**摩托车，从 1972 年的 Kawasaki Z1 一直到 2027 年的 Suzuki GSX-R1000R。没有构建步骤，只用 HTML/CSS/JavaScript 和一个 JSON 文件，直接由 GitHub Pages 提供服务。
+这是一个静态档案：在暗色奢华展厅的灯光下陈列 **9 个品牌、39 台**摩托车，从 1969 年的 Honda CB750 Four 一直到 2027 年的 Suzuki GSX-R1000R。没有构建步骤，只用 HTML/CSS/JavaScript 和一个 JSON 文件，直接由 GitHub Pages 提供服务。
 
 **在线站点 — <https://bigad2007.github.io/moto-atelier/>**
 
