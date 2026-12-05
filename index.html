@@ -213,7 +213,7 @@
       <ul class="highlight-list" id="modalHighlights"></ul>
 
       <button class="btn btn-ghost btn-block compare-add" id="modalCompare" aria-pressed="false" data-i18n="compare.add">비교</button>
-      <a class="btn btn-gold btn-block" id="modalLink" href="#" target="_blank" rel="noopener"></a>
+      <a class="btn btn-gold btn-block" id="modalLink" href="#" target="_blank" rel="noopener" data-i18n="modal.official">공식 구매·상세 안내</a>
       <p class="credit" id="modalCredit"></p>
     </div>
   </div>
@@ -245,7 +245,11 @@
       </button>
     </div>
     <div class="compare-scroll">
-      <table class="compare-table" id="compareTable"></table>
+      <table class="compare-table" id="compareTable">
+        <thead>
+          <tr><th scope="col" data-i18n="compare.title">스펙 비교</th></tr>
+        </thead>
+      </table>
     </div>
   </div>
 </div>

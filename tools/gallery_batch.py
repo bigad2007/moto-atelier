@@ -1,6 +1,6 @@
 import json, os, subprocess, sys
 sys.path.insert(0, "/workspace/moto-atelier/tools")
-from gallery_fetch import search, sheet, CACHE
+from gallery_fetch import search, sheet, safe_id, CACHE
 
 TERMS = {
  "bmw-s1000rr": "BMW S1000RR",
@@ -38,6 +38,7 @@ TERMS = {
 
 only = sys.argv[1:] or list(TERMS)
 for bid in only:
+    bid = safe_id(bid)
     term = TERMS[bid]
     try:
         cands = search(term, 60)[:16]

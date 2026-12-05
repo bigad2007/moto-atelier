@@ -81,7 +81,7 @@ NEW = [
         priceCurrency="KRW", era="classic",
     ),
     dict(
-        id="kawasaki-z1-900", brand="kawasaki", brandName="Kawasaki", brandKo="카와사키 가와사키",
+        id="kawasaki-z1-900", brand="kawasaki", brandName="Kawasaki", brandKo="카와사키",
         model="Z1 900", year=1972, category="클래식 슈퍼바이크", displacement=903,
         power="82 ps", torque="73.5 Nm", topSpeed="210 km/h", weight=246,
         engine="공랭 직렬 4기통 DOHC", price=None,

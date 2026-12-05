@@ -14,6 +14,14 @@ os.makedirs(CACHE, exist_ok=True)
 
 ALLOWED = re.compile(r"(cc0|cc[- ]?by|public domain|pd-|no restrictions|attribution)", re.I)
 BAD = re.compile(r"(logo|badge|emblem|map|diagram|drawing|patent|poster|stamp|interior only)", re.I)
+SLUG = re.compile(r"[a-z0-9][a-z0-9-]*")
+
+
+def safe_id(value):
+    """Accept only a plain bike id, so it can never point outside the cache dir."""
+    if not value or not SLUG.fullmatch(value):
+        raise SystemExit(f"invalid bike id: {value!r}")
+    return value
 
 
 def api(params):
@@ -21,7 +29,9 @@ def api(params):
     params.setdefault("format", "json")
     params.setdefault("formatversion", "2")
     url = API + "?" + urllib.parse.urlencode(params)
-    key = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".json")
+    if urllib.parse.urlsplit(url).netloc != urllib.parse.urlsplit(API).netloc:
+        raise SystemExit(f"refusing to call a host other than Commons: {url}")
+    key = os.path.join(CACHE, hashlib.sha256(url.encode()).hexdigest() + ".json")
     if os.path.exists(key):
         return json.load(open(key))
     import subprocess
@@ -96,7 +106,7 @@ def sheet(cands, path, cols=4, tile=(320, 240)):
     for i, c in enumerate(cands):
         cx, cy = (i % cols) * tile[0], (i // cols) * tile[1]
         try:
-            tmp = os.path.join(CACHE, hashlib.sha1(c["thumb"].encode()).hexdigest() + ".jpg")
+            tmp = os.path.join(CACHE, hashlib.sha256(c["thumb"].encode()).hexdigest() + ".jpg")
             dl(c["thumb"], tmp)
             im = Image.open(tmp).convert("RGB")
             im.thumbnail((tile[0] - 6, tile[1] - 6))
@@ -121,7 +131,7 @@ if __name__ == "__main__":
         for i, c in enumerate(cands):
             print(f"[{i}] {c['w']}x{c['h']} {c['license'][:18]:18s} {c['author'][:24]:24s} {c['title']}")
     elif cmd == "sheet":
-        bid, term = sys.argv[2], sys.argv[3]
+        bid, term = safe_id(sys.argv[2]), sys.argv[3]
         n = int(sys.argv[4]) if len(sys.argv) > 4 else 16
         cands = search(term, 60)[:n]
         json.dump(cands, open(os.path.join(CACHE, f"cand-{bid}.json"), "w"), ensure_ascii=False, indent=1)

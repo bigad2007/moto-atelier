@@ -124,7 +124,7 @@ def main():
                 base = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(fname)
                 src_url = base + f"?width={widths[0]}"
                 alt_urls = [base + f"?width={w}" for w in widths[1:]]
-                tmp = os.path.join(CACHE, hashlib.sha1(src_url.encode()).hexdigest() + ".orig")
+                tmp = os.path.join(CACHE, hashlib.sha256(src_url.encode()).hexdigest() + ".orig")
                 for i_u, u in enumerate([src_url] + alt_urls):
                     if i_u:
                         time.sleep(3)

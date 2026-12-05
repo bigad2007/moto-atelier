@@ -767,11 +767,13 @@
     });
 
     if (!saved) {
-      detectCountry().then((cc) => {
-        if (manualLang) return;
-        const lang = cc && GEO_MAP[cc];
-        if (lang && lang !== state.lang) setLang(lang);
-      });
+      detectCountry()
+        .then((cc) => {
+          if (manualLang) return;
+          const lang = cc && GEO_MAP[cc];
+          if (lang && lang !== state.lang) setLang(lang);
+        })
+        .catch(() => {});
     }
   }
 

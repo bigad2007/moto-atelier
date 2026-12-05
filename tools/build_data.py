@@ -242,7 +242,7 @@ B = [
          imageCaption="Himalayan 450", addedAt="2026-12-03"),
 ]
 
-BRAND_KO = {'kawasaki': '카와사키 가와사키', 'honda': '혼다', 'yamaha': '야마하', 'ducati': '두카티', 'bmw': '비엠더블유 BMW 모토라드', 'suzuki': '스즈키', 'triumph': '트라이엄프', 'royal-enfield': '로얄엔필드'}
+BRAND_KO = {'kawasaki': '카와사키', 'honda': '혼다', 'yamaha': '야마하', 'ducati': '두카티', 'bmw': '비엠더블유 BMW 모토라드', 'suzuki': '스즈키', 'triumph': '트라이엄프', 'royal-enfield': '로얄엔필드'}
 KEYWORDS = {'kawasaki-ninja-h2r': '닌자 하이퍼 스포츠 슈퍼차저 트랙 전용', 'kawasaki-ninja-zx10r': '닌자 리터 슈퍼바이크 레플리카', 'kawasaki-ninja-500': '닌자 미들급 입문 스포츠', 'kawasaki-z900rs': '제트 나인백 레트로 Z1', 'kawasaki-gpz900r': '닌자 지피지 클래식 톱건', 'kawasaki-ninja-h2-2015': '닌자 에이치투 슈퍼차저', 'honda-fireblade-sp': '파이어블레이드 슈퍼스포츠 씨비알', 'honda-cb1000-hornet': '호넷 네이키드 씨비', 'honda-gold-wing': '골드윙 투어러 대형', 'honda-monkey': '몽키 미니 클래식', 'honda-cb750-four': '씨비750 포 오리지널 클래식', 'yamaha-yzf-r9': '와이제트알 나인 슈퍼스포츠', 'yamaha-mt-09': '엠티 나인 하이퍼 네이키드 토크', 'yamaha-xsr900': '엑스에스알 헤리티지 클래식', 'yamaha-yzf-r1-2015': '알원 크로스플레인 슈퍼바이크', 'yamaha-vmax': '브이맥스 머슬 크루저', 'ducati-panigale-v4s': '파니갈레 브이포 슈퍼바이크 데스모세디치', 'ducati-monster': '몬스터 네이키드', 'ducati-1199-panigale': '파니갈레 천백구십구 수퍼쿼드로', 'ducati-916': '구일육 클래식 탐부리니', 'bmw-s1000rr': '에스천알 슈퍼바이크 더블알', 'bmw-r1300gs': '알천삼백지에스 어드벤처 지에스', 'bmw-r90s': '알구공에스 클래식 복서', 'suzuki-hayabusa': '하야부사 스포츠 투어러', 'suzuki-gsxr1000r': '지에스엑스알 리터 슈퍼바이크', 'suzuki-katana': '카타나 클래식', 'triumph-speed-triple': '스피드 트리플 로드스터', 'triumph-bonneville-t120': '본네빌 티백이십 모던 클래식', 'royal-enfield-gt650': '컨티넨탈지티 카페 레이서', 'royal-enfield-himalayan': '히말라얀 어드벤처 오프로드'}
 
 out = []
