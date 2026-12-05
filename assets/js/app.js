@@ -7,7 +7,7 @@
   const LANG_LABEL = { ko: "KO", en: "EN", ja: "JA", zh: "ZH" };
   const GEO_MAP = { KR: "ko", JP: "ja", CN: "zh", TW: "zh", HK: "zh", MO: "zh", SG: "zh" };
 
-  const state = { lang: "ko", brand: "all", era: "all", query: "", sort: "year-desc", compare: [] };
+  const state = { lang: "ko", brand: "all", era: "all", query: "", sort: "year-desc", compare: [], saved: [], savedOnly: false };
   const COMPARE_MAX = 3;
   let BIKES = [];
   let BRANDS = [];
@@ -241,6 +241,7 @@
     let list = BIKES.filter((b) => {
       if (state.brand !== "all" && b.brand !== state.brand) return false;
       if (state.era !== "all" && b.era !== state.era) return false;
+      if (state.savedOnly && !state.saved.includes(b.id)) return false;
       if (q && !haystack(b).includes(q)) return false;
       return true;
     });
@@ -258,8 +259,12 @@
     const list = filtered();
     const grid = $("#cardGrid");
     $("#resultCount").textContent = t("collection.count", { n: list.length });
-    $("#emptyState").hidden = list.length > 0;
-    if (!list.length) { grid.innerHTML = ""; }
+    const empty = $("#emptyState");
+    empty.hidden = list.length > 0;
+    if (!list.length) {
+      empty.textContent = state.savedOnly && !state.saved.length ? t("saved.empty") : t("empty");
+      grid.innerHTML = "";
+    }
     else {
       grid.innerHTML = list
         .map(
@@ -270,6 +275,9 @@
           <span class="card-year">${b.year}</span>
           <button class="card-compare" type="button" data-compare="${b.id}" aria-pressed="false" aria-label="${escapeHtml(t("compare.add"))}">
             <span class="card-compare-mark" aria-hidden="true">+</span><span class="card-compare-label">${escapeHtml(t("compare.add"))}</span>
+          </button>
+          <button class="card-fav" type="button" data-fav="${b.id}" aria-pressed="false" aria-label="${escapeHtml(t("saved.add"))}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4l-1.4-1.3C5.5 14.5 2 11.4 2 7.8 2 5 4.2 2.8 7 2.8c1.6 0 3.1.7 4 1.9.9-1.2 2.4-1.9 4-1.9 2.8 0 5 2.2 5 5 0 3.6-3.5 6.7-8.6 11.3L12 20.4z"></path></svg>
           </button>
           ${b.gallery && b.gallery.length > 1 ? `<span class="card-shots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="14" height="12" rx="1"></rect><path d="M7 3h12a2 2 0 0 1 2 2v10"></path></svg>${b.gallery.length}</span>` : ""}
         </div>
@@ -302,6 +310,12 @@
         cmp.addEventListener("keydown", (e) => e.stopPropagation());
         cmp.addEventListener("pointerdown", (e) => e.stopPropagation());
       }
+      const fav = el.querySelector(".card-fav");
+      if (fav) {
+        fav.addEventListener("click", (e) => { e.stopPropagation(); toggleSaved(fav.dataset.fav); });
+        fav.addEventListener("keydown", (e) => e.stopPropagation());
+        fav.addEventListener("pointerdown", (e) => e.stopPropagation());
+      }
       requestAnimationFrame(() => el.classList.add("is-in"));
     });
 
@@ -313,8 +327,9 @@
     } else {
       chip.hidden = true;
     }
-    $("#activeFilters").hidden = !(active || state.era !== "all" || state.query);
+    $("#activeFilters").hidden = !(active || state.era !== "all" || state.query || state.savedOnly);
     compareSync();
+    savedSync();
   }
 
   function applyFilters() {
@@ -455,6 +470,52 @@
     if (!bikeModal || bikeModal.hidden) document.body.classList.remove("no-scroll");
   }
 
+  /* ---------- saved ---------- */
+  const SAVED_KEY = "motoAtelier.saved";
+
+  function savedList() {
+    try {
+      const v = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]");
+      return Array.isArray(v) ? v.filter((id) => BIKES.some((b) => b.id === id)) : [];
+    } catch (e) { return []; }
+  }
+
+  function toggleSaved(id) {
+    if (!BIKES.some((b) => b.id === id)) return;
+    const i = state.saved.indexOf(id);
+    if (i >= 0) state.saved.splice(i, 1);
+    else state.saved.push(id);
+    try { localStorage.setItem(SAVED_KEY, JSON.stringify(state.saved)); } catch (e) {}
+    if (state.savedOnly) renderCards();
+    else savedSync();
+  }
+
+  function savedSync() {
+    $$(".card").forEach((card) => {
+      const btn = card.querySelector(".card-fav");
+      if (!btn) return;
+      const on = state.saved.includes(card.dataset.id);
+      btn.classList.toggle("is-on", on);
+      btn.setAttribute("aria-pressed", String(on));
+      btn.setAttribute("aria-label", on ? t("saved.remove") : t("saved.add"));
+    });
+    const modalBtn = $("#modalFav");
+    if (modalBtn) {
+      const on = Boolean(currentBike) && state.saved.includes(currentBike.id);
+      modalBtn.classList.toggle("is-on", on);
+      modalBtn.setAttribute("aria-pressed", String(on));
+      modalBtn.setAttribute("aria-label", on ? t("saved.remove") : t("saved.add"));
+    }
+    const toggle = $("#savedToggle");
+    if (toggle) {
+      toggle.classList.toggle("is-active", state.savedOnly);
+      toggle.setAttribute("aria-pressed", String(state.savedOnly));
+      toggle.setAttribute("aria-label", t("saved.toggleAria"));
+    }
+    const count = $("#savedCount");
+    if (count) count.textContent = String(state.saved.length);
+  }
+
   /* ---------- modal + gallery ---------- */
   let lastFocus = null;
   let currentBike = null;
@@ -469,8 +530,13 @@
     const slides = stage.querySelectorAll(".gallery-slide img");
     const img = slides[gIndex];
     if (!img) return;
+    let tries = 0;
     const apply = () => {
       const w = stage.clientWidth;
+      if (!w) {
+        if (tries++ < 30) window.requestAnimationFrame(apply);
+        return;
+      }
       const ratio = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 1.5;
       const maxH = Math.min(window.innerHeight * 0.66, 660);
       stage.style.height = Math.round(Math.max(340, Math.min(maxH, w / ratio))) + "px";
@@ -570,6 +636,7 @@
     $("#modalBody").scrollTop = 0;
     $(".modal-close", modal).focus({ preventScroll: true });
     compareSync();
+    savedSync();
     try { history.replaceState(null, "", `#bike=${b.id}`); } catch (e) {}
   }
 
@@ -678,6 +745,7 @@
       state.brand = "all";
       state.era = "all";
       state.query = "";
+      state.savedOnly = false;
       $("#searchInput").value = "";
       $("#searchClear").hidden = true;
       renderBrands();
@@ -687,6 +755,16 @@
     $$("[data-close]").forEach((el) => el.addEventListener("click", closeModal));
 
     $("#compareOpen").addEventListener("click", openCompare);
+    const savedToggle = $("#savedToggle");
+    if (savedToggle) savedToggle.addEventListener("click", () => {
+      state.savedOnly = !state.savedOnly;
+      applyFilters();
+    });
+    const modalFav = $("#modalFav");
+    if (modalFav) modalFav.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (currentBike) toggleSaved(currentBike.id);
+    });
     $("#compareClear").addEventListener("click", () => {
       state.compare = [];
       try { localStorage.removeItem("motoAtelier.compare"); } catch (e) {}
@@ -750,6 +828,7 @@
       a.name.localeCompare(b.name)
     );
     state.compare = savedCompare();
+    state.saved = savedList();
     $("#statModels").textContent = BIKES.length;
     $("#statBrands").textContent = BRANDS.length;
 

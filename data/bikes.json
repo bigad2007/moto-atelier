@@ -3543,5 +3543,315 @@
         "topSpeed": "240 km/h"
       }
     }
+  },
+  {
+    "id": "bmw-m1000rr",
+    "brand": "bmw",
+    "model": "M 1000 RR",
+    "year": 2027,
+    "category": "슈퍼바이크",
+    "displacement": 999,
+    "power": "218 ps / 14,500 rpm",
+    "torque": "113 Nm / 11,100 rpm",
+    "topSpeed": "314 km/h 이상",
+    "weight": 194,
+    "engine": "수랭 직렬 4기통 DOHC ShiftCam",
+    "price": 48300000,
+    "summary": "S 1000 RR을 WSBK 우승기로 밀어 올린 M의 정점. 218 ps로 뽑아낸 최고 출력과 윙렛 3.0, 카본 휠, M 브레이크가 트랙의 랩 타임을 0.1초 단위로 깎아낸다.",
+    "highlights": [
+      "999cc ShiftCam 4기통 · 218 ps / 14,500 rpm",
+      "M 윙렛 3.0 · 최대 23.1 kg 다운포스",
+      "194 kg DIN · 카본 휠 · M 브레이크",
+      "48,300,000원부터"
+    ],
+    "officialUrl": "https://www.bmw-motorrad.co.kr/ko/models/sport/m1000rr.html",
+    "officialLabel": "BMW 모토라드 코리아 공식 모델 페이지",
+    "imageCaption": "M 1000 RR",
+    "addedAt": "2026-12-05",
+    "brandName": "BMW Motorrad",
+    "keywords": "엠천알 더블알 레이스 슈퍼바이크 카본",
+    "brandKo": "비엠더블유 BMW 모토라드",
+    "image": "assets/bikes/bmw-m1000rr.jpg",
+    "imageW": 1600,
+    "imageH": 2110,
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "imageCredit": {
+      "author": "802xr",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:BMW_M_1000_RR_2027.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/bmw-m1000rr.jpg",
+        "angle": "front34",
+        "author": "802xr",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:BMW_M_1000_RR_2027.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Superbike",
+        "summary": "The peak of M: the S 1000 RR sharpened until it could win in WSBK. 218 ps, Winglet 3.0, carbon wheels and M brakes shave the lap time in tenths of a second.",
+        "highlights": [
+          "999 cc ShiftCam four · 218 ps / 14,500 rpm",
+          "M Winglet 3.0 · up to 23.1 kg of downforce",
+          "194 kg DIN · carbon wheels · M brakes",
+          "From KRW 48,300,000"
+        ],
+        "engine": "Liquid-cooled inline-4 DOHC ShiftCam",
+        "power": "218 ps / 14,500 rpm",
+        "topSpeed": "314 km/h and above"
+      },
+      "ja": {
+        "category": "スーパーバイク",
+        "summary": "S 1000 RRをWSBKの勝機へと研ぎ澄ましたMの頂点。218 ps、ウィングレット3.0、カーボンホイール、Mブレーキがラップタイムを0.1秒単位で削る。",
+        "highlights": [
+          "999cc ShiftCam 4気筒・218 ps / 14,500 rpm",
+          "Mウィングレット3.0・最大23.1 kgのダウンフォース",
+          "194 kg DIN・カーボンホイール・Mブレーキ",
+          "48,300,000ウォンから"
+        ],
+        "engine": "水冷 直列4気筒 DOHC ShiftCam",
+        "power": "218 ps / 14,500 rpm",
+        "topSpeed": "314 km/h以上"
+      },
+      "zh": {
+        "category": "超级摩托车",
+        "summary": "M 部门的顶点——把 S 1000 RR 打磨成能在 WSBK 夺冠的机器。218 ps、3.0 版定风翼、碳纤维轮圈与 M 制动，把圈速一档一档地削下来。",
+        "highlights": [
+          "999 cc ShiftCam 四缸 · 218 ps / 14,500 rpm",
+          "M 定风翼 3.0 · 最大 23.1 kg 下压力",
+          "194 kg DIN · 碳纤维轮圈 · M 制动",
+          "4830 万韩元起"
+        ],
+        "engine": "液冷 直列四缸 DOHC ShiftCam",
+        "power": "218 ps / 14,500 rpm",
+        "topSpeed": "314 km/h 以上"
+      }
+    }
+  },
+  {
+    "id": "kawasaki-w800",
+    "brand": "kawasaki",
+    "model": "W800",
+    "year": 2026,
+    "category": "모던 클래식",
+    "displacement": 773,
+    "power": "48 ps / 6,000 rpm",
+    "torque": "62.9 Nm / 4,800 rpm",
+    "topSpeed": null,
+    "weight": 226,
+    "engine": "공랭 병렬 2기통 SOHC 베벨기어 구동",
+    "price": 16940000,
+    "summary": "1965년의 W1을 그대로 불러낸 가와사키의 오리지널 아이콘. 베벨기어가 돌아가는 공랭 773cc 트윈과 19인치 앞바퀴, 턱앤롤 시트가 반세기 전의 리듬을 지금도 그대로 들려준다.",
+    "highlights": [
+      "773cc 공랭 병렬 2기통 · 48 ps / 6,000 rpm",
+      "W1 오마주 · 베벨기어 캠 구동",
+      "19인치 프런트 휠 · 턱앤롤 시트 · ABS",
+      "16,940,000원"
+    ],
+    "officialUrl": "https://kawasakikorea.com/w800/",
+    "officialLabel": "가와사키 코리아 공식 모델 페이지",
+    "imageCaption": "W800",
+    "addedAt": "2026-12-05",
+    "brandName": "Kawasaki",
+    "keywords": "더블유팔백 헤리티지 클래식 베벨기어",
+    "brandKo": "가와사키",
+    "image": "assets/bikes/kawasaki-w800.jpg",
+    "imageW": 1600,
+    "imageH": 1031,
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "imageCredit": {
+      "author": "Cjp24",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_W800_%281%29.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/kawasaki-w800.jpg",
+        "angle": "side",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_W800_%281%29.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-w800-front34.jpg",
+        "angle": "front34",
+        "author": "Wolfgang Lonien",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:7dcp5102476-kawasaki-w800.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-w800-cockpit.jpg",
+        "angle": "cockpit",
+        "author": "Centovalli",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:W800_instruments.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-w800-engine.jpg",
+        "angle": "engine",
+        "author": "Centovalli",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:W800_twin.jpg"
+      },
+      {
+        "src": "assets/bikes/kawasaki-w800-detail.jpg",
+        "angle": "detail",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_W800_%282%29.jpg"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Modern Classic",
+        "summary": "Kawasaki's original icon, still answering to 1965 and the W1. A bevel-gear air-cooled 773 cc twin, a 19-inch front wheel and a tuck-and-roll seat keep the rhythm of half a century ago intact.",
+        "highlights": [
+          "773 cc air-cooled parallel twin · 48 ps / 6,000 rpm",
+          "A homage to the W1 · bevel-driven cams",
+          "19-inch front wheel · tuck-and-roll seat · ABS",
+          "KRW 16,940,000"
+        ],
+        "engine": "Air-cooled parallel twin SOHC, bevel-driven cams",
+        "power": "48 ps / 6,000 rpm"
+      },
+      "ja": {
+        "category": "モダンクラシック",
+        "summary": "1965年のW1をそのまま呼び覚ましたカワサキのオリジナル・アイコン。ベベルギアが回る空冷773ccツインと19インチフロントホイール、タック&ロールシートが半世紀前のリズムを今も奏でる。",
+        "highlights": [
+          "773cc 空冷並列2気筒・48 ps / 6,000 rpm",
+          "W1へのオマージュ・ベベルギアカム駆動",
+          "19インチフロントホイール・タック&ロールシート・ABS",
+          "16,940,000ウォン"
+        ],
+        "engine": "空冷 並列2気筒 SOHC ベベルギアカム駆動",
+        "power": "48 ps / 6,000 rpm"
+      },
+      "zh": {
+        "category": "现代经典",
+        "summary": "把 1965 年的 W1 原样唤醒——川崎的原点之作。锥齿轮驱动的风冷 773 cc 并列双缸、19 英寸前轮与褶皱缝线座垫，至今仍奏着半个世纪前的节奏。",
+        "highlights": [
+          "773 cc 风冷并列双缸 · 48 ps / 6,000 rpm",
+          "致敬 W1 · 锥齿轮驱动凸轮",
+          "19 英寸前轮 · 褶皱座垫 · ABS",
+          "1694 万韩元"
+        ],
+        "engine": "风冷 并列双缸 SOHC 锥齿轮驱动",
+        "power": "48 ps / 6,000 rpm"
+      }
+    }
+  },
+  {
+    "id": "honda-rc30",
+    "brand": "honda",
+    "model": "VFR750R RC30",
+    "year": 1987,
+    "category": "클래식 슈퍼바이크",
+    "displacement": 748,
+    "power": "112 ps / 11,000 rpm",
+    "torque": "71 Nm / 10,500 rpm",
+    "topSpeed": "246 km/h (로드 테스트)",
+    "weight": 180,
+    "engine": "수랭 90° V형 4기통 DOHC 기어 구동",
+    "price": null,
+    "summary": "월드 슈퍼바이크 출전을 위해 4,885대만 만들어진 호몰로게이션 레이서. 기어로 캠을 돌리는 748cc V4와 티타늄 커넥팅 로드, 프로암 원암 스윙암은 그 시대 양산차의 기준을 다시 썼다.",
+    "highlights": [
+      "748cc 90° V4 · 112 ps / 11,000 rpm",
+      "기어 구동 DOHC · 티타늄 커넥팅 로드",
+      "프로암 원암 스윙암 · 드라이 180 kg",
+      "1987–1990 · 총 4,885대 · 단종"
+    ],
+    "officialUrl": "https://global.honda/jp/news/1987/2870724.html",
+    "officialLabel": "혼다 글로벌 공식 발표 자료",
+    "imageCaption": "VFR750R RC30",
+    "addedAt": "2026-12-05",
+    "brandName": "Honda",
+    "keywords": "알씨쓰리십 브이에프알 호몰로게이션 프로암",
+    "brandKo": "혼다",
+    "image": "assets/bikes/honda-rc30.jpg",
+    "imageW": 1600,
+    "imageH": 1068,
+    "priceCurrency": "KRW",
+    "era": "classic",
+    "imageCredit": {
+      "author": "HONDA RC30",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HondaVFR750R.jpg"
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-rc30.jpg",
+        "angle": "side",
+        "author": "HONDA RC30",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:HondaVFR750R.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-rc30-front34.jpg",
+        "angle": "front34",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR750R_%28RC30%29.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-rc30-front.jpg",
+        "angle": "front",
+        "author": "Dan Monsieurle",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR_RC30.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-rc30-rear34.jpg",
+        "angle": "rear34",
+        "author": "Rainmaker47",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Honda_VFR750R_RC30.JPG"
+      }
+    ],
+    "i18n": {
+      "en": {
+        "category": "Classic Superbike",
+        "summary": "A homologation racer built so privateers could fight the factory teams — 4,885 in all. Its gear-driven 748 cc V4, titanium con-rods and single-sided Pro-Arm swingarm reset what a production motorcycle could be.",
+        "highlights": [
+          "748 cc 90° V4 · 112 ps / 11,000 rpm",
+          "Gear-driven DOHC · titanium con-rods",
+          "Single-sided Pro-Arm · 180 kg dry",
+          "1987–1990 · 4,885 built · discontinued"
+        ],
+        "engine": "Liquid-cooled 90° V4 DOHC, gear-driven cams",
+        "power": "112 ps / 11,000 rpm",
+        "topSpeed": "246 km/h (road test)"
+      },
+      "ja": {
+        "category": "クラシック スーパーバイク",
+        "summary": "プライベーターがワークスと戦えるように作られたホモロゲーションレーサー。総生産4,885台。ギア駆動の748cc V4、チタンコンロッド、片持ちプロアームが量産車の基準を書き換えた。",
+        "highlights": [
+          "748cc 90°V4・112 ps / 11,000 rpm",
+          "ギア駆動DOHC・チタンコンロッド",
+          "片持ちプロアーム・乾燥180 kg",
+          "1987–1990・総生産4,885台・絶版"
+        ],
+        "engine": "水冷 90°V型4気筒 DOHC ギア駆動",
+        "power": "112 ps / 11,000 rpm",
+        "topSpeed": "246 km/h（ロードテスト）"
+      },
+      "zh": {
+        "category": "经典超级摩托车",
+        "summary": "为让私人车队能与厂队抗衡而生的认证赛车，全球共生产 4,885 台。齿轮驱动的 748 cc V4、钛合金连杆与单摇臂 Pro-Arm，重写了量产车的标准。",
+        "highlights": [
+          "748 cc 90° V4 · 112 ps / 11,000 rpm",
+          "齿轮驱动 DOHC · 钛合金连杆",
+          "单摇臂 Pro-Arm · 干重 180 kg",
+          "1987–1990 · 共 4,885 台 · 已停产"
+        ],
+        "engine": "液冷 90° V4 DOHC 齿轮驱动",
+        "power": "112 ps / 11,000 rpm",
+        "topSpeed": "246 km/h（道路测试）"
+      }
+    }
   }
 ]

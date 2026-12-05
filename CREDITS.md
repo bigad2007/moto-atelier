@@ -7,6 +7,7 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 
 | 모델 · Model | 파일 · File | 각도 | 촬영자 · Author | 라이선스 | 원본 · Source |
 | --- | --- | --- | --- | --- | --- |
+| BMW Motorrad M 1000 RR (2027) | `assets/bikes/bmw-m1000rr.jpg` | 전면 3/4 | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BMW_M_1000_RR_2027.jpg) |
 | BMW Motorrad R 1300 GS (2026) | `assets/bikes/bmw-r1300gs.jpg` | 전면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_BMW_R1300GS_Option_719_Tramuntana_%281%29.jpg) |
 | BMW Motorrad R 1300 GS (2026) | `assets/bikes/bmw-r1300gs-side.jpg` | 측면 | Alexander Migl | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABMW_R1300GS_IMG_6328.jpg) |
 | BMW Motorrad R 1300 GS (2026) | `assets/bikes/bmw-r1300gs-rear34.jpg` | 후면 3/4 | Wikisympathisant | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABMW_R1300_GS_Triple_Black_2026-08.jpg) |
@@ -41,6 +42,10 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Honda Gold Wing Tour DCT Airbag (2026) | `assets/bikes/honda-gold-wing-side.jpg` | 측면 | stevelyon | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABMW_K_1200_LT_-_14898605679.jpg) |
 | Honda Monkey 125 (2026) | `assets/bikes/honda-monkey.jpg` | 전면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2026_Honda_Monkey_125_ABS.jpg) |
 | Honda Monkey 125 (2026) | `assets/bikes/honda-monkey-front.jpg` | 전면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_Monkey_125_2026.jpg) |
+| Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30.jpg` | 측면 | HONDA RC30 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:HondaVFR750R.jpg) |
+| Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-front34.jpg` | 전면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR750R_%28RC30%29.jpg) |
+| Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-front.jpg` | 전면 | Dan Monsieurle | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR_RC30.jpg) |
+| Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-rear34.jpg` | 후면 3/4 | Rainmaker47 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR750R_RC30.JPG) |
 | Honda CBX 1000 (1978) | `assets/bikes/honda-cbx-1000-side.jpg` | 측면 | Rene Kientopp | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBX_%28CB1%29.jpeg) |
 | Honda CBX 1000 (1978) | `assets/bikes/honda-cbx-1000-front34.jpg` | 전면 3/4 | Stahlkocher | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBX.jpg) |
 | Honda CBX 1000 (1978) | `assets/bikes/honda-cbx-1000-engine.jpg` | 엔진 | Thomas Vogt from Paderborn, Deutschland | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBX_6_Cylinder_Engine_%2840451939045%29.jpg) |
@@ -56,6 +61,11 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Kawasaki Ninja H2 R (2026) | `assets/bikes/kawasaki-ninja-h2r-engine.jpg` | 엔진 | Rainmaker47 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Balanced_Supercharged_Engine_Concept.JPG) |
 | Kawasaki Ninja ZX-10R (2026) | `assets/bikes/kawasaki-ninja-zx10r.jpg` | 측면 | Heselnut | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg) |
 | Kawasaki Ninja ZX-10R (2026) | `assets/bikes/kawasaki-ninja-zx10r-detail.jpg` | 디테일 | Thesupermat | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AParis_-_Salon_de_la_moto_2011_-_Kawasaki_-_Ninja_ZX-10R_-_003.jpg) |
+| Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800.jpg` | 측면 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_W800_%281%29.jpg) |
+| Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800-front34.jpg` | 전면 3/4 | Wolfgang Lonien | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:7dcp5102476-kawasaki-w800.jpg) |
+| Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800-cockpit.jpg` | 계기반 | Centovalli | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:W800_instruments.jpg) |
+| Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800-engine.jpg` | 엔진 | Centovalli | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:W800_twin.jpg) |
+| Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800-detail.jpg` | 디테일 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_W800_%282%29.jpg) |
 | Kawasaki Z900RS (2026) | `assets/bikes/kawasaki-z900rs.jpg` | 측면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Z900RS_2026.jpg) |
 | Kawasaki Z900RS (2026) | `assets/bikes/kawasaki-z900rs-front34.jpg` | 전면 3/4 | RuinDig/Yuki Uchida | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AJapan-Mobility-Show-2025-RuinDig_2727.jpg) |
 | Kawasaki Z900RS (2026) | `assets/bikes/kawasaki-z900rs-cockpit.jpg` | 계기반 | Jeromepithon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ATdbz900rs2024.jpg) |
