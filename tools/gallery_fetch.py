@@ -5,7 +5,7 @@ Usage:
   python3 tools/gallery_fetch.py probe <search term> [--limit 24]
   python3 tools/gallery_fetch.py sheet <id> "<search term>" [n]
 """
-import json, os, re, sys, urllib.parse, urllib.request, hashlib
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, hashlib
 
 API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
@@ -24,6 +24,24 @@ def safe_id(value):
     return value
 
 
+def http_get(url, tries=3):
+    """GET a Commons API url as a browser would, backing off if rate limited."""
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA["User-Agent"],
+        "Accept": "application/json",
+        "Accept-Language": "en-US,en;q=0.9",
+    })
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return resp.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == tries - 1:
+                raise
+            time.sleep(10 * (attempt + 1))
+    return ""
+
+
 def api(params):
     params = dict(params)
     params.setdefault("format", "json")
@@ -34,12 +52,10 @@ def api(params):
     key = os.path.join(CACHE, hashlib.sha256(url.encode()).hexdigest() + ".json")
     if os.path.exists(key):
         return json.load(open(key))
-    import subprocess
-    r = subprocess.run(["curl", "-s", "--max-time", "60", "-A", UA["User-Agent"], url],
-                       capture_output=True, text=True)
-    if not r.stdout:
+    body = http_get(url)
+    if not body:
         raise RuntimeError("empty api response")
-    data = json.loads(r.stdout)
+    data = json.loads(body)
     json.dump(data, open(key, "w"))
     return data
 
