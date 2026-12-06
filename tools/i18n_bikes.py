@@ -51,6 +51,9 @@ ENG = {
     "수랭 V형 4기통 DOHC":                      ("Liquid-cooled V4 DOHC", "水冷 V型4気筒 DOHC", "液冷 V型四缸 DOHC"),
     "수랭 V형 4기통 V4 그란투리스모":            ("Liquid-cooled V4 Granturismo", "水冷 V型4気筒 V4グラントゥーリズモ", "液冷 V型四缸 V4 Granturismo"),
     "수랭 V형 2기통 레볼루션 맥스 1250T":        ("Liquid-cooled V-twin Revolution Max 1250T", "水冷 V型2気筒 レボリューション・マックス1250T", "液冷 V型双缸 Revolution Max 1250T"),
+    "수랭 직렬 6기통 DOHC 24밸브":               ("Liquid-cooled inline-six DOHC 24-valve", "水冷 直列6気筒 DOHC 24バルブ", "液冷 直列六缸 DOHC 24气门"),
+    "공랭·유냉 단기통 SOHC J시리즈":              ("Air-oil cooled single SOHC, J series", "空冷・油冷 単気筒 SOHC Jシリーズ", "风冷·油冷 单缸 SOHC J 系列"),
+    "수랭 병렬 2기통 DOHC 270° 크랭크 CP2":       ("Liquid-cooled parallel-twin DOHC CP2, 270° crank", "水冷 並列2気筒 DOHC CP2 270°クランク", "液冷 并列双缸 DOHC CP2 270° 曲轴"),
     "공랭 직렬 6기통 DOHC 24밸브":              ("Air-cooled inline-six DOHC 24-valve", "空冷 直列6気筒 DOHC 24バルブ", "风冷 直列六缸 DOHC 24气门"),
 }
 

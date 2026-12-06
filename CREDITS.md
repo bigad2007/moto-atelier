@@ -110,4 +110,19 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Yamaha VMAX 1200 (1985) | `assets/bikes/yamaha-vmax.jpg` | 전면 3/4 | Okonomiyaki-kimichan | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:YAMAHA_VMax.jpg) |
 | Yamaha VMAX 1200 (1985) | `assets/bikes/yamaha-vmax-front.jpg` | 전면 | loic33000 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_Vmax_1200_2.jpg) |
 
+| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-front34.jpg` | 전면 3/4 | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Streetfighter_V4S.jpg) |
+| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-engine.jpg` | 엔진 | Bengt Nyman from Vaxholm, Sweden | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ANZ7_2601_%2851359481531%29.jpg) |
+| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-front.jpg` | 전면 | 802xr | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Streetfighter_V4_SP_2027.jpg) |
+| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-front34.jpg` | 전면 3/4 | AVMOTO | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_MT-07_2025_EICMA_2024.jpg) |
+| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-rear34.jpg` | 후면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2025_Yamaha_MT-07_Y-AMT.jpg) |
+| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-side.jpg` | 측면 | AVMOTO | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_MT-07_2025.jpg) |
+| Royal Enfield Classic 350 (2026) | `assets/bikes/royal-enfield-classic-350-side.jpg` | 측면 | Billyinthedarbies | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2022Classic350.jpg) |
+| Royal Enfield Classic 350 (2026) | `assets/bikes/royal-enfield-classic-350-action.jpg` | 주행 | Javier Perez Montes | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Classic_350_-_Gran_Via_-_Madrid_01.jpg) |
+| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-side.jpg` | 측면 | Rikita | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_%28KZ1300_US%29.jpg) |
+| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-action.jpg` | 주행 | Tim Parkinson | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_mod.jpg) |
+| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-engine.jpg` | 엔진 | ja:user:名乗る程の者ではない | Public domain | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_009.jpg) |
+| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-front34.jpg` | 전면 3/4 | yuichirock from Singapore | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ACB1100R_-_Flickr_-_yuichirock.jpg) |
+| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-rear34.jpg` | 후면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CB_1100R_%281%29.jpg) |
+| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-front.jpg` | 전면 | Rainmaker47 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CB1100R_in_the_Honda_Collection_Hall.JPG) |
+
 라이선스 전문은 각 원본 파일 페이지에서 확인할 수 있습니다. · Full licence texts are on each source page.

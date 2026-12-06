@@ -2,7 +2,7 @@
 
 **English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [中文](README.zh.md)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=Luxury%20motorcycle%20archive%20%C2%B7%209%20maisons%20%C2%B7%2039%20machines&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=Luxury%20motorcycle%20archive%20%C2%B7%209%20maisons%20%C2%B7%2044%20machines&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
 
 # MOTO ATELIER
 
@@ -19,7 +19,7 @@
 
 ---
 
-A static archive of **9 maisons and 39 motorcycles**, from the 1969 Honda CB750 Four to the 2027 Suzuki GSX-R1000R, arranged like a dark luxury showroom. There is no build step: HTML, CSS, JavaScript and one JSON file, served directly from GitHub Pages.
+A static archive of **9 maisons and 44 motorcycles**, from the 1969 Honda CB750 Four to the 2027 Suzuki GSX-R1000R, arranged like a dark luxury showroom. There is no build step: HTML, CSS, JavaScript and one JSON file, served directly from GitHub Pages.
 
 **Live site — <https://bigad2007.github.io/moto-atelier/>**
 
@@ -28,9 +28,9 @@ A static archive of **9 maisons and 39 motorcycles**, from the 1969 Honda CB750 
 | | |
 | --- | --- |
 | Maisons (9) | Kawasaki · Honda · Yamaha · Ducati · BMW Motorrad · Suzuki · Triumph · Royal Enfield · Harley-Davidson |
-| Machines | 39 (including the 2020 Yamaha YZF-R6) |
-| Eras | Classic ≤1999 (9) · Modern 2000–2020 (4) · Latest 2021+ (26) |
-| Photographs | 102 openly licensed images from Wikimedia Commons (`assets/bikes/`) |
+| Machines | 44 (including the 2020 Yamaha YZF-R6) |
+| Eras | Classic ≤1999 (11) · Modern 2000–2020 (4) · Latest 2021+ (29) |
+| Photographs | 116 openly licensed images from Wikimedia Commons (`assets/bikes/`) |
 | Languages | 한국어 · English · 日本語 · 中文 — interface, model summaries, highlights and spec labels |
 | Details | Displacement, power, torque, top speed, dry weight, engine type, year, category, official price, four highlights |
 
@@ -52,7 +52,7 @@ The whole collection is in `data/bikes.json`; the photos and their credits are i
 - **Multi-angle galleries** — each model gathers the angles that actually exist for it: side, front, front 3/4, rear 3/4, cockpit, engine, detail, action. The detail view moves through them with arrows, thumbnails, swipe or the keyboard, and names the current angle.
 - **LATEST ARRIVALS spotlight** — the newest model years sit on a rail at the top.
 - **Browse by maison** — nine house tiles filter the collection to that maison.
-- **Era filter, sorting and search** — classic / modern / latest tabs; sort by year, price or maison; one search field across model names, categories and summaries in all four languages.
+- **Era and displacement filters, sorting and search** — classic / modern / latest tabs plus four displacement bands (up to 400 · 401–750 · 751–1,000 · 1,001 cc +); sort by year, price or maison; one search field across model names, categories and summaries in all four languages.
 - **Specification comparison** — up to three machines are picked from the cards or the detail sheet, then read side by side in one table (displacement, power, torque, top speed, weight, year, category, price). The selection survives a reload and follows the language switch.
 - **Saved machines** — a heart on every card and in the detail view keeps a machine in `localStorage`; the *Saved* toggle in the toolbar narrows the collection to those machines and shows how many are kept.
 - **Detail modal** — gallery, full specifications, domestic official price, a link to the maker's page, and the photographer and licence for every photo.
@@ -68,8 +68,8 @@ flowchart TD
         CSS["assets/css/style.css<br/>dark theme: black #09090B · gold #D4AF37"]
         APP["assets/js/app.js<br/>boot · language · rendering · filters · gallery"]
         DICT["assets/js/i18n.js<br/>interface dictionary: ko · en · ja · zh"]
-        JSON["data/bikes.json<br/>39 machines · specs · gallery · translations"]
-        IMG["assets/bikes/*.jpg<br/>102 photographs"]
+        JSON["data/bikes.json<br/>44 machines · specs · gallery · translations"]
+        IMG["assets/bikes/*.jpg<br/>116 photographs"]
     end
 
     HTML --> CSS
@@ -122,12 +122,12 @@ Adding a machine means adding one object. That object alone produces its card, i
 ```text
 moto-atelier/
 ├── index.html              # single page (hero · spotlight · maisons · collection · detail modal)
-├── CREDITS.md              # photographer · licence · source link for all 102 photos
+├── CREDITS.md              # photographer · licence · source link for all 116 photos
 ├── assets/
 │   ├── css/style.css       # dark luxury theme (black #09090B · gold #D4AF37)
 │   ├── js/i18n.js          # interface dictionary for the four languages
 │   ├── js/app.js           # language detection · rendering · filters · search · gallery · modal
-│   └── bikes/*.jpg         # 102 motorcycle photos (Wikimedia Commons, CC)
+│   └── bikes/*.jpg         # 116 motorcycle photos (Wikimedia Commons, CC)
 ├── data/bikes.json         # every model — editing this file alone updates the site
 └── tools/                  # build-time helper scripts (not loaded by the site)
 ```

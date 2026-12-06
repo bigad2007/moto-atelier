@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#09090b">
 <title>MOTO ATELIER — 럭셔리 모터사이클 아카이브</title>
-<meta id="metaDesc" name="description" content="1969년의 클래식부터 2027년의 머신까지. 아홉 메종, 서른아홉 대의 모터사이클을 한 지붕 아래 모은 아카이브.">
+<meta id="metaDesc" name="description" content="1969년의 클래식부터 2027년의 머신까지. 아홉 메종, 마흔네 대의 모터사이클을 한 지붕 아래 모은 아카이브.">
 <meta property="og:title" id="ogTitle" content="MOTO ATELIER — 럭셔리 모터사이클 아카이브">
 <meta property="og:description" id="ogDesc" content="클래식 레전드부터 최신 머신까지, 두 바퀴의 예술을 한 곳에.">
 <meta property="og:type" content="website">
@@ -60,13 +60,13 @@
     <div class="hero-inner">
       <p class="eyebrow" data-i18n="hero.eyebrow">Est. 2026 · Seoul</p>
       <h1 class="hero-title" data-i18n-html="hero.title">두 바퀴의<br><em>예술</em>을 한 곳에</h1>
-      <p class="hero-copy" data-i18n-html="hero.copy">1969년의 클래식 레전드부터 2027년의 머신까지.<br>아홉 메종, 서른아홉 대를 같은 조명 아래 모았습니다.</p>
+      <p class="hero-copy" data-i18n-html="hero.copy">1969년의 클래식 레전드부터 2027년의 머신까지.<br>아홉 메종, 마흔네 대를 같은 조명 아래 모았습니다.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="#collection" data-i18n="hero.cta1">컬렉션 둘러보기</a>
         <a class="btn btn-ghost" href="#brands" data-i18n="hero.cta2">메종별 탐색</a>
       </div>
       <ul class="hero-stats">
-        <li><strong id="statModels">39</strong><span data-i18n="hero.stat1">Machines</span></li>
+        <li><strong id="statModels">44</strong><span data-i18n="hero.stat1">Machines</span></li>
         <li><strong id="statBrands">9</strong><span data-i18n="hero.stat2">Maisons</span></li>
         <li><strong>1969–27</strong><span data-i18n="hero.stat3">Era</span></li>
       </ul>
@@ -134,10 +134,19 @@
           </select>
         </label>
       </div>
+      <div class="cc-tabs" id="ccTabs" role="group" aria-label="배기량 필터" data-i18n-aria="cc.aria">
+        <span class="cc-label" data-i18n="cc.label">배기량</span>
+        <button class="cc-tab is-active" type="button" data-cc="all" aria-pressed="true"><span data-i18n="cc.all">전체</span></button>
+        <button class="cc-tab" type="button" data-cc="small" aria-pressed="false"><span data-i18n="cc.small">~400cc</span></button>
+        <button class="cc-tab" type="button" data-cc="mid" aria-pressed="false"><span data-i18n="cc.mid">401–750cc</span></button>
+        <button class="cc-tab" type="button" data-cc="litre" aria-pressed="false"><span data-i18n="cc.litre">751–1,000cc</span></button>
+        <button class="cc-tab" type="button" data-cc="open" aria-pressed="false"><span data-i18n="cc.open">1,001cc+</span></button>
+      </div>
     </div>
 
     <div class="active-filters" id="activeFilters" hidden>
       <button class="chip chip-active" id="activeBrandChip" hidden></button>
+      <button class="chip" id="activeCcChip" hidden></button>
       <button class="chip-reset" id="resetFilters" data-i18n="filters.reset">필터 초기화</button>
     </div>
 

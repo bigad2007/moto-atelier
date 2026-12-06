@@ -7,8 +7,9 @@
   const LANG_LABEL = { ko: "KO", en: "EN", ja: "JA", zh: "ZH" };
   const GEO_MAP = { KR: "ko", JP: "ja", CN: "zh", TW: "zh", HK: "zh", MO: "zh", SG: "zh" };
 
-  const state = { lang: "ko", brand: "all", era: "all", query: "", sort: "year-desc", compare: [], saved: [], savedOnly: false };
+  const state = { lang: "ko", brand: "all", era: "all", cc: "all", query: "", sort: "year-desc", compare: [], saved: [], savedOnly: false };
   const COMPARE_MAX = 3;
+  const CC_BANDS = { small: [0, 400], mid: [401, 750], litre: [751, 1000], open: [1001, Infinity] };
   let BIKES = [];
   let BRANDS = [];
   let manualLang = false;
@@ -241,6 +242,10 @@
     let list = BIKES.filter((b) => {
       if (state.brand !== "all" && b.brand !== state.brand) return false;
       if (state.era !== "all" && b.era !== state.era) return false;
+      if (state.cc !== "all") {
+        const band = CC_BANDS[state.cc];
+        if (!band || b.displacement < band[0] || b.displacement > band[1]) return false;
+      }
       if (state.savedOnly && !state.saved.includes(b.id)) return false;
       if (q && !haystack(b).includes(q)) return false;
       return true;
@@ -327,7 +332,12 @@
     } else {
       chip.hidden = true;
     }
-    $("#activeFilters").hidden = !(active || state.era !== "all" || state.query || state.savedOnly);
+    const ccChip = $("#activeCcChip");
+    if (ccChip) {
+      ccChip.hidden = state.cc === "all";
+      if (state.cc !== "all") ccChip.textContent = t("cc." + state.cc);
+    }
+    $("#activeFilters").hidden = !(active || state.cc !== "all" || state.era !== "all" || state.query || state.savedOnly);
     compareSync();
     savedSync();
   }
@@ -338,6 +348,11 @@
       const on = tab.dataset.era === state.era;
       tab.classList.toggle("is-active", on);
       tab.setAttribute("aria-selected", String(on));
+    });
+    $$(".cc-tab").forEach((tab) => {
+      const on = tab.dataset.cc === state.cc;
+      tab.classList.toggle("is-active", on);
+      tab.setAttribute("aria-pressed", String(on));
     });
   }
 
@@ -733,6 +748,13 @@
     $$(".era-tab").forEach((tab) =>
       tab.addEventListener("click", () => { state.era = tab.dataset.era; applyFilters(); })
     );
+    $$(".cc-tab").forEach((tab) =>
+      tab.addEventListener("click", () => { state.cc = tab.dataset.cc; applyFilters(); })
+    );
+    $("#activeCcChip").addEventListener("click", () => {
+      state.cc = "all";
+      applyFilters();
+    });
 
     $("#sortSelect").addEventListener("change", (e) => {
       state.sort = e.target.value;
@@ -747,6 +769,7 @@
     $("#resetFilters").addEventListener("click", () => {
       state.brand = "all";
       state.era = "all";
+      state.cc = "all";
       state.query = "";
       state.savedOnly = false;
       $("#searchInput").value = "";
