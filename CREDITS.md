@@ -26,12 +26,17 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Ducati Panigale V4 S (2026) | `assets/bikes/ducati-panigale-v4s.jpg` | 전면 3/4 | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V4_SP.jpg) |
 | Ducati Panigale V4 S (2026) | `assets/bikes/ducati-panigale-v4s-side.jpg` | 측면 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Superleggera_V4_-_container.jpg) |
 | Ducati Panigale V4 S (2026) | `assets/bikes/ducati-panigale-v4s-front.jpg` | 전면 | TaurusEmerald | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Panigale_V4_S_Corse.jpg) |
+| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-front34.jpg` | 전면 3/4 | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Streetfighter_V4S.jpg) |
+| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-engine.jpg` | 엔진 | Bengt Nyman from Vaxholm, Sweden | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ANZ7_2601_%2851359481531%29.jpg) |
+| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-front.jpg` | 전면 | 802xr | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Streetfighter_V4_SP_2027.jpg) |
 | Ducati 1199 Panigale S (2012) | `assets/bikes/ducati-1199-panigale.jpg` | 전면 3/4 | https://www.flickr.com/photos/klausnahr/ | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_1199_Panigale_S.jpg) |
 | Ducati 1199 Panigale S (2012) | `assets/bikes/ducati-1199-panigale-side.jpg` | 측면 | Decio "desmodex" | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_1199_Superleggera_%2810760373606%29.jpg) |
 | Ducati 1199 Panigale S (2012) | `assets/bikes/ducati-1199-panigale-rear34.jpg` | 후면 3/4 | Decio "desmodex" | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_1199_Superleggera_%2810760584383%29.jpg) |
 | Ducati 916 (1994) | `assets/bikes/ducati-916.jpg` | 전면 3/4 | Dan Monsieurle | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_916.jpg) |
 | Ducati 916 (1994) | `assets/bikes/ducati-916-cockpit.jpg` | 계기반 | ScuderiaAssindia | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati916SPS_Instrumente_ScuderiaAssindia.jpg) |
 | Ducati 916 (1994) | `assets/bikes/ducati-916-detail.jpg` | 디테일 | ScuderiaAssindia | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati916SPS_Schalldaempfer_ScuderiaAsndia.jpg) |
+| Harley-Davidson Fat Boy (2026) | `assets/bikes/harley-fat-boy-side.jpg` | 측면 | Terragio67 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHarley_Davidson_FAT_BOY_114.jpg) |
+| Harley-Davidson Fat Boy (2026) | `assets/bikes/harley-fat-boy-rear34.jpg` | 후면 3/4 | Nitot | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHarley_Davidson_Fat_Boy_2018_FLFBS.jpg) |
 | Harley-Davidson Sportster S (2026) | `assets/bikes/harley-sportster-s-side.jpg` | 측면 | Bengt Nyman from Vaxholm, Sweden | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ANZ7_0026_%2852366690383%29.jpg) |
 | Harley-Davidson Sportster S (2026) | `assets/bikes/harley-sportster-s-detail.jpg` | 디테일 | Tris T7 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHarley-Davidson_in_The_43rd_Bangkok_International_Motor_Show_by_TrisT_34.jpg) |
 | Honda CB1000 Hornet SP (2026) | `assets/bikes/honda-cb1000-hornet.jpg` | 전면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2025_Honda_CB1000_Hornet_SP.jpg) |
@@ -46,6 +51,9 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-front34.jpg` | 전면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR750R_%28RC30%29.jpg) |
 | Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-front.jpg` | 전면 | Dan Monsieurle | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR_RC30.jpg) |
 | Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-rear34.jpg` | 후면 3/4 | Rainmaker47 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR750R_RC30.JPG) |
+| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-front34.jpg` | 전면 3/4 | yuichirock from Singapore | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ACB1100R_-_Flickr_-_yuichirock.jpg) |
+| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-rear34.jpg` | 후면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CB_1100R_%281%29.jpg) |
+| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-front.jpg` | 전면 | Rainmaker47 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CB1100R_in_the_Honda_Collection_Hall.JPG) |
 | Honda CBX 1000 (1978) | `assets/bikes/honda-cbx-1000-side.jpg` | 측면 | Rene Kientopp | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBX_%28CB1%29.jpeg) |
 | Honda CBX 1000 (1978) | `assets/bikes/honda-cbx-1000-front34.jpg` | 전면 3/4 | Stahlkocher | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBX.jpg) |
 | Honda CBX 1000 (1978) | `assets/bikes/honda-cbx-1000-engine.jpg` | 엔진 | Thomas Vogt from Paderborn, Deutschland | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBX_6_Cylinder_Engine_%2840451939045%29.jpg) |
@@ -75,13 +83,24 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Kawasaki GPZ900R Ninja (1984) | `assets/bikes/kawasaki-gpz900r.jpg` | 전면 3/4 | Tokumeigakarinoaoshima | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg) |
 | Kawasaki GPZ900R Ninja (1984) | `assets/bikes/kawasaki-gpz900r-side.jpg` | 측면 | Tokumeigakarinoaoshima | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick_%282%29.jpg) |
 | Kawasaki GPZ900R Ninja (1984) | `assets/bikes/kawasaki-gpz900r-rear34.jpg` | 후면 3/4 | Tokumeigakarinoaoshima | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick.jpg) |
+| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-side.jpg` | 측면 | Rikita | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_%28KZ1300_US%29.jpg) |
+| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-action.jpg` | 주행 | Tim Parkinson | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_mod.jpg) |
+| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-engine.jpg` | 엔진 | ja:user:名乗る程の者ではない | Public domain | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_009.jpg) |
 | Kawasaki Z1 900 (1972) | `assets/bikes/kawasaki-z1-900-side.jpg` | 측면 | Tokumeigakarinoaoshima | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_900_Super_Four_mid-year_1972.jpg) |
 | Kawasaki Z1 900 (1972) | `assets/bikes/kawasaki-z1-900-front34.jpg` | 전면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_900_Z1%2C_pic3.jpg) |
+| Moto Guzzi 850 Le Mans (1976) | `assets/bikes/moto-guzzi-850-le-mans-front34.jpg` | 전면 3/4 | AlfvanBeem | CC0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABlue_Moto_Guzzi_850_Le_Mans_pic2.JPG) |
+| Moto Guzzi 850 Le Mans (1976) | `assets/bikes/moto-guzzi-850-le-mans-side.jpg` | 측면 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMoto_Guzzi_850_Le_Mans%2C_left_view.jpg) |
+| Moto Guzzi 850 Le Mans (1976) | `assets/bikes/moto-guzzi-850-le-mans-rear34.jpg` | 후면 3/4 | Guzzista76 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMoto_Guzzi_850_Le_Mans_-_Museo_Guzzi.jpg) |
 | Royal Enfield Bear 650 (2026) | `assets/bikes/royal-enfield-bear-650-front34.jpg` | 전면 3/4 | XDVRACE | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Bear_650_2026.jpg) |
 | Royal Enfield Bear 650 (2026) | `assets/bikes/royal-enfield-bear-650-side.jpg` | 측면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Bear_650.jpg) |
+| Royal Enfield Classic 350 (2026) | `assets/bikes/royal-enfield-classic-350-side.jpg` | 측면 | Billyinthedarbies | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2022Classic350.jpg) |
+| Royal Enfield Classic 350 (2026) | `assets/bikes/royal-enfield-classic-350-action.jpg` | 주행 | Javier Perez Montes | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Classic_350_-_Gran_Via_-_Madrid_01.jpg) |
 | Royal Enfield Continental GT 650 (2026) | `assets/bikes/royal-enfield-gt650.jpg` | 전면 3/4 | Kiranpawar3210 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Royal_Enfield_Continental_GT_650.jpg) |
 | Royal Enfield Himalayan 450 (2026) | `assets/bikes/royal-enfield-himalayan.jpg` | 전면 3/4 | Rouv1505 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Royal-Enfield-Himalayan-450.jpg) |
 | Royal Enfield Himalayan 450 (2026) | `assets/bikes/royal-enfield-himalayan-side.jpg` | 측면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Himalayan_450_Mana_Black.jpg) |
+| Royal Enfield Shotgun 650 (2026) | `assets/bikes/royal-enfield-shotgun-650-side.jpg` | 측면 | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Shotgun_650.jpg) |
+| Royal Enfield Shotgun 650 (2026) | `assets/bikes/royal-enfield-shotgun-650-rear34.jpg` | 후면 3/4 | axxter99 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_enfield_650_shotgun_Twin%2C_Cape_Town.jpg) |
+| Royal Enfield Shotgun 650 (2026) | `assets/bikes/royal-enfield-shotgun-650-action.jpg` | 주행 | Retired electrician | CC0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMoscow%2C_Royal_Enfield_650_Shotgun%2C_Mar_2026_01.jpg) |
 | Suzuki GSX-R1000R (2027) | `assets/bikes/suzuki-gsxr1000r.jpg` | 측면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1000R_40th.jpg) |
 | Suzuki GSX-R1000R (2027) | `assets/bikes/suzuki-gsxr1000r-front34.jpg` | 전면 3/4 | Matti Blume | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AParis_Motor_Show_2018%2C_Paris_%281Y7A1508%29.jpg) |
 | Suzuki GSX-R1000R (2027) | `assets/bikes/suzuki-gsxr1000r-front.jpg` | 전면 | GeneralLinda | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AGSX_R1000R.jpg) |
@@ -94,6 +113,9 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Triumph Bonneville T120 (2026) | `assets/bikes/triumph-bonneville-t120.jpg` | 측면 | AmenMoto | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2017_Bonneville_T120_CSNDCC1.jpg) |
 | Triumph Bonneville T120 (2026) | `assets/bikes/triumph-bonneville-t120-front34.jpg` | 전면 3/4 | Vauxford | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2021_Triumph_Bonneville_T120.jpg) |
 | Triumph Speed Triple 1200 RS (2026) | `assets/bikes/triumph-speed-triple.jpg` | 측면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_1200_RX.jpg) |
+| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-front34.jpg` | 전면 3/4 | AVMOTO | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_MT-07_2025_EICMA_2024.jpg) |
+| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-rear34.jpg` | 후면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2025_Yamaha_MT-07_Y-AMT.jpg) |
+| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-side.jpg` | 측면 | AVMOTO | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_MT-07_2025.jpg) |
 | Yamaha MT-09 SP (2026) | `assets/bikes/yamaha-mt-09.jpg` | 전면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Yamaha_MT-09_Y-AMT.jpg) |
 | Yamaha MT-09 SP (2026) | `assets/bikes/yamaha-mt-09-side.jpg` | 측면 | Nicholas Gemini | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMotodays_2024_12.jpg) |
 | Yamaha XSR900 (2026) | `assets/bikes/yamaha-xsr900.jpg` | 전면 3/4 | AlbertoSossella | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Yamaha_XSR_900_2018.jpg) |
@@ -109,20 +131,5 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Yamaha YZF-R1 (2015) | `assets/bikes/yamaha-yzf-r1-2015-front.jpg` | 전면 | Matt Harasymczuk | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ASuperbike_Motorcycle_%2833322144843%29.jpg) |
 | Yamaha VMAX 1200 (1985) | `assets/bikes/yamaha-vmax.jpg` | 전면 3/4 | Okonomiyaki-kimichan | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:YAMAHA_VMax.jpg) |
 | Yamaha VMAX 1200 (1985) | `assets/bikes/yamaha-vmax-front.jpg` | 전면 | loic33000 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_Vmax_1200_2.jpg) |
-
-| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-front34.jpg` | 전면 3/4 | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Streetfighter_V4S.jpg) |
-| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-engine.jpg` | 엔진 | Bengt Nyman from Vaxholm, Sweden | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ANZ7_2601_%2851359481531%29.jpg) |
-| Ducati Streetfighter V4 S (2026) | `assets/bikes/ducati-streetfighter-v4s-front.jpg` | 전면 | 802xr | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_Streetfighter_V4_SP_2027.jpg) |
-| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-front34.jpg` | 전면 3/4 | AVMOTO | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_MT-07_2025_EICMA_2024.jpg) |
-| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-rear34.jpg` | 후면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2025_Yamaha_MT-07_Y-AMT.jpg) |
-| Yamaha MT-07 Y-AMT (2026) | `assets/bikes/yamaha-mt-07-side.jpg` | 측면 | AVMOTO | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_MT-07_2025.jpg) |
-| Royal Enfield Classic 350 (2026) | `assets/bikes/royal-enfield-classic-350-side.jpg` | 측면 | Billyinthedarbies | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2022Classic350.jpg) |
-| Royal Enfield Classic 350 (2026) | `assets/bikes/royal-enfield-classic-350-action.jpg` | 주행 | Javier Perez Montes | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARoyal_Enfield_Classic_350_-_Gran_Via_-_Madrid_01.jpg) |
-| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-side.jpg` | 측면 | Rikita | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_%28KZ1300_US%29.jpg) |
-| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-action.jpg` | 주행 | Tim Parkinson | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_mod.jpg) |
-| Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-engine.jpg` | 엔진 | ja:user:名乗る程の者ではない | Public domain | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_009.jpg) |
-| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-front34.jpg` | 전면 3/4 | yuichirock from Singapore | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ACB1100R_-_Flickr_-_yuichirock.jpg) |
-| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-rear34.jpg` | 후면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CB_1100R_%281%29.jpg) |
-| Honda CB1100R (1981) | `assets/bikes/honda-cb1100r-front.jpg` | 전면 | Rainmaker47 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CB1100R_in_the_Honda_Collection_Hall.JPG) |
 
 라이선스 전문은 각 원본 파일 페이지에서 확인할 수 있습니다. · Full licence texts are on each source page.

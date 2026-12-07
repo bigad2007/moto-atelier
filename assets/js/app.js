@@ -62,6 +62,8 @@
     if (closeBtn) closeBtn.setAttribute("aria-label", t("modal.close"));
     $("#galleryPrev").setAttribute("aria-label", t("modal.prev"));
     $("#galleryNext").setAttribute("aria-label", t("modal.next"));
+    const shareBtn = $("#modalShare");
+    if (shareBtn) shareBtn.setAttribute("aria-label", t("modal.shareAria"));
   }
 
   function setLang(lang, { manual = false } = {}) {
@@ -647,6 +649,7 @@
     lastFocus = document.activeElement;
     currentBike = b;
     gIndex = 0;
+    resetShareButton();
     paintModal(b);
     const modal = $("#bikeModal");
     modal.hidden = false;
@@ -666,6 +669,35 @@
     document.body.classList.remove("no-scroll");
     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
     if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus({ preventScroll: true });
+  }
+
+  /* ---------- share ---------- */
+  let shareTimer = 0;
+
+  function resetShareButton() {
+    const btn = $("#modalShare");
+    if (!btn) return;
+    clearTimeout(shareTimer);
+    btn.textContent = t("modal.copyLink");
+    btn.classList.remove("is-done", "is-url");
+  }
+
+  async function copyShareLink() {
+    const b = currentBike;
+    const btn = $("#modalShare");
+    if (!b || !btn) return;
+    const url = `${location.origin}${location.pathname}#bike=${b.id}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      btn.textContent = t("modal.linkCopied");
+      btn.classList.add("is-done");
+    } catch (err) {
+      btn.textContent = `${t("modal.linkManual")} — ${url}`;
+      btn.classList.remove("is-done");
+      btn.classList.add("is-url");
+    }
+    clearTimeout(shareTimer);
+    shareTimer = setTimeout(resetShareButton, 4600);
   }
 
   function bindGallery() {
@@ -799,6 +831,8 @@
     $$("[data-compare-close]").forEach((el) => el.addEventListener("click", closeCompare));
     const modalCompareBtn = $("#modalCompare");
     if (modalCompareBtn) modalCompareBtn.addEventListener("click", () => { if (currentBike) toggleCompare(currentBike.id); });
+    const modalShare = $("#modalShare");
+    if (modalShare) modalShare.addEventListener("click", copyShareLink);
 
     document.addEventListener("keydown", (e) => {
       const cmp = $("#compareModal");

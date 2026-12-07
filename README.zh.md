@@ -2,7 +2,7 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **中文**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=%E8%B1%AA%E5%8D%8E%E6%91%A9%E6%89%98%E8%BD%A6%E6%A1%A3%E6%A1%88%20%C2%B7%209%20%E4%B8%AA%E5%93%81%E7%89%8C%20%C2%B7%2044%20%E5%8F%B0&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=%E8%B1%AA%E5%8D%8E%E6%91%A9%E6%89%98%E8%BD%A6%E6%A1%A3%E6%A1%88%20%C2%B7%2010%20%E4%B8%AA%E5%93%81%E7%89%8C%20%C2%B7%2047%20%E5%8F%B0&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
 
 # MOTO ATELIER
 
@@ -19,7 +19,7 @@
 
 ---
 
-这是一个静态档案：在暗色奢华展厅的灯光下陈列 **9 个品牌、44 台**摩托车，从 1969 年的 Honda CB750 Four 一直到 2027 年的 Suzuki GSX-R1000R。没有构建步骤，只用 HTML/CSS/JavaScript 和一个 JSON 文件，直接由 GitHub Pages 提供服务。
+这是一个静态档案：在暗色奢华展厅的灯光下陈列 **10 个品牌、47 台**摩托车，从 1969 年的 Honda CB750 Four 一直到 2027 年的 Suzuki GSX-R1000R。没有构建步骤，只用 HTML/CSS/JavaScript 和一个 JSON 文件，直接由 GitHub Pages 提供服务。
 
 **在线站点 — <https://bigad2007.github.io/moto-atelier/>**
 
@@ -27,10 +27,10 @@
 
 | | |
 | --- | --- |
-| 品牌 (9) | Kawasaki · Honda · Yamaha · Ducati · BMW Motorrad · Suzuki · Triumph · Royal Enfield · Harley-Davidson |
-| 数量 | 44 台（含 2020 Yamaha YZF-R6） |
-| 年代 | 经典 ~1999 (11) · 现代 2000–2020 (4) · 最新 2021+ (29) |
-| 照片 | 来自 Wikimedia Commons 的 CC / 公有领域图片 **116 张**（`assets/bikes/`） |
+| 品牌 (10) | Kawasaki · Honda · Yamaha · Ducati · BMW Motorrad · Suzuki · Triumph · Royal Enfield · Harley-Davidson · Moto Guzzi |
+| 数量 | 47 台（含 2020 Yamaha YZF-R6） |
+| 年代 | 经典 ~1999 (12) · 现代 2000–2020 (4) · 最新 2021+ (31) |
+| 照片 | 来自 Wikimedia Commons 的 CC / 公有领域图片 **124 张**（`assets/bikes/`） |
 | 语言 | 한국어 · English · 日本語 · 中文 —— 界面、车型介绍、亮点、参数名称 |
 | 详情 | 排量、最大功率、最大扭矩、极速、干重、发动机形式、年份、类别、官方售价、四条亮点 |
 
@@ -51,12 +51,12 @@
 - **自动识别语言** — 有保存的选择（`localStorage`）时优先使用；没有则根据访问 IP 的国家（`ipapi.co`，失败时用 `ipwho.is`，2.6 秒超时）决定，两者都无响应时遵循 `navigator.language`。页头的选择器可随时切换，选择会被记住。
 - **多角度图库** — 每款车只收录实际拥有的角度（侧面、正面、前 3/4、后 3/4、仪表、发动机、细节、行驶）。详情页可用左右按钮、缩略图、滑动和键盘方向键切换，并显示当前角度名称。
 - **LATEST ARRIVALS 聚焦** — 把年份最新的车型放在顶部轨道。
-- **按品牌浏览** — 点击 9 个品牌图块，即可筛选出该品牌的收藏。
+- **按品牌浏览** — 点击 10 个品牌图块，即可筛选出该品牌的收藏。
 - **年代与排气量筛选、排序、搜索** — 经典/现代/最新标签页，另加四段排气量（400 cc 以下 · 401–750 · 751–1,000 · 1,001 cc 以上），按年份、价格或品牌排序，一个搜索框覆盖四种语言的车型名、类别和介绍。
 - **参数对比** — 在卡片或详情页中选择最多 3 款车，把排量、最大功率、扭矩、极速、重量、年款、类别与价格放在一张表里并排查看。选择在刷新后保留，切换语言时随之切换。
 - **收藏的车型** — 卡片与详情页上的爱心会把心仪的车型存进 `localStorage`，工具栏的*已收藏*开关可以将典藏收窄到这些车型，并显示已收藏的数量。
 - **详情弹窗** — 图库、完整参数、国内官方售价、厂商官方链接，以及每张照片的摄影师与许可。
-- **深链接** — `#bike=kawasaki-ninja-h2r` 可直接打开该车型详情。
+- **深链接与复制链接** — `#bike=kawasaki-ninja-h2r` 可直接打开该车型详情；详情页下方的“复制这台车的链接”按钮会把该地址放进剪贴板，发通知或消息时能直接把一台车贴过去。
 - **响应式与无障碍** — 375–430px 手机（适配 iOS Safari 安全区）、平板、桌面布局。手机上详情页以全屏面板打开，图片与正文不重叠。支持键盘操作（Enter/Space 打开、Esc 关闭、←/→ 切换照片）和 `prefers-reduced-motion`。
 
 ## 整体结构
@@ -68,8 +68,8 @@ flowchart TD
         CSS["assets/css/style.css<br/>暗色主题: 黑 #09090B · 金 #D4AF37"]
         APP["assets/js/app.js<br/>启动 · 语言 · 渲染 · 筛选 · 图库"]
         DICT["assets/js/i18n.js<br/>界面词典: ko · en · ja · zh"]
-        JSON["data/bikes.json<br/>44 台 · 参数 · 图库 · 翻译"]
-        IMG["assets/bikes/*.jpg<br/>116 张照片"]
+        JSON["data/bikes.json<br/>47 台 · 参数 · 图库 · 翻译"]
+        IMG["assets/bikes/*.jpg<br/>124 张照片"]
     end
 
     HTML --> CSS
@@ -122,12 +122,12 @@ flowchart LR
 ```text
 moto-atelier/
 ├── index.html              # 单页 (首屏 · 聚焦 · 品牌 · 收藏 · 详情弹窗)
-├── CREDITS.md              # 116 张照片的摄影师 · 许可 · 原始链接
+├── CREDITS.md              # 124 张照片的摄影师 · 许可 · 原始链接
 ├── assets/
 │   ├── css/style.css       # 暗色奢华主题 (黑 #09090B · 金 #D4AF37)
 │   ├── js/i18n.js          # 四种语言的界面词典
 │   ├── js/app.js           # 语言识别 · 渲染 · 筛选 · 搜索 · 图库 · 弹窗
-│   └── bikes/*.jpg         # 116 张摩托车照片 (Wikimedia Commons, CC)
+│   └── bikes/*.jpg         # 124 张摩托车照片 (Wikimedia Commons, CC)
 ├── data/bikes.json         # 全部车型数据 (只改这一个文件，站点就会更新)
 └── tools/                  # 制作阶段的脚本 (不影响站点运行)
 ```
