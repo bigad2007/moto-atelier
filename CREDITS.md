@@ -35,6 +35,9 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Ducati 916 (1994) | `assets/bikes/ducati-916.jpg` | 전면 3/4 | Dan Monsieurle | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ducati_916.jpg) |
 | Ducati 916 (1994) | `assets/bikes/ducati-916-cockpit.jpg` | 계기반 | ScuderiaAssindia | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati916SPS_Instrumente_ScuderiaAssindia.jpg) |
 | Ducati 916 (1994) | `assets/bikes/ducati-916-detail.jpg` | 디테일 | ScuderiaAssindia | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati916SPS_Schalldaempfer_ScuderiaAsndia.jpg) |
+| Ducati 750 Super Sport Desmo (1973) | `assets/bikes/ducati-750-ss.jpg` | 전면 3/4 | Vauxford | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A1974_Ducati_750_Super_Sport_%E2%80%98Green_Frame%E2%80%99.jpg) |
+| Ducati 750 Super Sport Desmo (1973) | `assets/bikes/ducati-750-ss-side.jpg` | 측면 | Matti Blume | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ADucati_750_Super_Sport%2C_Berlin_%281X7A3952%29.jpg) |
+| Ducati 750 Super Sport Desmo (1973) | `assets/bikes/ducati-750-ss-front.jpg` | 전면 | Calreyn88 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A1975_Ducati_750_Super_Sport_Desmo.jpg) |
 | Harley-Davidson Fat Boy (2026) | `assets/bikes/harley-fat-boy-side.jpg` | 측면 | Terragio67 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHarley_Davidson_FAT_BOY_114.jpg) |
 | Harley-Davidson Fat Boy (2026) | `assets/bikes/harley-fat-boy-rear34.jpg` | 후면 3/4 | Nitot | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHarley_Davidson_Fat_Boy_2018_FLFBS.jpg) |
 | Harley-Davidson Sportster S (2026) | `assets/bikes/harley-sportster-s-side.jpg` | 측면 | Bengt Nyman from Vaxholm, Sweden | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ANZ7_0026_%2852366690383%29.jpg) |
@@ -47,6 +50,9 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Honda Gold Wing Tour DCT Airbag (2026) | `assets/bikes/honda-gold-wing-side.jpg` | 측면 | stevelyon | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABMW_K_1200_LT_-_14898605679.jpg) |
 | Honda Monkey 125 (2026) | `assets/bikes/honda-monkey.jpg` | 전면 3/4 | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2026_Honda_Monkey_125_ABS.jpg) |
 | Honda Monkey 125 (2026) | `assets/bikes/honda-monkey-front.jpg` | 전면 | MotorideSA | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_Monkey_125_2026.jpg) |
+| Honda RVF750R (RC45) (1994) | `assets/bikes/honda-rc45.jpg` | 전면 3/4 | Calreyn88 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A1995_Honda_RVF750R_RC45.jpg) |
+| Honda RVF750R (RC45) (1994) | `assets/bikes/honda-rc45-rear34.jpg` | 후면 3/4 | Tkawaji | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ARC45.jpg) |
+| Honda RVF750R (RC45) (1994) | `assets/bikes/honda-rc45-action.jpg` | 주행 | Rikita | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_RVF_RC45_1998.jpg) |
 | Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30.jpg` | 측면 | HONDA RC30 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:HondaVFR750R.jpg) |
 | Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-front34.jpg` | 전면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR750R_%28RC30%29.jpg) |
 | Honda VFR750R RC30 (1987) | `assets/bikes/honda-rc30-front.jpg` | 전면 | Dan Monsieurle | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_VFR_RC30.jpg) |
@@ -69,6 +75,9 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Kawasaki Ninja H2 R (2026) | `assets/bikes/kawasaki-ninja-h2r-engine.jpg` | 엔진 | Rainmaker47 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Balanced_Supercharged_Engine_Concept.JPG) |
 | Kawasaki Ninja ZX-10R (2026) | `assets/bikes/kawasaki-ninja-zx10r.jpg` | 측면 | Heselnut | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-10_R_Modelljahr_2024.jpg) |
 | Kawasaki Ninja ZX-10R (2026) | `assets/bikes/kawasaki-ninja-zx10r-detail.jpg` | 디테일 | Thesupermat | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AParis_-_Salon_de_la_moto_2011_-_Kawasaki_-_Ninja_ZX-10R_-_003.jpg) |
+| Kawasaki Ninja ZX-4RR (2026) | `assets/bikes/kawasaki-zx-4rr.jpg` | 전면 3/4 | オーバードライブ83 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2024_Kawasaki_Ninja_ZX-4RR_400_%2820240612%29.jpg) |
+| Kawasaki Ninja ZX-4RR (2026) | `assets/bikes/kawasaki-zx-4rr-side.jpg` | 측면 | AVMOTO | CC0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_ZX-4RR_Performance_EICMA_2024.jpg) |
+| Kawasaki Ninja ZX-4RR (2026) | `assets/bikes/kawasaki-zx-4rr-front.jpg` | 전면 | 802xr | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Ninja_ZX-4RR_2027.jpg) |
 | Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800.jpg` | 측면 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kawasaki_W800_%281%29.jpg) |
 | Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800-front34.jpg` | 전면 3/4 | Wolfgang Lonien | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:7dcp5102476-kawasaki-w800.jpg) |
 | Kawasaki W800 (2026) | `assets/bikes/kawasaki-w800-cockpit.jpg` | 계기반 | Centovalli | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:W800_instruments.jpg) |
@@ -88,6 +97,7 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Kawasaki Z1300 (1979) | `assets/bikes/kawasaki-z1300-engine.jpg` | 엔진 | ja:user:名乗る程の者ではない | Public domain | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_Z1300_009.jpg) |
 | Kawasaki Z1 900 (1972) | `assets/bikes/kawasaki-z1-900-side.jpg` | 측면 | Tokumeigakarinoaoshima | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_900_Super_Four_mid-year_1972.jpg) |
 | Kawasaki Z1 900 (1972) | `assets/bikes/kawasaki-z1-900-front34.jpg` | 전면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_900_Z1%2C_pic3.jpg) |
+| MV Agusta F4 750 Serie Oro (1999) | `assets/bikes/mv-agusta-f4-750-serie-oro.jpg` | 측면 | Miami 077 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMV-F4-Oro-left.JPG) |
 | Moto Guzzi 850 Le Mans (1976) | `assets/bikes/moto-guzzi-850-le-mans-front34.jpg` | 전면 3/4 | AlfvanBeem | CC0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABlue_Moto_Guzzi_850_Le_Mans_pic2.JPG) |
 | Moto Guzzi 850 Le Mans (1976) | `assets/bikes/moto-guzzi-850-le-mans-side.jpg` | 측면 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMoto_Guzzi_850_Le_Mans%2C_left_view.jpg) |
 | Moto Guzzi 850 Le Mans (1976) | `assets/bikes/moto-guzzi-850-le-mans-rear34.jpg` | 후면 3/4 | Guzzista76 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AMoto_Guzzi_850_Le_Mans_-_Museo_Guzzi.jpg) |
@@ -131,5 +141,8 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Yamaha YZF-R1 (2015) | `assets/bikes/yamaha-yzf-r1-2015-front.jpg` | 전면 | Matt Harasymczuk | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ASuperbike_Motorcycle_%2833322144843%29.jpg) |
 | Yamaha VMAX 1200 (1985) | `assets/bikes/yamaha-vmax.jpg` | 전면 3/4 | Okonomiyaki-kimichan | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:YAMAHA_VMax.jpg) |
 | Yamaha VMAX 1200 (1985) | `assets/bikes/yamaha-vmax-front.jpg` | 전면 | loic33000 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_Vmax_1200_2.jpg) |
+| Yamaha RD500LC (1984) | `assets/bikes/yamaha-rd500lc.jpg` | 전면 3/4 | SG2012 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_RD500LC_%281985%29.jpg) |
+| Yamaha RD500LC (1984) | `assets/bikes/yamaha-rd500lc-side.jpg` | 측면 | Andie Nordgren | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_500_RDLC.jpg) |
+| Yamaha RD500LC (1984) | `assets/bikes/yamaha-rd500lc-cockpit.jpg` | 계기반 | Nimbus227 (talk) at en.wikipedia | Public domain | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_RD500LC_instruments.JPG) |
 
 라이선스 전문은 각 원본 파일 페이지에서 확인할 수 있습니다. · Full licence texts are on each source page.

@@ -253,6 +253,7 @@
       return true;
     });
     switch (state.sort) {
+      case "added": list.sort((a, b) => (b.addedAt || "").localeCompare(a.addedAt || "") || b.year - a.year); break;
       case "year-asc": list.sort((a, b) => a.year - b.year || a.model.localeCompare(b.model)); break;
       case "price-desc": list.sort((a, b) => (b.price ?? -1) - (a.price ?? -1)); break;
       case "price-asc": list.sort((a, b) => (a.price ?? Number.MAX_SAFE_INTEGER) - (b.price ?? Number.MAX_SAFE_INTEGER)); break;
