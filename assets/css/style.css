@@ -545,6 +545,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 .card-foot { margin-top: auto; padding-top: 14px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); }
 .card-price { font-size: 12.5px; letter-spacing: 0.02em; color: var(--ivory); }
 .card-price.is-classic { color: var(--muted-2); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+.card-price.is-tba { color: var(--gold-soft); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; }
 .card-open { font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); opacity: 0; transition: all 0.4s var(--ease); }
 .card:hover .card-open { opacity: 1; }
 .empty { text-align: center; color: var(--muted); padding: 56px 0; font-size: 14px; }
@@ -771,6 +772,16 @@ body.has-compare { padding-bottom: 96px; }
 .highlight-list { list-style: none; padding: 0; margin: 18px 0 20px; display: grid; gap: 8px; }
 .highlight-list li { position: relative; padding-left: 18px; font-size: 12.5px; color: #c4beb4; line-height: 1.7; }
 .highlight-list li::before { content: ""; position: absolute; left: 0; top: 9px; width: 9px; height: 1px; background: var(--gold); }
+.also { margin: 4px 0 22px; }
+.also-title { margin: 0 0 10px; font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted-2); }
+.also-rail { display: grid; gap: 8px; }
+.also-card { display: flex; align-items: center; gap: 12px; width: 100%; padding: 7px; text-align: left; background: rgba(255,255,255,0.03); border: 1px solid var(--line); color: inherit; cursor: pointer; transition: border-color 0.3s var(--ease), background 0.3s var(--ease); }
+.also-card:hover, .also-card:focus-visible { border-color: var(--gold-dim); background: rgba(212,175,55,0.06); }
+.also-thumb { flex: none; width: 74px; height: 50px; overflow: hidden; background: var(--charcoal-2); }
+.also-thumb img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.92); }
+.also-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.also-text strong { font-family: var(--serif); font-size: 15px; font-weight: 500; letter-spacing: 0.01em; color: var(--ivory); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.also-text small { font-size: 9.5px; letter-spacing: 0.06em; color: var(--muted-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .credit { font-size: 9.5px; line-height: 1.7; color: var(--muted-2); margin: 14px 0 0; letter-spacing: 0.02em; overflow-wrap: anywhere; }
 .credit a { border-bottom: 1px solid rgba(255,255,255,0.14); }
 .credit a:hover { color: var(--gold-soft); }

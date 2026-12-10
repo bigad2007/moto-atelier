@@ -2,7 +2,7 @@
 
 [English](README.md) · **한국어** · [日本語](README.ja.md) · [中文](README.zh.md)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=%EB%9F%AD%EC%85%94%EB%A6%AC%20%EB%AA%A8%ED%84%B0%EC%82%AC%EC%9D%B4%ED%81%B4%20%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C%20%C2%B7%2011%EA%B0%9C%20%EB%A9%94%EC%A2%85%20%C2%B7%2052%EB%8C%80&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0B0B0D,100:000000&text=MOTO%20ATELIER&fontSize=46&fontColor=D4AF37&desc=%EB%9F%AD%EC%85%94%EB%A6%AC%20%EB%AA%A8%ED%84%B0%EC%82%AC%EC%9D%B4%ED%81%B4%20%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C%20%C2%B7%2013%EA%B0%9C%20%EB%A9%94%EC%A2%85%20%C2%B7%2056%EB%8C%80&descAlignY=73&descSize=15&stroke=8A6D1F&strokeWidth=1" alt="MOTO ATELIER" />
 
 # MOTO ATELIER
 
@@ -19,7 +19,7 @@
 
 ---
 
-1969년 Honda CB750 Four부터 2027년 Suzuki GSX-R1000R까지, **11개 메종 · 52대**의 모터사이클을 다크 럭셔리 쇼룸의 조명 아래 정리한 정적 아카이브입니다. 빌드 도구는 쓰지 않습니다. HTML/CSS/JavaScript와 JSON 하나로 동작하며 GitHub Pages에서 그대로 서빙됩니다.
+1969년 Honda CB750 Four부터 2027년 Suzuki GSX-R1000R까지, **13개 메종 · 56대**의 모터사이클을 다크 럭셔리 쇼룸의 조명 아래 정리한 정적 아카이브입니다. 빌드 도구는 쓰지 않습니다. HTML/CSS/JavaScript와 JSON 하나로 동작하며 GitHub Pages에서 그대로 서빙됩니다.
 
 **공개 사이트 — <https://bigad2007.github.io/moto-atelier/>**
 
@@ -27,10 +27,10 @@
 
 | 구분 | 내용 |
 | --- | --- |
-| 메종 (11) | Kawasaki · Honda · Yamaha · Ducati · MV Agusta · BMW Motorrad · Suzuki · Triumph · Royal Enfield · Harley-Davidson · Moto Guzzi |
-| 수록 대수 | 52대 (2020 Yamaha YZF-R6 포함) |
-| 시대 구분 | 클래식 ~1999 (16) · 모던 2000–2020 (4) · 최신 2021+ (32) |
-| 사진 | Wikimedia Commons의 CC / 퍼블릭 도메인 이미지 **137장** (`assets/bikes/`) |
+| 메종 (13) | Kawasaki · Honda · Yamaha · Ducati · MV Agusta · Aprilia · Bimota · BMW Motorrad · Suzuki · Triumph · Royal Enfield · Harley-Davidson · Moto Guzzi |
+| 수록 대수 | 56대 (2020 Yamaha YZF-R6 포함) |
+| 시대 구분 | 클래식 ~1999 (18) · 모던 2000–2020 (4) · 최신 2021+ (34) |
+| 사진 | Wikimedia Commons의 CC / 퍼블릭 도메인 이미지 **146장** (`assets/bikes/`) |
 | 언어 | 한국어 · English · 日本語 · 中文 — UI, 모델 소개, 하이라이트, 제원 명칭 |
 | 상세 정보 | 배기량, 최고출력, 최대토크, 최고속도, 공차중량, 엔진 형식, 연식, 카테고리, 공식 판매가, 하이라이트 4가지 |
 
@@ -55,6 +55,7 @@
 - **시대·배기량 필터 · 정렬 · 검색** — 클래식/모던/최신 탭과 배기량 네 구간(~400 · 401–750 · 751–1,000 · 1,001cc 이상), 연식·가격·메종·최근 추가순 정렬, 4개 언어의 모델명·카테고리·소개문 통합 검색.
 - **스펙 비교** — 카드나 상세 화면에서 최대 3대를 골라 배기량·최고출력·토크·최고속도·중량·연식·카테고리·가격을 한 표에서 나란히 봅니다. 선택은 새로고침 후에도 남고 언어를 바꿔도 함께 바뀝니다.
 - **찜한 머신** — 카드와 상세 화면의 하트로 마음에 든 머신을 `localStorage`에 모아 두고, 툴바의 *찜한 머신* 토글로 컬렉션을 찜한 대수만 보거나 전체로 되돌려 볼 수 있습니다.
+- **같은 메종의 다른 머신** — 상세 화면 아래에 같은 메종의 다른 머신이 최대 3대까지 붙습니다.
 - **상세 모달** — 갤러리, 전체 제원, 국내 공식 판매가, 공식 안내 링크, 사진별 촬영자·라이선스 표기.
 - **딥링크 · 링크 복사** — `#bike=kawasaki-ninja-h2r` 형태로 특정 모델 상세를 바로 열 수 있고, 상세 화면 아래의 *이 머신의 링크 복사* 버튼이 그 주소를 클립보드에 담습니다. 공지나 메시지에 한 대를 곧장 걸어 보낼 때 씁니다.
 - **반응형 · 접근성** — 375–430px 모바일(iOS Safari safe-area 대응), 태블릿, 데스크톱 레이아웃. 모바일에서는 상세 화면이 전체 화면 시트로 열리고 사진과 본문이 겹치지 않습니다. 키보드 조작(Enter/Space 열기, Esc 닫기, ←/→ 사진 이동)과 `prefers-reduced-motion`을 처리합니다.
@@ -68,8 +69,8 @@ flowchart TD
         CSS["assets/css/style.css<br/>다크 테마: 블랙 #09090B · 골드 #D4AF37"]
         APP["assets/js/app.js<br/>부팅 · 언어 · 렌더링 · 필터 · 갤러리"]
         DICT["assets/js/i18n.js<br/>UI 사전: ko · en · ja · zh"]
-        JSON["data/bikes.json<br/>52대 · 제원 · 갤러리 · 번역"]
-        IMG["assets/bikes/*.jpg<br/>사진 137장"]
+        JSON["data/bikes.json<br/>56대 · 제원 · 갤러리 · 번역"]
+        IMG["assets/bikes/*.jpg<br/>사진 146장"]
     end
 
     HTML --> CSS
@@ -122,12 +123,12 @@ flowchart LR
 ```text
 moto-atelier/
 ├── index.html              # 단일 페이지 (히어로 · 스포트라이트 · 메종 · 컬렉션 · 상세 모달)
-├── CREDITS.md              # 사진 137장의 촬영자 · 라이선스 · 원본 링크
+├── CREDITS.md              # 사진 146장의 촬영자 · 라이선스 · 원본 링크
 ├── assets/
 │   ├── css/style.css       # 다크 럭셔리 테마 (블랙 #09090B · 골드 #D4AF37)
 │   ├── js/i18n.js          # 4개 언어 UI 사전
 │   ├── js/app.js           # 언어 감지 · 렌더링 · 필터 · 검색 · 갤러리 · 모달
-│   └── bikes/*.jpg         # 모터사이클 사진 137장 (Wikimedia Commons, CC)
+│   └── bikes/*.jpg         # 모터사이클 사진 146장 (Wikimedia Commons, CC)
 ├── data/bikes.json         # 모든 모델 데이터 (이 파일 하나만 고치면 사이트가 갱신됩니다)
 └── tools/                  # 제작용 스크립트 (사이트 동작에는 영향 없음)
 ```

@@ -144,5 +144,14 @@ All photographs are openly licensed images from Wikimedia Commons. Attribution f
 | Yamaha RD500LC (1984) | `assets/bikes/yamaha-rd500lc.jpg` | 전면 3/4 | SG2012 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_RD500LC_%281985%29.jpg) |
 | Yamaha RD500LC (1984) | `assets/bikes/yamaha-rd500lc-side.jpg` | 측면 | Andie Nordgren | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_500_RDLC.jpg) |
 | Yamaha RD500LC (1984) | `assets/bikes/yamaha-rd500lc-cockpit.jpg` | 계기반 | Nimbus227 (talk) at en.wikipedia | Public domain | [Commons](https://commons.wikimedia.org/wiki/File%3AYamaha_RD500LC_instruments.JPG) |
+| Kawasaki 750 H2 Mach IV (1972) | `assets/bikes/kawasaki-h2-mach-iv.jpg` | 전면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_H2_Mach_IV_%283%29.jpg) |
+| Kawasaki 750 H2 Mach IV (1972) | `assets/bikes/kawasaki-h2-mach-iv-side.jpg` | 측면 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_H2_Mach_IV_%281%29.jpg) |
+| Kawasaki 750 H2 Mach IV (1972) | `assets/bikes/kawasaki-h2-mach-iv-front.jpg` | 전면 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AKawasaki_H2_Mach_IV_%282%29.jpg) |
+| Honda CBR900RR Fireblade (1992) | `assets/bikes/honda-cbr900rr.jpg` | 전면 3/4 | PekePON (talk) | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBR900RR_Fireblade_1992%2Cjpg.jpg) |
+| Honda CBR900RR Fireblade (1992) | `assets/bikes/honda-cbr900rr-rear34.jpg` | 후면 3/4 | Cjp24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AHonda_CBR900RR_%28FireBlade%29.jpg) |
+| Bimota KB4 (2025) | `assets/bikes/bimota-kb4.jpg` | 측면 | Matthb1395 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABimota_KB4_%282022%29.jpg) |
+| Bimota KB4 (2025) | `assets/bikes/bimota-kb4-rear34.jpg` | 후면 3/4 | AVMOTO | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3ABimota_KB4_2025.jpg) |
+| Aprilia RSV4 Factory 1100 (2026) | `assets/bikes/aprilia-rsv4-factory.jpg` | 전면 3/4 | Kawasaki ninja 400 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File%3A2026_Aprilia_RSV4_1100.jpg) |
+| Aprilia RSV4 Factory 1100 (2026) | `assets/bikes/aprilia-rsv4-factory-rear34.jpg` | 후면 3/4 | Saggittarius A | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File%3AAprilia_RSV4_Factory_-_EICMA_2024.jpg) |
 
 라이선스 전문은 각 원본 파일 페이지에서 확인할 수 있습니다. · Full licence texts are on each source page.

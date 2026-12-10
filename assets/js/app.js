@@ -117,8 +117,8 @@
   /* ---------- formatting ---------- */
   const num = (n) => new Intl.NumberFormat(state.lang === "ko" ? "ko-KR" : state.lang === "ja" ? "ja-JP" : state.lang === "zh" ? "zh-CN" : "en-US").format(n);
 
-  function compactPrice(n) {
-    if (n == null) return t("card.discontinued");
+  function compactPrice(n, era) {
+    if (n == null) return era === "classic" ? t("card.discontinued") : t("card.priceTba");
     if (state.lang === "ko") {
       if (n >= 100000000) {
         const eok = Math.floor(n / 100000000);
@@ -130,8 +130,8 @@
     return "₩" + num(n);
   }
 
-  function fullPrice(n) {
-    if (n == null) return t("modal.classicPrice");
+  function fullPrice(n, era) {
+    if (n == null) return era === "classic" ? t("modal.classicPrice") : t("modal.priceTba");
     if (state.lang === "ko") return `${num(n)}원`;
     return "₩" + num(n);
   }
@@ -294,7 +294,7 @@
           <h3 class="card-name">${escapeHtml(b.model)}</h3>
           <p class="card-specs"><span>${num(b.displacement)} cc</span><span>${escapeHtml(content(b, "power"))}</span><span>${escapeHtml(content(b, "category"))}</span></p>
           <div class="card-foot">
-            <span class="card-price${b.price == null ? " is-classic" : ""}">${compactPrice(b.price)}</span>
+            <span class="card-price${b.price == null ? (b.era === "classic" ? " is-classic" : " is-tba") : ""}">${compactPrice(b.price, b.era)}</span>
             <span class="card-open">${t("card.view")}</span>
           </div>
         </div>
@@ -443,7 +443,7 @@
     ["spec.weight", (b) => `${num(b.weight)} kg`],
     ["spec.year", (b) => yearLabel(b.year)],
     ["spec.category", (b) => content(b, "category")],
-    ["modal.priceLabel", (b) => compactPrice(b.price)],
+    ["modal.priceLabel", (b) => compactPrice(b.price, b.era)],
   ];
 
   function paintCompare() {
@@ -633,9 +633,29 @@
       .join("");
 
     $("#priceLabel").textContent = t("modal.priceLabel");
-    $("#modalPrice").textContent = fullPrice(b.price);
-    $("#modalPriceNote").textContent = b.price == null ? t("modal.classicNote") : t("modal.priceNote");
+    $("#modalPrice").textContent = fullPrice(b.price, b.era);
+    $("#modalPriceNote").textContent =
+      b.price == null
+        ? b.era === "classic"
+          ? t("modal.classicNote")
+          : t("modal.priceTbaNote")
+        : t("modal.priceNote");
     $("#modalHighlights").innerHTML = (content(b, "highlights") || []).map((h) => `<li>${escapeHtml(h)}</li>`).join("");
+
+    const also = BIKES.filter((x) => x.brand === b.brand && x.id !== b.id)
+      .sort((a, c) => c.year - a.year || a.model.localeCompare(c.model))
+      .slice(0, 3);
+    const alsoBox = $("#modalAlso");
+    alsoBox.hidden = also.length === 0;
+    $("#modalAlsoRail").innerHTML = also
+      .map(
+        (x) => `<button class="also-card" type="button" data-open="${x.id}">
+          <span class="also-thumb"><img src="${x.image}" alt="" loading="lazy" decoding="async"></span>
+          <span class="also-text"><strong>${escapeHtml(x.model)}</strong><small>${escapeHtml(yearLabel(x.year))} · ${escapeHtml(content(x, "category"))}</small></span>
+        </button>`
+      )
+      .join("");
+    $$(".also-card", alsoBox).forEach((el) => el.addEventListener("click", () => openModal(el.dataset.open)));
 
     const link = $("#modalLink");
     link.href = b.officialUrl;
