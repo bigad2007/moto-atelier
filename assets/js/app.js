@@ -117,8 +117,8 @@
   /* ---------- formatting ---------- */
   const num = (n) => new Intl.NumberFormat(state.lang === "ko" ? "ko-KR" : state.lang === "ja" ? "ja-JP" : state.lang === "zh" ? "zh-CN" : "en-US").format(n);
 
-  function compactPrice(n, era) {
-    if (n == null) return era === "classic" ? t("card.discontinued") : t("card.priceTba");
+  function compactPrice(n, awaitingPrice) {
+    if (n == null) return awaitingPrice ? t("card.priceTba") : t("card.discontinued");
     if (state.lang === "ko") {
       if (n >= 100000000) {
         const eok = Math.floor(n / 100000000);
@@ -130,8 +130,8 @@
     return "₩" + num(n);
   }
 
-  function fullPrice(n, era) {
-    if (n == null) return era === "classic" ? t("modal.classicPrice") : t("modal.priceTba");
+  function fullPrice(n, awaitingPrice) {
+    if (n == null) return awaitingPrice ? t("modal.priceTba") : t("modal.classicPrice");
     if (state.lang === "ko") return `${num(n)}원`;
     return "₩" + num(n);
   }
@@ -294,7 +294,7 @@
           <h3 class="card-name">${escapeHtml(b.model)}</h3>
           <p class="card-specs"><span>${num(b.displacement)} cc</span><span>${escapeHtml(content(b, "power"))}</span><span>${escapeHtml(content(b, "category"))}</span></p>
           <div class="card-foot">
-            <span class="card-price${b.price == null ? (b.era === "classic" ? " is-classic" : " is-tba") : ""}">${compactPrice(b.price, b.era)}</span>
+            <span class="card-price${b.price == null ? (b.priceState === "tba" ? " is-tba" : " is-classic") : ""}">${compactPrice(b.price, b.priceState === "tba")}</span>
             <span class="card-open">${t("card.view")}</span>
           </div>
         </div>
@@ -443,7 +443,7 @@
     ["spec.weight", (b) => `${num(b.weight)} kg`],
     ["spec.year", (b) => yearLabel(b.year)],
     ["spec.category", (b) => content(b, "category")],
-    ["modal.priceLabel", (b) => compactPrice(b.price, b.era)],
+    ["modal.priceLabel", (b) => compactPrice(b.price, b.priceState === "tba")],
   ];
 
   function paintCompare() {
@@ -633,12 +633,12 @@
       .join("");
 
     $("#priceLabel").textContent = t("modal.priceLabel");
-    $("#modalPrice").textContent = fullPrice(b.price, b.era);
+    $("#modalPrice").textContent = fullPrice(b.price, b.priceState === "tba");
     $("#modalPriceNote").textContent =
       b.price == null
-        ? b.era === "classic"
-          ? t("modal.classicNote")
-          : t("modal.priceTbaNote")
+        ? b.priceState === "tba"
+          ? t("modal.priceTbaNote")
+          : t("modal.classicNote")
         : t("modal.priceNote");
     $("#modalHighlights").innerHTML = (content(b, "highlights") || []).map((h) => `<li>${escapeHtml(h)}</li>`).join("");
 
