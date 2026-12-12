@@ -51,6 +51,8 @@
     if (eraTabs) eraTabs.setAttribute("aria-label", t("era.aria"));
     const sort = $("#sortSelect");
     if (sort) sort.setAttribute("aria-label", t("sort.aria"));
+    const rand = $("#randomBtn");
+    if (rand) rand.setAttribute("aria-label", t("random.aria"));
     const navToggle = $("#navToggle");
     if (navToggle) navToggle.setAttribute("aria-label", t("nav.open"));
     const nav = $(".nav");
@@ -682,6 +684,20 @@
     try { history.replaceState(null, "", `#bike=${b.id}`); } catch (e) {}
   }
 
+  /* ---------- a machine at random ---------- */
+  let lastRandom = "";
+
+  function openRandom() {
+    const pool = filtered();
+    const list = pool.length ? pool : BIKES;
+    if (!list.length) return;
+    const choices = list.length > 1 ? list.filter((b) => b.id !== lastRandom) : list;
+    const pick = choices[Math.floor(Math.random() * choices.length)];
+    if (!pick) return;
+    lastRandom = pick.id;
+    openModal(pick.id);
+  }
+
   function closeModal() {
     const modal = $("#bikeModal");
     if (!modal || modal.hidden) return;
@@ -839,6 +855,8 @@
       state.savedOnly = !state.savedOnly;
       applyFilters();
     });
+    const randomBtn = $("#randomBtn");
+    if (randomBtn) randomBtn.addEventListener("click", openRandom);
     const modalFav = $("#modalFav");
     if (modalFav) modalFav.addEventListener("click", (e) => {
       e.stopPropagation();

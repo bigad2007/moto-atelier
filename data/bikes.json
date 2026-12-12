@@ -5549,5 +5549,742 @@
       }
     ],
     "priceState": "tba"
+  },
+  {
+    "id": "norton-commando-961-sp",
+    "brand": "norton",
+    "model": "Commando 961 SP",
+    "year": 2026,
+    "category": "모던 클래식",
+    "displacement": 961,
+    "power": "76.8 ps / 7,250 rpm",
+    "torque": "81 Nm / 6,300 rpm",
+    "topSpeed": "193 km/h (시험)",
+    "weight": 230,
+    "engine": "공랭·오일쿨링 푸시로드 병렬 2기통 SOHC 2밸브",
+    "price": null,
+    "priceState": "tba",
+    "summary": "솔리헐에서 손으로 TIG·MIG 용접한 프레임에 오일링스 서스펜션과 브렘보 브레이크를 얹은 모던 클래식. 2023년형부터 300여 개 부품을 다시 설계해, 출력보다 완성도로 노튼의 이름을 되찾으려 한 모델이다. 5단 변속과 푸시로드 트윈의 진동은 결점이 아니라 이 기계가 스스로를 드러내는 방식이다.",
+    "highlights": [
+      "961cc 공랭·오일쿨링 푸시로드 트윈 · 76.8 ps / 7,250 rpm",
+      "43mm 오일링스 USD 포크 · 오일링스 트윈 쇼크",
+      "브렘보 320mm 트윈 디스크 · ABS · 300W 충전계",
+      "영국 £16,499 · 시트고 810mm · 5단 변속"
+    ],
+    "officialUrl": "https://www.nortonmotorcycles.com/range/commando-961/",
+    "officialLabel": "노턴 모터사이클 공식 커맨도 961 페이지",
+    "imageCaption": "Commando 961 SP",
+    "addedAt": "2026-12-12",
+    "brandName": "Norton",
+    "brandKo": "노튼",
+    "keywords": "노튼 커맨도 구육일 영국 모던클래식 푸시로드 트윈",
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "i18n": {
+      "en": {
+        "category": "Modern Classic",
+        "summary": "A modern classic: a frame TIG- and MIG-welded by hand in Solihull, Öhlins suspension and Brembo brakes at each end. From the 2023 model more than 300 components were redesigned, so Norton's name rests on finish rather than output. Five gears and the pushrod twin's tremble are not flaws; they are how the machine announces itself.",
+        "highlights": [
+          "961 cc air/oil-cooled pushrod twin · 76.8 ps / 7,250 rpm",
+          "43 mm Öhlins USD fork · Öhlins twin shocks",
+          "Brembo 320 mm twin discs · ABS · 300 W charging",
+          "£16,499 in the UK · 810 mm seat · five-speed"
+        ],
+        "engine": "Air/oil-cooled pushrod parallel twin, SOHC two-valve",
+        "power": "76.8 ps / 7,250 rpm",
+        "torque": "81 Nm / 6,300 rpm",
+        "topSpeed": "193 km/h (tested)"
+      },
+      "ja": {
+        "category": "モダンクラシック",
+        "summary": "ソリフルで手作業でTIG・MIG溶接されたフレームに、オーリンズのサスペンションとブレンボのブレーキを組み合わせたモダンクラシック。2023年型から300点以上の部品を再設計し、出力よりも完成度でノートンの名を取り戻そうとしたモデル。5速とプッシュロッド・ツインの振動は欠点ではなく、この機械が自らを語る方法だ。",
+        "highlights": [
+          "961cc 空冷・オイルクール プッシュロッドツイン・76.8 ps/7,250 rpm",
+          "43mmオーリンズUSDフォーク・オーリンズツインショック",
+          "ブレンボ320mmツインディスク・ABS・300W発電",
+          "英国£16,499・シート高810mm・5速"
+        ],
+        "engine": "空冷・オイルクール プッシュロッド並列2気筒 SOHC 2バルブ",
+        "power": "76.8 ps/7,250 rpm",
+        "torque": "81 Nm/6,300 rpm",
+        "topSpeed": "193 km/h(テスト)"
+      },
+      "zh": {
+        "category": "现代经典",
+        "summary": "车架在索利赫尔手工 TIG、MIG 焊接，两端用奥林斯悬挂与布雷博制动，是一台现代经典。2023 年款起重新设计了三百多个部件，诺顿之名不靠输出，而靠完成度重新立住。五速变速箱与推杆双缸的震动不是缺陷，而是这台机器自我介绍的方式。",
+        "highlights": [
+          "961cc 风冷/油冷推杆双缸 · 76.8 ps / 7,250 rpm",
+          "43mm 奥林斯倒立前叉 · 奥林斯双后减",
+          "布雷博 320mm 双碟 · ABS · 300W 发电",
+          "英国 £16,499 · 座高 810mm · 五速"
+        ],
+        "engine": "风冷/油冷推杆并列双缸 SOHC 两气门",
+        "power": "76.8 ps / 7,250 rpm",
+        "torque": "81 Nm / 6,300 rpm",
+        "topSpeed": "193 km/h（实测）"
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/norton-commando-961-sp.jpg",
+        "angle": "front34",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ANorton_Commando_961_SP.jpg"
+      },
+      {
+        "src": "assets/bikes/norton-commando-961-sp-side.jpg",
+        "angle": "side",
+        "author": "Ronald Saunders from Warrington, UK",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFlickr_-_ronsaunders47_-_NORTON_COMMANDO_961_SPORT..jpg"
+      },
+      {
+        "src": "assets/bikes/norton-commando-961-sp-detail.jpg",
+        "angle": "detail",
+        "author": "Daniel Hartwig from San Mateo, CA, USA",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ANorton_Commando_961_tank_close_up_%2819812975706%29.jpg"
+      }
+    ],
+    "image": "assets/bikes/norton-commando-961-sp.jpg",
+    "imageW": 1600,
+    "imageH": 1709,
+    "imageCredit": {
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ANorton_Commando_961_SP.jpg"
+    }
+  },
+  {
+    "id": "benelli-750-sei",
+    "brand": "benelli",
+    "model": "750 Sei",
+    "year": 1976,
+    "category": "클래식",
+    "displacement": 748,
+    "power": "76 ps / 9,000 rpm",
+    "torque": "64 Nm / 6,750 rpm",
+    "topSpeed": "202 km/h",
+    "weight": 255,
+    "engine": "공랭 SOHC 직렬 6기통 12밸브",
+    "price": null,
+    "summary": "1974년, 세계 최초로 6기통을 양산차에 올린 이탈리아의 대담함. 혼다 CB500의 4기통을 두 실린더 더해 늘리고, 폭을 줄이려 카뷰레터는 세 개만 썼다. 기아가 다듬은 각진 차체와 크롬 여섯 가닥의 배기, 붉은 탱크는 1970년대 이탈리아 그랑투어링의 초상이다.",
+    "highlights": [
+      "747cc 공랭 6기통 · 76 ps / 9,000 rpm",
+      "델로르토 24mm 카뷰레터 3기 · 5단 변속",
+      "건조 235 kg · 최고속 202 km/h · 연료 23 L",
+      "1973–78 · 세계 최초 양산 6기통"
+    ],
+    "officialUrl": "https://www.benelli.com/",
+    "officialLabel": "베넬리 공식 사이트",
+    "imageCaption": "750 Sei",
+    "addedAt": "2026-12-12",
+    "brandName": "Benelli",
+    "brandKo": "베넬리",
+    "keywords": "베넬리 세이 칠백오십 육기통 클래식 이탈리아",
+    "priceCurrency": "KRW",
+    "era": "classic",
+    "i18n": {
+      "en": {
+        "category": "Classic",
+        "summary": "In 1974 Italy put a six-cylinder engine into a production motorcycle for the first time. The Sei stretched Honda's CB500 four by two cylinders, and kept three carburettors to hold the width down. Ghia's squared bodywork, six chrome exhausts and the red tank are a portrait of 1970s Italian grand touring.",
+        "highlights": [
+          "747 cc air-cooled six · 76 ps / 9,000 rpm",
+          "Three 24 mm Dell'Orto carburettors · five-speed",
+          "235 kg dry · 202 km/h · 23-litre tank",
+          "1973–78 · the first production six-cylinder"
+        ],
+        "engine": "Air-cooled SOHC inline six, 12 valves",
+        "power": "76 ps / 9,000 rpm",
+        "torque": "64 Nm / 6,750 rpm",
+        "topSpeed": "202 km/h"
+      },
+      "ja": {
+        "category": "クラシック",
+        "summary": "1974年、世界で初めて6気筒エンジンを量産車に載せたイタリアの大胆さ。セイはホンダCB500の4気筒を2気筒分延ばし、幅を抑えるためにキャブレターは3基に留めた。ギアが整えた角張った車体、6本のクロームマフラー、赤いタンクは1970年代イタリアのグランドツーリングの肖像だ。",
+        "highlights": [
+          "747cc 空冷6気筒・76 ps/9,000 rpm",
+          "デロルト24mmキャブレター3基・5速",
+          "乾燥235 kg・最高速202 km/h・燃料23 L",
+          "1973–78・世界初の量産6気筒"
+        ],
+        "engine": "空冷SOHC 直列6気筒 12バルブ",
+        "power": "76 ps/9,000 rpm",
+        "torque": "64 Nm/6,750 rpm",
+        "topSpeed": "202 km/h"
+      },
+      "zh": {
+        "category": "经典",
+        "summary": "1974 年，意大利第一次把六缸发动机装进量产摩托车。Sei 把本田 CB500 的四缸拉长两个缸，为控制宽度只用三个化油器。吉亚设计的方正车身、六根镀铬排气与红色油箱，是 1970 年代意大利长途巡航的肖像。",
+        "highlights": [
+          "747cc 风冷六缸 · 76 ps / 9,000 rpm",
+          "三个 24mm 德尔托化油器 · 五速",
+          "干重 235 kg · 极速 202 km/h · 油箱 23 L",
+          "1973–78 · 世界首款量产六缸"
+        ],
+        "engine": "风冷 SOHC 直列六缸 12 气门",
+        "power": "76 ps / 9,000 rpm",
+        "torque": "64 Nm / 6,750 rpm",
+        "topSpeed": "202 km/h"
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/benelli-750-sei.jpg",
+        "angle": "front34",
+        "author": "Matthb1395",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABenelli_750_Sei_%281975%29.jpg"
+      },
+      {
+        "src": "assets/bikes/benelli-750-sei-side.jpg",
+        "angle": "side",
+        "author": "Quelle: User:Thesupermat / Freisteller, Bildbearbeitung & Retusche von Auge=mit",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABenelli_750_SEI_1976_noBG.jpg"
+      },
+      {
+        "src": "assets/bikes/benelli-750-sei-engine.jpg",
+        "angle": "engine",
+        "author": "Lothar Spurzem",
+        "license": "CC BY-SA 2.0 de",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABenelli_750_Sei%2C_Motor_%282016-09-04%29.JPG"
+      }
+    ],
+    "image": "assets/bikes/benelli-750-sei.jpg",
+    "imageW": 1600,
+    "imageH": 1092,
+    "imageCredit": {
+      "author": "Matthb1395",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ABenelli_750_Sei_%281975%29.jpg"
+    }
+  },
+  {
+    "id": "honda-nr750",
+    "brand": "honda",
+    "model": "NR750 (RC40)",
+    "year": 1992,
+    "category": "클래식 슈퍼바이크",
+    "displacement": 748,
+    "power": "125 ps / 14,000 rpm",
+    "torque": "66 Nm / 11,000 rpm",
+    "topSpeed": "257 km/h",
+    "weight": 244,
+    "engine": "수랭 90° V4 타원 피스톤, 실린더당 8밸브·기어 구동 DOHC",
+    "price": null,
+    "summary": "1992년, 혼다는 타원 피스톤으로 4기통이 8기통처럼 숨쉬게 만들었다. 실린더마다 밸브 8개, 커넥팅 로드 2개, 점화 플러그 2개, 인젝터 2개. 300대 한정으로 팔린 이 기계는 당시 가장 비싼 양산차였고, 출력보다 기술의 증명으로 남았다. 지금은 컬렉터들이 가장 아끼는 1990년대 혼다다.",
+    "highlights": [
+      "747.7cc 타원 피스톤 V4 · 125 ps / 14,000 rpm",
+      "실린더당 8밸브 · 커넥팅 로드 2개 · 플러그 2개",
+      "건조 223 kg · 최고속 257 km/h · 15,000 rpm 레드라인",
+      "1992년 300대 한정 · 당시 최고가 양산차"
+    ],
+    "officialUrl": "https://www.honda.co.jp/WGP/spcontents2012/v4-story/03/",
+    "officialLabel": "혼다 V4 스토리(공식)",
+    "imageCaption": "NR750 (RC40)",
+    "addedAt": "2026-12-12",
+    "brandName": "Honda",
+    "brandKo": "혼다",
+    "keywords": "혼다 엔알 칠오영 타원피스톤 브이포 클래식 슈퍼바이크",
+    "priceCurrency": "KRW",
+    "era": "classic",
+    "i18n": {
+      "en": {
+        "category": "Classic Superbike",
+        "summary": "In 1992 Honda gave a four-cylinder engine the breathing of a V8 by making its pistons oval: eight valves, two con-rods, two plugs and two injectors per cylinder. Only 300 were built, at the highest price ever asked for a production motorcycle, and it endures less as a fast bike than as a proof of engineering. It is now the 1990s Honda collectors guard most closely.",
+        "highlights": [
+          "747.7 cc oval-piston V4 · 125 ps / 14,000 rpm",
+          "Eight valves, two con-rods, two plugs per cylinder",
+          "223 kg dry · 257 km/h · 15,000 rpm redline",
+          "300 units in 1992 · the dearest production bike of its day"
+        ],
+        "engine": "Liquid-cooled 90° V4, oval pistons, eight valves per cylinder, gear-driven DOHC",
+        "power": "125 ps / 14,000 rpm",
+        "torque": "66 Nm / 11,000 rpm",
+        "topSpeed": "257 km/h"
+      },
+      "ja": {
+        "category": "クラシック スーパーバイク",
+        "summary": "1992年、ホンダは楕円ピストンで4気筒にV8の呼吸を与えた。1気筒あたり8バルブ、2本のコンロッド、2本のプラグ、2基のインジェクター。300台限定、当時史上最高価格の量産車として売られ、速さよりも技術の証明として残った。今では1990年代ホンダで最も大切にされる一台だ。",
+        "highlights": [
+          "747.7cc 楕円ピストンV4・125 ps/14,000 rpm",
+          "1気筒8バルブ・コンロッド2本・プラグ2本",
+          "乾燥223 kg・最高速257 km/h・15,000 rpmレッドライン",
+          "1992年 300台限定・当時最高価格の量産車"
+        ],
+        "engine": "水冷90度V4 楕円ピストン 1気筒8バルブ ギア駆動DOHC",
+        "power": "125 ps/14,000 rpm",
+        "torque": "66 Nm/11,000 rpm",
+        "topSpeed": "257 km/h"
+      },
+      "zh": {
+        "category": "经典超级摩托",
+        "summary": "1992 年，本田用椭圆活塞让四缸拥有 V8 的呼吸：每缸八个气门、两根连杆、两个火花塞、两支喷油嘴。仅生产 300 台，售价是当时量产摩托车的最高纪录。它留下的不是速度，而是工程的证明，如今是收藏家最珍视的九十年代本田。",
+        "highlights": [
+          "747.7cc 椭圆活塞 V4 · 125 ps / 14,000 rpm",
+          "每缸八气门 · 两根连杆 · 两个火花塞",
+          "干重 223 kg · 极速 257 km/h · 15,000 rpm 红线",
+          "1992 年仅 300 台 · 当时最贵的量产车"
+        ],
+        "engine": "水冷 90 度 V4 椭圆活塞，每缸八气门，齿轮驱动 DOHC",
+        "power": "125 ps / 14,000 rpm",
+        "torque": "66 Nm / 11,000 rpm",
+        "topSpeed": "257 km/h"
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/honda-nr750.jpg",
+        "angle": "front34",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A1992_Honda_NR%2C_front_right_%28Greenwich_2024%29.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-nr750-rear34.jpg",
+        "angle": "rear34",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A1992_Honda_NR%2C_rear_right_%28Greenwich_2024%29.jpg"
+      },
+      {
+        "src": "assets/bikes/honda-nr750-side.jpg",
+        "angle": "side",
+        "author": "Mike Schinkel",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A1992_Honda_NR750.jpg"
+      }
+    ],
+    "image": "assets/bikes/honda-nr750.jpg",
+    "imageW": 1600,
+    "imageH": 1344,
+    "imageCredit": {
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A1992_Honda_NR%2C_front_right_%28Greenwich_2024%29.jpg"
+    }
+  },
+  {
+    "id": "suzuki-rg500-gamma",
+    "brand": "suzuki",
+    "model": "RG500 Gamma",
+    "year": 1985,
+    "category": "클래식 스포츠",
+    "displacement": 498,
+    "power": "95 ps / 9,500 rpm",
+    "torque": "72 Nm / 9,000 rpm",
+    "topSpeed": "236 km/h",
+    "weight": 175,
+    "engine": "수랭 2스트로크 스퀘어포, 로터리 디스크 밸브·SAEC",
+    "price": null,
+    "summary": "1976년부터 7년 연속 500cc 월드 타이틀을 지킨 RGΓ의 공도판. 두 개의 크랭크샤프트가 반대로 돌아 진동을 잡는 스퀘어포 2스트로크에, 28mm 미쿠니 플랫슬라이드 네 개와 SAEC 배기 제어를 달았다. 건조 154kg, 알루미늄 박스 프레임. 공도에서 GP 머신의 성격을 그대로 느끼게 한 마지막 세대다.",
+    "highlights": [
+      "498cc 수랭 2스트로크 스퀘어포 · 95 ps / 9,500 rpm",
+      "28mm 미쿠니 플랫슬라이드 4기 · SAEC",
+      "건조 154 kg · 최고속 236 km/h · 6단",
+      "1985–89 · 일본 내수 64 ps"
+    ],
+    "officialUrl": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_007.php",
+    "officialLabel": "스즈키 디지털 라이브러리(공식)",
+    "imageCaption": "RG500 Gamma",
+    "addedAt": "2026-12-12",
+    "brandName": "Suzuki",
+    "brandKo": "스즈키",
+    "keywords": "스즈키 알지 오백 감마 투스트로크 스퀘어포 클래식",
+    "priceCurrency": "KRW",
+    "era": "classic",
+    "i18n": {
+      "en": {
+        "category": "Classic Sport",
+        "summary": "The road-going version of the RGΓ that held the 500 cc world title for seven straight years from 1976. Its square-four two-stroke runs two crankshafts in opposite directions to cancel vibration, fed by four 28 mm Mikuni flat-slides and governed by SAEC exhaust control. At 154 kg dry in an aluminium box frame, it belongs to the last generation that let the road feel exactly like a GP machine.",
+        "highlights": [
+          "498 cc liquid-cooled square-four two-stroke · 95 ps / 9,500 rpm",
+          "Four 28 mm Mikuni flat-slides · SAEC exhaust control",
+          "154 kg dry · 236 km/h · six-speed",
+          "1985–89 · 64 ps in the Japanese domestic market"
+        ],
+        "engine": "Liquid-cooled two-stroke square four, rotary disc valve, SAEC",
+        "power": "95 ps / 9,500 rpm",
+        "torque": "72 Nm / 9,000 rpm",
+        "topSpeed": "236 km/h"
+      },
+      "ja": {
+        "category": "クラシック スポーツ",
+        "summary": "1976年から7年連続で500ccワールドタイトルを守ったRGΓの公道版。2本のクランクシャフトを逆回転させて振動を打ち消すスクエアフォア2ストロークに、28mmミクニ・フラットスライド4基とSAEC排気制御を組み合わせた。乾燥154kg、アルミボックスフレーム。公道でGPマシンの性格をそのまま味わえた最後の世代だ。",
+        "highlights": [
+          "498cc 水冷2ストローク スクエアフォア・95 ps/9,500 rpm",
+          "28mmミクニ フラットスライド4基・SAEC",
+          "乾燥154 kg・最高速236 km/h・6速",
+          "1985–89・日本国内仕様は64 ps"
+        ],
+        "engine": "水冷2ストローク スクエアフォア ロータリーディスクバルブ SAEC",
+        "power": "95 ps/9,500 rpm",
+        "torque": "72 Nm/9,000 rpm",
+        "topSpeed": "236 km/h"
+      },
+      "zh": {
+        "category": "经典运动",
+        "summary": "这是 1976 年起连夺七年 500cc 世界冠军的 RGΓ 的公路版。方形四缸两冲程以两根反向旋转的曲轴抵消震动，配四个 28mm 米库尼平阀化油器与 SAEC 排气控制。铝制箱型车架、干重 154 公斤，是最后一代能让人在公路上尝到 GP 脾气的车。",
+        "highlights": [
+          "498cc 水冷两冲程方形四缸 · 95 ps / 9,500 rpm",
+          "四个 28mm 米库尼平阀化油器 · SAEC 排气控制",
+          "干重 154 kg · 极速 236 km/h · 六速",
+          "1985–89 · 日本本土版 64 ps"
+        ],
+        "engine": "水冷两冲程方形四缸，旋转阀进气，SAEC",
+        "power": "95 ps / 9,500 rpm",
+        "torque": "72 Nm / 9,000 rpm",
+        "topSpeed": "236 km/h"
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/suzuki-rg500-gamma.jpg",
+        "angle": "front34",
+        "author": "Thesupermat",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AParis_-_Bonhams_2017_-_Suzuki_RG500_Gamma_TT_Formula_1_course_-_1986_-_001.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-rg500-gamma-side.jpg",
+        "angle": "side",
+        "author": "Thesupermat",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AParis_-_Bonhams_2017_-_Suzuki_RG500_Gamma_TT_Formula_1_course_-_1986_-_002.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-rg500-gamma-action.jpg",
+        "angle": "action",
+        "author": "Nic Redhead from Birmingham, UK",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASuzuki_RG500_MK5_%2814387428198%29.jpg"
+      },
+      {
+        "src": "assets/bikes/suzuki-rg500-gamma-detail.jpg",
+        "angle": "detail",
+        "author": "big-ashb",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABarry_Sheene%27s_Suzuki_RG500_%2814570409871%29.jpg"
+      }
+    ],
+    "image": "assets/bikes/suzuki-rg500-gamma.jpg",
+    "imageW": 1600,
+    "imageH": 1067,
+    "imageCredit": {
+      "author": "Thesupermat",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AParis_-_Bonhams_2017_-_Suzuki_RG500_Gamma_TT_Formula_1_course_-_1986_-_001.jpg"
+    }
+  },
+  {
+    "id": "ducati-mh900e",
+    "brand": "ducati",
+    "model": "MH900e",
+    "year": 2001,
+    "category": "레트로 스포츠",
+    "displacement": 904,
+    "power": "74 ps / 8,000 rpm",
+    "torque": "76 Nm / 6,500 rpm",
+    "topSpeed": "220 km/h",
+    "weight": 192,
+    "engine": "공랭 데스모드로믹 2밸브 OHC 90° V트윈",
+    "price": null,
+    "summary": "마이크 헤일우드의 1978년 TT 우승차를 피에르 테르블랑슈가 다시 그린 2001년의 오마주. 2000년 1월 1일 자정, 인터넷으로만 판매를 열어 첫 1,000대가 31분에 팔렸고, 최종 2,000대가 볼로냐 공장 한쪽에서 하루 네댓 대씩 손으로 조립됐다. 8.5리터 탱크와 언더시트 배기, 단면 스윙암이 만드는 실루엣은 여전히 두카티에서 가장 조각적인 디자인이다.",
+    "highlights": [
+      "904cc 공랭 데스모 2밸브 V트윈 · 74 ps / 8,000 rpm",
+      "피에르 테르블랑슈 디자인 · 핸드빌드 2,000대",
+      "건조 186 kg · 연료 8.5 L · 최고속 220 km/h",
+      "2000년 1월 1일 온라인 한정 판매 · 1,000대 31분 완판"
+    ],
+    "officialUrl": "https://www.ducati.com/ww/en/heritage",
+    "officialLabel": "두카티 헤리티지(공식)",
+    "imageCaption": "MH900e",
+    "addedAt": "2026-12-12",
+    "brandName": "Ducati",
+    "brandKo": "두카티",
+    "keywords": "두카티 엠에이치 구백 이볼루치오네 헤일우드 테르블랑슈 레트로",
+    "priceCurrency": "KRW",
+    "era": "modern",
+    "i18n": {
+      "en": {
+        "category": "Retro Sport",
+        "summary": "Pierre Terblanche's 2001 homage to Mike Hailwood's 1978 TT winner. Sales opened at midnight on 1 January 2000, internet only: the first 1,000 went in 31 minutes, and the 2,000 built in total were assembled by hand at four or five a day in a corner of the Bologna factory. The 8.5-litre tank, under-seat exhausts and single-sided swingarm still make the most sculptural silhouette Ducati has drawn.",
+        "highlights": [
+          "904 cc air-cooled desmo two-valve V-twin · 74 ps / 8,000 rpm",
+          "Pierre Terblanche design · 2,000 hand-built",
+          "186 kg dry · 8.5-litre tank · 220 km/h",
+          "On sale online from 1 January 2000 · 1,000 gone in 31 minutes"
+        ],
+        "engine": "Air-cooled desmodromic two-valve OHC 90° V-twin",
+        "power": "74 ps / 8,000 rpm",
+        "torque": "76 Nm / 6,500 rpm",
+        "topSpeed": "220 km/h"
+      },
+      "ja": {
+        "category": "レトロスポーツ",
+        "summary": "マイク・ヘイルウッドの1978年TT優勝車をピエール・テルブランシュが描き直した2001年のオマージュ。2000年1月1日午前0時、インターネット限定で販売を開始し、最初の1,000台が31分で完売。最終的に2,000台がボローニャ工場の片隅で1日4〜5台ずつ手組みされた。8.5リットルのタンク、アンダーシートエキゾースト、片持ちスイングアームが描くシルエットは今もドゥカティで最も彫刻的なデザインだ。",
+        "highlights": [
+          "904cc 空冷デスモ2バルブVツイン・74 ps/8,000 rpm",
+          "ピエール・テルブランシュ設計・手組み2,000台",
+          "乾燥186 kg・燃料8.5 L・最高速220 km/h",
+          "2000年1月1日ネット限定販売・1,000台が31分で完売"
+        ],
+        "engine": "空冷デスモドロミック2バルブOHC 90度Vツイン",
+        "power": "74 ps/8,000 rpm",
+        "torque": "76 Nm/6,500 rpm",
+        "topSpeed": "220 km/h"
+      },
+      "zh": {
+        "category": "复古运动",
+        "summary": "皮埃尔·特尔布朗什为迈克·海尔伍德 1978 年 TT 冠军车重画的 2001 年致敬之作。2000 年 1 月 1 日零点只在网上开卖，首批一千台三十一分钟售罄，最终两千台在博洛尼亚工厂一角以每天四五台的速度手工组装。8.5 升油箱、座下排气与单摇臂勾出的轮廓，至今仍是杜卡迪最像雕塑的设计。",
+        "highlights": [
+          "904cc 风冷 desmo 两气门 V 型双缸 · 74 ps / 8,000 rpm",
+          "皮埃尔·特尔布朗什设计 · 手工打造 2,000 台",
+          "干重 186 kg · 油箱 8.5 L · 极速 220 km/h",
+          "2000 年 1 月 1 日网上限量开卖 · 1,000 台 31 分钟售罄"
+        ],
+        "engine": "风冷 desmodromic 两气门 OHC 90 度 V 型双缸",
+        "power": "74 ps / 8,000 rpm",
+        "torque": "76 Nm / 6,500 rpm",
+        "topSpeed": "220 km/h"
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/ducati-mh900e.jpg",
+        "angle": "front34",
+        "author": "JaseMan",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_900_MHe.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-mh900e-side.jpg",
+        "angle": "side",
+        "author": "El Caganer",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADucati_900_MHe_expo.jpg"
+      },
+      {
+        "src": "assets/bikes/ducati-mh900e-cockpit.jpg",
+        "angle": "cockpit",
+        "author": "JaseMan",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADashboard_Ducati_MHe.jpg"
+      }
+    ],
+    "image": "assets/bikes/ducati-mh900e.jpg",
+    "imageW": 1600,
+    "imageH": 1200,
+    "imageCredit": {
+      "author": "JaseMan",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3ADucati_900_MHe.jpg"
+    }
+  },
+  {
+    "id": "ktm-1290-super-duke-r-evo",
+    "brand": "ktm",
+    "model": "1290 Super Duke R Evo",
+    "year": 2023,
+    "category": "하이퍼 네이키드",
+    "displacement": 1301,
+    "power": "179.4 ps / 9,500 rpm",
+    "torque": "140 Nm / 8,000 rpm",
+    "topSpeed": "",
+    "weight": 210,
+    "engine": "수랭 75° V트윈 LC8 DOHC 8밸브",
+    "price": 35500000,
+    "summary": "1,301cc LC8 V트윈에 WP 2세대 세미액티브 서스펜션을 얹어, 노면과 라이딩 습관을 읽고 댐핑을 바꾼다. 179.4ps와 140Nm, 6축 IMU, 스로틀 회전각을 65도로 줄인 퀵턴 그립. '더 비스트'라는 별명대로 거칠지만, 전자장비가 그 거칠음을 다루기 좋은 속도로 바꿔 놓는다.",
+    "highlights": [
+      "1,301cc LC8 75° V트윈 · 179.4 ps / 9,500 rpm",
+      "WP 2세대 세미액티브 서스펜션 · 6축 IMU",
+      "퀵턴 스로틀 65도 · 크루즈 컨트롤 · 트랙 모드",
+      "국내 판매가 3,550만 원 · 공차중량 210 kg"
+    ],
+    "officialUrl": "https://www.ktm.com/en-int/models/naked-bike/2023-ktm-1290-superdukerevo.html",
+    "officialLabel": "KTM 공식 1290 SUPER DUKE R EVO 페이지",
+    "imageCaption": "1290 Super Duke R Evo",
+    "addedAt": "2026-12-12",
+    "brandName": "KTM",
+    "brandKo": "KTM",
+    "keywords": "케이티엠 슈퍼듀크 알에보 하이퍼네이키드 브이투윈",
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "i18n": {
+      "en": {
+        "category": "Hyper Naked",
+        "summary": "A 1,301 cc LC8 V-twin with second-generation WP semi-active suspension that reads the road and the rider's habits and changes its damping accordingly: 179.4 ps, 140 Nm, a six-axis IMU and a quick-turn grip shortened to 65 degrees. 'The Beast' is as blunt as the name suggests, yet the electronics translate that bluntness into a speed you can actually use.",
+        "highlights": [
+          "1,301 cc LC8 75° V-twin · 179.4 ps / 9,500 rpm",
+          "Second-generation WP semi-active suspension · six-axis IMU",
+          "65-degree quick-turn throttle · cruise control · Track mode",
+          "KRW 35,500,000 in Korea · 210 kg kerb"
+        ],
+        "engine": "Liquid-cooled 75° V-twin LC8, DOHC eight valves",
+        "power": "179.4 ps / 9,500 rpm",
+        "torque": "140 Nm / 8,000 rpm",
+        "topSpeed": ""
+      },
+      "ja": {
+        "category": "ハイパーネイキッド",
+        "summary": "1,301ccのLC8 VツインにWP第2世代セミアクティブサスペンションを組み合わせ、路面とライダーの癖を読んで減衰を変える。179.4ps、140Nm、6軸IMU、スロットル開度を65度に縮めたクイックターングリップ。「ザ・ビースト」の名のとおり荒々しいが、電子制御がその荒々しさを使える速度に翻訳してくれる。",
+        "highlights": [
+          "1,301cc LC8 75度Vツイン・179.4 ps/9,500 rpm",
+          "WP第2世代セミアクティブサスペンション・6軸IMU",
+          "65度クイックターンスロットル・クルーズコントロール・トラックモード",
+          "韓国販売価格 3,550万ウォン・車重210 kg"
+        ],
+        "engine": "水冷75度Vツイン LC8 DOHC 8バルブ",
+        "power": "179.4 ps/9,500 rpm",
+        "torque": "140 Nm/8,000 rpm",
+        "topSpeed": ""
+      },
+      "zh": {
+        "category": "超级街车",
+        "summary": "1,301cc LC8 V 型双缸配第二代 WP 半主动悬挂，读取路面与骑手习惯并改变阻尼：179.4 匹、140 牛米、六轴 IMU、把油门行程缩到 65 度的快转油门。名为“猛兽”的它确实粗野，但电控把这份粗野翻译成真正可用的速度。",
+        "highlights": [
+          "1,301cc LC8 75 度 V 型双缸 · 179.4 ps / 9,500 rpm",
+          "第二代 WP 半主动悬挂 · 六轴 IMU",
+          "65 度快转油门 · 定速巡航 · 赛道模式",
+          "韩国售价 3,550 万韩元 · 整备质量 210 kg"
+        ],
+        "engine": "水冷 75 度 V 型双缸 LC8，DOHC 八气门",
+        "power": "179.4 ps / 9,500 rpm",
+        "torque": "140 Nm / 8,000 rpm",
+        "topSpeed": ""
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/ktm-1290-super-duke-r-evo.jpg",
+        "angle": "front34",
+        "author": "Mj-bird",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKTM_1290_SUPER_DUKE_R_EVO%2C_49th_Tokyo_Motorcycle_Show_%282022%29.png"
+      },
+      {
+        "src": "assets/bikes/ktm-1290-super-duke-r-evo-side.jpg",
+        "angle": "side",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKTM_1290_Super_Duke_R%2C_right_view.jpg"
+      },
+      {
+        "src": "assets/bikes/ktm-1290-super-duke-r-evo-engine.jpg",
+        "angle": "engine",
+        "author": "Cjp24",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKTM_1290_Super_Duke_R_-_Engine.jpg"
+      }
+    ],
+    "image": "assets/bikes/ktm-1290-super-duke-r-evo.jpg",
+    "imageW": 1080,
+    "imageH": 1920,
+    "imageCredit": {
+      "author": "Mj-bird",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3AKTM_1290_SUPER_DUKE_R_EVO%2C_49th_Tokyo_Motorcycle_Show_%282022%29.png"
+    }
+  },
+  {
+    "id": "brough-superior-ss100",
+    "brand": "brough-superior",
+    "model": "SS100",
+    "year": 2021,
+    "category": "로드스터",
+    "displacement": 997,
+    "power": "102 ps / 9,600 rpm",
+    "torque": "87 Nm / 7,300 rpm",
+    "topSpeed": "",
+    "weight": 186,
+    "engine": "수랭 88° V트윈 DOHC 4밸브, 체인·기어 복합 캠 구동",
+    "price": null,
+    "priceState": "tba",
+    "summary": "T.E. 로런스가 '모터사이클의 롤스로이스'라 부른 이름을 2016년 툴루즈에서 다시 세웠다. 997cc 88도 V트윈 102ps, 마하이닝 티타늄 프레임, 피오르식 프론트 서스펜션, 앞바퀴에만 230mm 디스크 네 장과 4피스톤 캘리퍼 두 개. 대당 수작업으로 조립되며 가격은 상담으로만 안내된다.",
+    "highlights": [
+      "997cc 88° V트윈 · 102 ps / 9,600 rpm",
+      "마하이닝 티타늄 프레임 · 피오르 타입 프론트 서스펜션",
+      "베링거 230mm 디스크 4장 + 2장 · 시트고 820mm",
+      "건조 186 kg · 툴루즈 핸드빌드 · 가격 문의"
+    ],
+    "officialUrl": "https://www.brough-superior-motorcycles.com/the-range/ss100",
+    "officialLabel": "브로 슈피리어 공식 SS100 페이지",
+    "imageCaption": "SS100",
+    "addedAt": "2026-12-12",
+    "brandName": "Brough Superior",
+    "brandKo": "브로 슈피리어",
+    "keywords": "브로 슈피리어 에스에스 백 럭셔리 티타늄 로렌스",
+    "priceCurrency": "KRW",
+    "era": "latest",
+    "i18n": {
+      "en": {
+        "category": "Roadster",
+        "summary": "The name T. E. Lawrence called the Rolls-Royce of motorcycles, rebuilt in Toulouse from 2016: a 997 cc 88-degree V-twin making 102 hp, a machined titanium frame, the Fior-type front suspension, and four 230 mm discs on the front wheel alone with two four-piston calipers. Each is assembled by hand, and the price is quoted only on request.",
+        "highlights": [
+          "997 cc 88° V-twin · 102 ps / 9,600 rpm",
+          "Machined titanium frame · Fior-type front suspension",
+          "Beringer 230 mm four-disc front · 820 mm seat",
+          "186 kg dry · hand-built in Toulouse · price on request"
+        ],
+        "engine": "Liquid-cooled 88° V-twin DOHC four-valve, chain/gear cam drive",
+        "power": "102 ps / 9,600 rpm",
+        "torque": "87 Nm / 7,300 rpm",
+        "topSpeed": ""
+      },
+      "ja": {
+        "category": "ロードスター",
+        "summary": "T.E.ロレンスが『オートバイのロールス・ロイス』と呼んだ名を、2016年にトゥールーズで再び立ち上げた。997cc・88度Vツインの102ps、削り出しチタンフレーム、フィオール式フロントサスペンション、フロントだけで230mmディスク4枚と4ポッドキャリパー2基。1台ずつ手組みされ、価格は問い合わせのみで示される。",
+        "highlights": [
+          "997cc 88度Vツイン・102 ps/9,600 rpm",
+          "削り出しチタンフレーム・フィオール式フロントサスペンション",
+          "ベリンガー230mmディスク4枚+2枚・シート高820mm",
+          "乾燥186 kg・トゥールーズで手組み・価格は要問い合わせ"
+        ],
+        "engine": "水冷88度Vツイン DOHC 4バルブ チェーン・ギア複合カム駆動",
+        "power": "102 ps/9,600 rpm",
+        "torque": "87 Nm/7,300 rpm",
+        "topSpeed": ""
+      },
+      "zh": {
+        "category": "街车",
+        "summary": "T.E. 劳伦斯口中的“摩托车中的劳斯莱斯”，2016 年在图卢兹重新立起这个名字：997cc 88 度 V 型双缸、102 匹，机加工钛合金车架、菲奥尔式前悬挂，仅前轮就用了四片 230mm 碟盘与两组四活塞卡钳。每台手工组装，价格只接受询价。",
+        "highlights": [
+          "997cc 88 度 V 型双缸 · 102 ps / 9,600 rpm",
+          "机加工钛合金车架 · 菲奥尔式前悬挂",
+          "贝林格 230mm 前四碟 + 后单碟 · 座高 820mm",
+          "干重 186 kg · 图卢兹手工组装 · 价格询价"
+        ],
+        "engine": "水冷 88 度 V 型双缸 DOHC 四气门，链条/齿轮混合凸轮驱动",
+        "power": "102 ps / 9,600 rpm",
+        "torque": "87 Nm / 7,300 rpm",
+        "topSpeed": ""
+      }
+    },
+    "gallery": [
+      {
+        "src": "assets/bikes/brough-superior-ss100.jpg",
+        "angle": "front34",
+        "author": "Maysy",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2021_Brough_Superior_SS100.CH_01.jpg"
+      },
+      {
+        "src": "assets/bikes/brough-superior-ss100-side.jpg",
+        "angle": "side",
+        "author": "Maysy",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3A2021_Brough_Superior_SS100.CH_02.jpg"
+      }
+    ],
+    "image": "assets/bikes/brough-superior-ss100.jpg",
+    "imageW": 1600,
+    "imageH": 1200,
+    "imageCredit": {
+      "author": "Maysy",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File%3A2021_Brough_Superior_SS100.CH_01.jpg"
+    }
   }
 ]

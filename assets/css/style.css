@@ -467,6 +467,15 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 .saved-toggle.is-active i { color: var(--gold); }
 .saved-toggle.is-active svg path { fill: rgba(212,175,55,0.9); }
 
+.random-btn svg { stroke-linecap: round; stroke-linejoin: round; }
+.random-btn:hover svg { stroke: var(--gold); }
+.random-btn:active { transform: translateY(1px); }
+
+@media (max-width: 560px) {
+  .random-btn span { display: none; }
+  .random-btn { padding: 9px 11px; }
+}
+
 /* ---------- cards ---------- */
 .card-grid {
   display: grid;
